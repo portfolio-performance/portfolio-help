@@ -5,6 +5,9 @@ changes:
   - date: 2025-05-03
     author: Nirus2000
     description: Java 17 auf Java 21 aktualisiert, Bilder entfernt, da sie zu komplex zu pflegen sind und keinen Mehrwert bieten, Synchronisation des Installationsprozesses zwischen Deutsch und Englisch
+  - date: 2026-12-03
+    author: stoeggich
+    description: Starter (Desktop-Eintrag) für die manuelle Installation unter Linux ergänzt, Installationsordner des Archivs korrigiert
 ---
 
 Portfolio Performance ist für macOS, Windows und Linux verfügbar. Sie können die Anwendung auf verschiedene Arten herunterladen, wie unten beschrieben. Der einfachste Weg, die neueste Version zu erhalten, sind in der Regel die Installationsdateien, die auf der [Homepage](https://www.portfolio-performance.info/) verlinkt sind. Dort finden Sie auch einen Link zu den Versionshinweisen.
@@ -85,12 +88,33 @@ Die empfohlene Methode zur Installation von Portfolio Performance unter Linux is
     ```
     Verwenden Sie für andere Distributionen den entsprechenden Paketmanager (z. B. `yum` für Fedora/CentOS, `pacman` für Arch Linux).
 2.  Gehen Sie zur [Portfolio Performance Download-Seite](https://www.portfolio-performance.info) und laden Sie das GZIP-Archiv für Ihre Systemarchitektur herunter (entweder `x86_64` für 64-Bit oder `aarch64` für ARM64).
-3.  Entpacken Sie das heruntergeladene GZIP-Archiv an einem geeigneten Speicherort, z. B. `/opt/portfolio-performance`. Sie können dies über das Terminal tun:
+3.  Entpacken Sie das heruntergeladene GZIP-Archiv an einem geeigneten Speicherort, z. B. `/opt`. Das Archiv enthält den Ordner `portfolio`, Portfolio Performance liegt danach also in `/opt/portfolio`. Sie können dies über das Terminal tun:
     ```bash
     sudo tar -xzf PortfolioPerformance-*.tar.gz -C /opt/
     ```
     (Ersetzen Sie `PortfolioPerformance-*.tar.gz` durch den tatsächlichen Dateinamen).
-4.  Um Portfolio Performance auszuführen, navigieren Sie im Terminal zum entpackten Verzeichnis und führen Sie die Hauptanwendungsdatei aus (normalerweise ein Shell-Skript namens `PortfolioPerformance` oder ähnlich). Möglicherweise möchten Sie eine Desktop-Verknüpfung für einen einfacheren Zugriff erstellen.
+4.  Um Portfolio Performance auszuführen, navigieren Sie im Terminal zum entpackten Verzeichnis und führen Sie die Hauptanwendungsdatei aus (normalerweise ein Shell-Skript namens `PortfolioPerformance` oder ähnlich). Um Portfolio Performance über das Anwendungsmenü zu starten, legen Sie einen Starter an, wie unten beschrieben.
+
+**Starter anlegen (manuelle Installation):**
+
+Durch das Entpacken des Archivs erscheint Portfolio Performance noch nicht im Anwendungsmenü Ihres Desktops. Dafür legen Sie einen Desktop-Eintrag an:
+
+1.  Legen Sie die Datei `~/.local/share/applications/info.portfolio_performance.PortfolioPerformance.desktop` mit folgendem Inhalt an. Wenn Sie das Archiv an einem anderen Ort entpackt haben, passen Sie die Pfade bei `Exec` und `Icon` an.
+    ```ini
+    [Desktop Entry]
+    Type=Application
+    Name=Portfolio Performance
+    Comment=Calculate the overall performance of an investment portfolio
+    Exec=/opt/portfolio/PortfolioPerformance %f
+    Icon=/opt/portfolio/icon.xpm
+    Terminal=false
+    Categories=Office;Finance;
+    StartupWMClass=Portfolio Performance
+    ```
+2.  Melden Sie sich ab und wieder an. Portfolio Performance erscheint nun im Anwendungsmenü.
+
+!!! note "Symbol in der Taskleiste"
+    Die Zeile `StartupWMClass=Portfolio Performance` teilt dem Desktop mit, welches Fenster zum Starter gehört. Ohne sie zeigen manche Desktops wie Cinnamon (Linux Mint) in der Taskleiste kein oder ein allgemeines Symbol.
 
 # GitHub
 
