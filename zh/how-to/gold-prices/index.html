@@ -4732,7 +4732,7 @@
 <p>Portfolio Performance 论坛上有一个帖子 <a href="https://forum.portfolio-performance.info/t/wo-kann-ich-aktuelle-und-historische-gold-und-silberkurse-laden/14/49">Wo kann ich aktuelle und historische Gold- und Silberkurse laden?</a>。本节是该帖所讨论信息的总结与扩展。</p>
 <h2 id="website-arivade">网站 Ariva.de</h2>
 <p><code>ariva.de</code> 网站有一个专供<a href="https://www.ariva.de/rohstoffe/">大宗商品</a>的页面，黄金、白银等都在其中。下载最新金价很简单，只需把<a href="../downloading-historical-prices/table-website/">报价馈送设为网页</a>并填入 <code>https://www.ariva.de/goldpreis_gold-kurs/kurse/historische-kurse</code>。遗憾的是，这种方法只提供最近 30 天的数据。随着时间推移，这种方法会为未来日期更新数据，从而逐步积累起数月的金价历史。</p>
-<p>&lt;figure-caption identifier="图："class= pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class= pp-figure></p>
 <p>Ariva.de 网站（已翻译），其中显示黄金历史价格。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/gold-ariva.de-website.png"></p>
@@ -4765,7 +4765,7 @@
 <a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>]
 </code></pre></div>
 <p>要发现这个 JSON 端点 URL，可以在浏览器中打开开发者工具面板，切换到网络标签页，然后刷新图表。<code>日期路径</code>为 <code>$.*.d</code>，<code>日期格式</code>为 <code>yyyy-MM-dd</code>。以 USD 计价的 <code>收盘价路径</code>为 <code>$.*.v[0]</code>。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>通过伦敦金银市场的 JSON 报价馈送获取的黄金价格。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/gold-retrive-json-London-Bullion.png"></p>
@@ -4778,7 +4778,7 @@
 <li>在开发者工具窗口的网络标签页中查找出现的请求变化。</li>
 <li>复制出现的 URL。它应当与图 1 中所示的类似。</li>
 </ol>
-<p>&lt;figure-caption identifier="图："class= pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class= pp-figure></p>
 <p>显示了开发者工具的 gold.org 网站。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/gold-developer-tools.png"></p>
@@ -4837,7 +4837,7 @@
 <li>收盘价路径：$.chartData.USD[*].[1]</li>
 </ul>
 <p>要提取日期和价格，你需要 JSON 路径（见图 4）。</p>
-<p>&lt;figure-caption identifier="图："class= pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class= pp-figure></p>
 <p>含馈送 URL 与日期路径、收盘价路径的报价馈送 JSON 提供方。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/gold-PP-JSON-path.png"></p>

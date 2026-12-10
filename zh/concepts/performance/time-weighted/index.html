@@ -4842,12 +4842,12 @@
 <p>其中 MVE = 该资产在持有期末的市值，MVB 是持有期初的市值（与上一持有期末的 MVE 相同）。CFin 是该期间流入的现金流，CFout 是流出的现金流。</p>
 <h2 id="ttwror-at-portfolio-level">投资组合层面的 TTWROR</h2>
 <p>投资组合层面绩效计算所涉及的现金流是：<code>存款</code>、<code>取款</code>、<code>证券转入</code> 和 <code>证券转出</code>。详见<a href="../money-weighted/#defining-the-cashflows">定义现金流一节</a>，尤其是资金加权收益率一章中的<a href="../images/transaction-cashflows.svg">图 3</a>。请注意，<code>share-1</code> 的股息或卖出不会影响<em>投资组合</em>绩效，因为所得款项仍留在投资组合内的现金账户中。图 1 给出了计算 <code>demo-portfolio-03</code> 之 TTWROR 所需的信息。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>账目总览——存款（3 笔）、买入（3 笔）、股息与部分卖出，以及 share-1 与 share-2 的图表。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/demo-portfolio-03-info.svg"></p>
 <p>下面的示例将使用一个自 2021 年 6 月 12 日开始的 <strong>2 年报告期</strong>。由于以 155 EUR 首次买入 <code>share-1</code> 发生在该报告期之外，影响绩效的现金流入只有两笔：84 EUR 的存款和 67 EUR 的存款。截至 2021 年 6 月 12 日，投资组合的市值 (MVB) 为 177.94 EUR；见图 2。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>来自 demo-portfolio-3.xml 的投资组合（2 年报告期）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/TTWROR-manual-calculation-demo-portfolio-03.svg"></p>
@@ -4863,7 +4863,7 @@
 <p>整个期间的 TTWROR 为：<code>[(1 - 0.0994) * (1 + 0.0831) * (1 + 0.2873)] - 1 = (0,9006 * 1,0831 * 1,2873) - 1  = 25,58%</code>，可用菜单 <code>视图 &gt; 报告 &gt; 收益</code> 验证</p>
 <h3 id="exporting-data-from-pp">从 PP 导出数据</h3>
 <p>你可以轻松地把每日投资组合数值导出为 CSV 文件。选择菜单 <code>视图 &gt; 报告 &gt; 收益 &gt; 图表</code>，点击（右上角的）<code>Export Data as CSV</code> 图标。选择 <code>整个投资组合</code>（缩略示例见图 3）。其中 <code>Delta in %</code> 一列对应计算出的收益率 <em>r</em>。<code>Cumulative Performance in %</code> 即累计 TTWROR，也就是把此前各天的全部收益率复利合成。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>从 Export Data as CSV 导出的 CSV 文件摘录（2 年期间，投资组合层面）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/TTWROR-manual-calculation-demo-3-excel.png"></p>
@@ -4876,18 +4876,18 @@
 <li>税款另有专门规定。税款<em>不</em>计入计算；参见 <a href="../money-weighted/#irr-at-security-level">IRR 一节以了解说明</a>。</li>
 </ol>
 <p>在 Portfolio Performance 中，你可以通过菜单 <code>视图 &gt; 报告 &gt; 收益 &gt; 证券</code> 取得某项证券的 IRR 与 TTWROR（见图 4）。不过，这些数值默认不显示，需要用右上角的 <img alt="⚙" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2699.svg" title=":gear:"> <code>显示或隐藏列</code> 图标将其调出。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>证券的期间 TTWROR 与年化 TTWROR（2 年期间）。 </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-ttwror-securities-calculation.png"></p>
 <p>菜单 <code>视图 &gt; 报告 &gt; 收益 &gt; 图表</code> 中的图表可以显示多条时间序列（点击齿轮图标）。在图 5 中，整个投资组合的累计 TTWROR 与 <code>share-1</code>、<code>share-2</code> 各自的表现曲线并排显示，报告期为 2 年，自 2021 年 6 月 12 日起算。由于 <code>share-2</code> 是在 2022 年 9 月 30 日取得的，在此日期之前其绩效记为零（由那条水平橙线标示）。自该点起，由于 <code>share-2</code> 的贡献虽然相当可观但在整体投资组合中相对较小，总投资组合的绩效曲线开始与 <code>share-1</code> 的绩效曲线分离。可以看到，整个投资组合的 TTWROR（黑线）止于 25.58%，与图 3 中的计算一致。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>投资组合、share-1 与 share-2 累计绩效曲线（2 年期间）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/TTWROR-chart-portfolio-shares.png"></p>
 <p>对于<em>手工</em>计算，你需要先确定持有期。对 <code>share-2</code> 而言这相当容易，一个持有期就够：从买入日期之前一直到报告期末。<code>share-2</code> 在持有期初（买入之前）的 MVB 为 0 EUR。MVE 等于 111.76。买入账目的成本为 66 EUR（含费用，不含税款）。因此 TTWROR 等于 <code>111.76/(0 + 66) = 69.33%</code>。这一点可以在图 5 中看到，那条橙线止于略低于 70% 的位置。</p>
 <p><code>share-1</code> 的手工计算要复杂一些。下表（图 6）汇总了全部相关信息，它基于图 6 曲线图中<em>每日</em>数据的 CSV 导出（点击右上角的 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M9 16v-6H5l7-7 7 7h-4v6zm-4 4v-2h14v2z"></path></svg></span> 向上箭头）。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>share-1 累计绩效的手工计算。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/TTWROR-manual-calculation-demo-3-excel-share-1.png"></p>

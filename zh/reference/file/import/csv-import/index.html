@@ -4821,7 +4821,7 @@
 </code></pre></div>
 <p>在此示例中，字段分隔符使用了分号（<code>;</code>）。在欧洲，数字通常以逗号作小数分隔符书写；因此该 CSV 文件使用分号作为标记。请注意，NVIDIA 股票的 ISIN 并未提供。该文件在 Excel 中创建，并以 UTF-8 编码保存。不过，任何电子表格或文本编辑程序都可以用来创建这样的文件。值得注意的是，<code>.csv</code> 扩展名并非必需。只要把文件类型筛选器设为 <code>全部文件 (*.*)</code>，且布局符合表 1 所示的结构，PortfolioPerformance 同样可以读取纯文本文件。</p>
 <p>在向导的<strong>第 2 步</strong>中，你需要提供额外信息，以便正确读取该 CSV 文件（见图 1）。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>提供关于 CSV 文件的额外信息。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-step-2.png"></p>
@@ -4872,7 +4872,7 @@
 </code></pre></div>
 <p>若要导入示例数据中的第 3、4 列，可以使用表 1 中的 CSV 文件。请注意，表 2 中的所有字段并未都包含在该 CSV 文件中；例如 <code>Date</code> 与 <code>Quote</code> 字段就不在其中。<code>WKN</code> 字段包含在 CSV 文件中，但对两个待导入的证券都没有取值。字段的导入顺序无关紧要，且导入顺序与表 1 中所示的并不相同。</p>
 <p>如图 2 所示，将有两项证券被加入投资组合，即 BASF 与 NVIDIA。前三个字段被正确识别。<code>Currency</code> 与 <code>Info</code> 字段未被自动识别，需要双击第二行并选择正确的标签（即 <code>Currency</code>（原文如此）与 <code>Note</code>）来做映射。虽然 BASF 证券在 XETRA 交易（如 <code>BAS.DE</code>），CSV 文件中的股票代码却未反映这一点。第二项证券（NVIDIA，在 NASDAQ 交易）的 ISIN 代码在 CSV 文件中不可得。另请注意，NVIDIA 股票以 USD 交易。BASF 股票的货币并未提供，因此使用投资组合的基准货币（EUR）。导入该 CSV 文件时会显示图 2 与图 3 所示的对话框。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>导入证券（第 3-1 步）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-step-2.png"></p>
@@ -4881,12 +4881,12 @@
 <p class="admonition-title">Note</p>
 <p>通过顶部面板，可以为该 CSV 文件的所有导入行统一设置现金账户与证券账户；见图 3。你也可以把这项信息作为 CSV 文件的一部分提供（加入 Account 与 Securities account 两列）。还可以通过右键菜单设置账户：在表格预览中右击某一行，选择相应的账户。</p>
 </div>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>导入证券（第 3-2 步）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-step-3.png"></p>
 <p>证券现已创建完毕，并出现在 <code>全部证券</code> 列表中。请注意，还有若干其他字段（如日历、附加属性与类别）无法通过 CSV 导入添加。历史价格的报价馈送可在下一步中部分添加（见图 4）。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>导入证券（第 3-3 步）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-step-4.png"></p>
@@ -4901,12 +4901,12 @@
 </code></pre></div>
 <p>请注意，图 5 中的日期采用 <code>YYYY-MM-DD</code> 格式。双击输出面板的第二行（如 <code>&gt;&gt;&gt; 'Date'</code>）可选择其他日期格式；例如 MM-DD-YY 或 dd-MMM-yyyy（当前语言），如 01-Feb-2026。请从 20 多种格式的列表中选出正确的一项。</p>
 <p>在图 5 中，<code>下一步</code> 与 <code>完成</code> 按钮呈灰色，因为必要信息尚不齐全。顶部的消息"未映射必要字段：Quote," 给出了线索。在 CSV 文件中使用的字段名是 <code>Price</code>。它应映射到内部的 <code>Quote</code> 字段。双击该列并选择相应的映射字段，例如 <code>Quote</code>。随后 <code>下一步</code> 与 <code>完成</code> 按钮即可使用。在那里，你还可以选择小数点或逗号。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>导入历史报价（第 2 步）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-step-2.png"></p>
 <p>在向导的又一步中，你可以选择要把价格添加到哪一项证券。如果所选证券已有历史价格，新报价会被追加，而不会覆盖已有数据。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>导入历史报价（第 3 步）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-step-3-historical-prices.png"></p>
@@ -4932,7 +4932,7 @@
 </code></pre></div>
 <p>将创建两项证券，同时也会记录两笔 <code>买入</code> 账目（以 900 EUR 买入 20 份 BASF，以 750 USD 买入 5 份 NVIDIA）。无法包含费用或税款。为此，你需要使用 <code>账户账目</code> 或 <code>投资组合账目</code> 导入类型（见下文）。</p>
 <p>如图 7 所示，证券与现金账户既可以通过对话框（上半部分）指定，也可以通过 CSV 文件指定。以 CSV 文件的取值为准。只有当 CSV 文件中未提供这些值时，程序才会回退到用户所选的账户。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>导入证券账户。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-account-step-2.png"></p>
@@ -4977,7 +4977,7 @@
 <li>一笔 2 EUR 的费用，由 <code>broker-A (EUR)</code> 账户为货币兑换而支付。</li>
 </ul>
 <p>图 8 显示了此次导入的结果。请注意，字段 <code>Gross Amount</code> 与 <code>Currency Gross Amount</code> 未在此预览中显示，但确实已被登记。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>导入账户账目 - 第 2 步。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-account-transactions-step-2.png"></p>
@@ -4989,7 +4989,7 @@
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>2024-01-13; Dividend; NVIDIA; 3; 14; broker-A (EUR); 15; USD;
 </code></pre></div>
 由于我们以 EUR 存入这笔股息，现金账户为 <code>broker-A (EUR)</code>，金额为 €14。这对应于总额 $15 USD。由于该笔账目是股息，现金必须由投资组合中某项货币与 <code>Currency Gross Amount</code> 一致的已有证券产生。
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>股息导入的结果。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-portfolio-account-transactions-dividend-result.png"></p>
@@ -5035,17 +5035,17 @@
 <a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>2024-01-13; Buy; 3; NVIDIA; 1740,98; 1,0837; 15; 10; broker-A; broker-A (EUR)
 </code></pre></div>
 由于 <code>(Net) Value</code> 字段是必需的，再添加 <code>Gross Value</code> 就没有意义，反正它也会被覆盖（Gross Value = Value + Fees + Taxes）。因此，我们在这种情况下使用 <code>Exchange Rate</code> 字段。请注意，在 BASF 那笔账目中该字段为空（或为零）。图 11 展示了此次导入账目的结果。
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>上述导入的结果。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-portfolio-account-transactions-result.svg"></p>
 <p>图 11 展示了导入向导的第一步。请确保在第 1 步中选中了投资组合账目这一类型；否则在第 2 步会出现错误。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>上述导入的结果。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-portfolio-transactions.png"></p>
 <p>系统会进行一致性检查，以确保你卖出的证券没有超过投资组合中可持有的数量（见图 12）。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>一致性检查。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-portfolio-transactions-consistency-check.png"></p>

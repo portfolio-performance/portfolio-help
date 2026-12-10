@@ -4821,7 +4821,7 @@
 </code></pre></div>
 <p>In this example, a semicolon (<code>;</code>) is used as the field delimiter. In Europe, numbers are typically written with a comma as the decimal separator; hence, a semicolon is used as the marker in this CSV file. Please note that the ISIN is not provided for the NVIDIA share. This file was created in Excel and saved with UTF-8 encoding. However, any spreadsheet or text editing program can be used to create such a file. It is worth noting that the <code>.csv</code> extension is not mandatory. PortfolioPerformance can also read plain text files, provided the file type filter is set to <code>All Files (*.*)</code> and the layout adheres to the structure shown in Table 1.</p>
 <p>In <strong>step 2</strong> of the wizard, you need to provide additional information, so that the CSV file could be read correctly (see Figure 1). </p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Providing additional information about the CSV-file.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-step-2.png"></p>
@@ -4872,7 +4872,7 @@
 </code></pre></div>
 <p>To import the example data from columns 3 and 4, the CSV file from Table 1 can be used. Please note that not all fields from Table 2 are included in the CSV file; for example, the <code>Date</code> and <code>Quote</code> fields are not present. The <code>WKN</code> field is included in the CSV file but has no value for either imported security. The order in which the fields are imported does not matter, and they are not imported in the same order as shown in Table 1.</p>
 <p>As shown in Figure 2, two securities will be added to the portfolio, namely BASF and NVIDIA. The first three fields are correctly recognised. The fields <code>Currency</code> and <code>Info</code> are not recognised automatically and should be mapped by double-clicking the second row and selecting the correct label (i.e. <code>Currency</code> (sic!) and <code>Note</code>). Although the BASF security is traded on XETRA (e.g. <code>BAS.DE</code>), the ticker symbol from the CSV-file does not reflect this. The ISIN code for the second security (NVIDIA, traded on NASDAQ) is not available in the CSV file. Note also that the NVIDIA stock is traded in USD. The currency of the BASF share is not provided; therefore, the base portfolio currency (EUR) is used. Importing this CSV file will display the dialogues shown in Figures 2 and 3.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Importing securities (Step 3-1).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-step-2.png"></p>
@@ -4881,12 +4881,12 @@
 <p class="admonition-title">Note</p>
 <p>The cash account and security account could be set globally for all import rows of the CSV file through the top panel; see Figure 3. You can also provide this information as part of the CSV file (include a column Account and Securities account). Or you can set the accounts through the context menu. Right-click on a row in the table preview and choose the appropriate account.</p>
 </div>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Importing securities (Step 3-2).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-step-3.png"></p>
 <p>The securities are now created and appear in the <code>All Securities</code> list. Please note that several other fields such as Calendar, Additional Attributes, and Taxonomies cannot be added through CSV import. The Quote Feed for the Historical Prices could partially be added in the following step (see Figure 4).</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Importing securities (Step 3-3).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-step-4.png"></p>
@@ -4901,12 +4901,12 @@
 </code></pre></div>
 <p>Please note that the date in Figure 5 is in the format <code>YYYY-MM-DD</code>. By double-clicking on the second row of the output panel; e.g. <code>&gt;&gt;&gt; 'Date'</code>, you can select a different date format; for example MM-DD-YY or dd-MMM-yyyy (current language), e.g. 01-Feb-2026. Pick the correct one from the 20+ list.</p>
 <p>In Figure 5, the <code>Next</code> and <code>Finish</code> buttons are greyed out because not all necessary information is available. The message at the top, "Unmapped required field(s): Quote," provides a clue. In the CSV file, a field named <code>Price</code> is used. This should be mapped to the internal <code>Quote</code> field. Double-click on the column and select the appropriate mapping field, e.g. <code>Quote</code>. The <code>Next</code> and <code>Finish</code> buttons will then become available. There, you can also choose between the decimal point or comma.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Importing Historical Quotes (step 2).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-step-2.png"></p>
 <p>In a further step of the wizard, you can select the security to which prices will be added. If the chosen security already has historical prices, new quotes will be appended, rather than overwriting existing data.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Importing Historical Quotes (step 3).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-step-3-historical-prices.png"></p>
@@ -4932,7 +4932,7 @@
 </code></pre></div>
 <p>Two securities will be created and at the same time two <code>Buy</code> transactions will also be recorded (20 shares of BASF for a total value of 900 EUR and 5 shares of NVIDIA for a total value of 750 USD). It is not possible to include Fees or Taxes. For that, you need the <code>Account Transactions</code> or <code>Portfolio Transactions</code> import types (see below).</p>
 <p>As can be seen in Figure 7, the security and cash account can be specified, both through the dialogue box (top half) or via the CSV-file. The value of the CSV file takes precedence. Only, if they are not provided in the CSV-file, the program reverts to the user-selected accounts.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Importing securities account.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-securities-account-step-2.png"></p>
@@ -4977,7 +4977,7 @@
 <li>A fee of 2 EUR, payable by <code>broker-A (EUR)</code> account for the currency exchange.</li>
 </ul>
 <p>Figure 8 shows the result of this import. Please take note that the fields <code>Gross Amount</code> and <code>Currency Gross Amount</code> are not shown in this preview but have indeed been registered.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Importing account transactions - step 2.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-account-transactions-step-2.png"></p>
@@ -4989,7 +4989,7 @@
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>2024-01-13; Dividend; NVIDIA; 3; 14; broker-A (EUR); 15; USD;
 </code></pre></div>
 Since we are depositing the dividend in EUR, the Cash Account is <code>broker-A (EUR)</code> with a Value of €14. This corresponds to a Gross Amount of $15 USD. As the transaction is a dividend, the cash must be generated by an existing security within the portfolio whose currency matches that of the <code>Currency Gross Amount</code>.
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Result of import of a dividend. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-portfolio-account-transactions-dividend-result.png"></p>
@@ -5035,17 +5035,17 @@ Since we are depositing the dividend in EUR, the Cash Account is <code>broker-A 
 <a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>2024-01-13; Buy; 3; NVIDIA; 1740,98; 1,0837; 15; 10; broker-A; broker-A (EUR)
 </code></pre></div>
 Because the <code>(Net) Value</code> field is required, it makes no sense to add the <code>Gross Value</code>, which will be overwritten anyway (Gross Value = Value + Fees + Taxes). Therefore, we use the <code>Exchange Rate</code> field in this case. Note that this field is empty (or zero) in the case of the BASF transaction. Figure 11 displays the result of this import transaction.
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Result of import from above. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-portfolio-account-transactions-result.svg"></p>
 <p>Figure 11 displays the first step of the Import wizard. Be sure that the type Portfolio Transactions is selected in step 1; otherwise an error will occur in step 2.  </p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Result of import from above. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-portfolio-transactions.png"></p>
 <p>A consistency check is made, for example, to ensure that you don't sell more securities than are available in your portfolio (see Figure 12).</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Consistency check. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-file-import-portfolio-transactions-consistency-check.png"></p>

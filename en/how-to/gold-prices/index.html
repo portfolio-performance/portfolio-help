@@ -4820,7 +4820,7 @@
 <p>The Portfolio Performance forum has a thread <a href="https://forum.portfolio-performance.info/t/wo-kann-ich-aktuelle-und-historische-gold-und-silberkurse-laden/14/49">Wo kann ich aktuelle und historische Gold- und Silberkurse laden?</a>. This section provides a summary and expands upon the information discussed in the thread.</p>
 <h2 id="website-arivade">Website Ariva.de</h2>
 <p>The <code>ariva.de</code> website has a specific page for <a href="https://www.ariva.de/rohstoffe/">commodities</a> such as gold, silver, and others. Downloading the latest gold price is as easy as setting the <a href="../downloading-historical-prices/table-website/">Quote Feed to a webpage</a> <code>https://www.ariva.de/gold-kurs/kurse/historische-kurse</code>. Unfortunately, this method only provides data for the last 30 days. As time progresses, the data will be updated for future days with this method, gradually accumulating several months of gold price history.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Ariva.de website (translated) with historical gold prices. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/gold-ariva.de-website.png"></p>
@@ -4843,7 +4843,7 @@
 <p>The <code>datum</code> entries are summarized per day (e.g. 2026-11-10) with the corresponding purchase price in EUR (e.g. 3612.20) for a Krügerrand of 1 oz. For other products, simply replace the file name in the URL, e.g. <code>Gold_Barren.json</code> (gold bar 100 g), <code>Gold_Maple.json</code> (Maple Leaf 1 oz), <code>Gold_WienPhil.json</code> (Wiener Philharmoniker 1 oz), <code>Silber_Barren.json</code> (silver bar 1000 g), <code>Silber_Kruger.json</code> (silver Krügerrand 1 oz), <code>Silber_Maple.json</code> (silver Maple Leaf 1 oz), <code>Platin_Barren.json</code> (platinum bar 100 g), <code>Platin_Munze.json</code> (platinum coin 1 oz), <code>Palladium_Barren.json</code> (palladium bar 100 g) or <code>Palladium_Munze.json</code> (palladium coin 1 oz). If you own e.g. a 10 g gold bar instead of the 100 g bar, you can apply a factor (e.g. <code>0.1</code>) in the quote feed settings to convert the price accordingly.</p>
 <h2 id="website-goldde">Website Gold.de</h2>
 <p>The German website <a href="https://www.gold.de/">gold.de</a> publishes daily reference prices for all four precious metals: gold, silver, platinum, and palladium. The prices are quoted in EUR and USD, per gram, per troy ounce, or per kilogram, and the history goes back about ten years. Similar to the <a href="#website-goldorg">gold.org</a> prices, they closely track the international market price (based on the London Bullion Market), but they are not identical to the official LBMA benchmark price.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Gold.de website (translated) with historical gold prices. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/gold.de-website.png"></p>
@@ -4884,7 +4884,7 @@ Set up the <a href="../downloading-historical-prices/json/">JSON Quote Feed</a> 
 <li>Look for a change in the network tab of the developer tools window.</li>
 <li>Copy the URL that appears. It should look something like the one shown below.</li>
 </ol>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>gold.org website with developer tools visible. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/gold-developer-tools.png"></p>
@@ -4932,7 +4932,7 @@ Set up the <a href="../downloading-historical-prices/json/">JSON Quote Feed</a> 
 <li>Path to Close: $.chartData.EUR[*].[1]</li>
 </ul>
 <p>To extract the date and the price, you need the JSON-path (see Figure 4 below).</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Quote Feed JSON Provider with Feed URL and Path to Date and Close. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/gold-PP-JSON-path.png"></p>
@@ -4955,7 +4955,7 @@ Set up the <a href="../downloading-historical-prices/json/">JSON Quote Feed</a> 
 <p>Since this is a static file rather than an API, it cannot be used directly as a Quote Feed. Download the CSV file and <a href="../../reference/file/import/csv-import/#importing-a-csv-file">import it</a> into Portfolio Performance, mapping <code>Date</code> to the date (format <code>yyyy-MM</code>) and <code>Price</code> to the close price. Import it once for the long-term history, and combine it with one of the daily quote feeds from the sections above for the recent months.</p>
 <h2 id="cross-checking-the-sources-with-a-gold-etc">Cross-checking the sources with a gold ETC</h2>
 <p>The price sources above are quite different in nature: a daily reference price from an industry association (gold.org), a dealer purchase price (EdelKurs), and a monthly average (World Bank). A practical way to validate them is to compare them with an Exchange Traded Commodity (ETC): a stock-exchange-traded security that is fully backed by physical gold, such as the <a href="https://www.ishares.com/uk/individual/en/products/258441/ishares-physical-gold-etc">iShares Physical Gold ETC</a> (ISIN <code>IE00B4ND3602</code>). Unlike shares of gold mining companies, it tracks the metal itself, and it can be added in Portfolio Performance simply as a regular security with its ordinary ticker.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Comparison of the three data sources for gold prices. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/comparison-gold-prices.png"></p>

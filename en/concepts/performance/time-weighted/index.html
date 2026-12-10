@@ -4842,12 +4842,12 @@
 <p>where MVE = the market value of the asset at the end of the holding period, MVB is the market value at the beginning of the holding period (which is the same value as the MVE of the previous holding period). CFin is the incoming cash flow, and CFout is the outgoing cash flow in that period.</p>
 <h2 id="ttwror-at-portfolio-level">TTWROR at portfolio level</h2>
 <p>The relevant cash flows for the performance calculation at portfolio level are: <code>Deposit</code>, <code>Withdrawal</code>, <code>Delivery In</code>, and <code>Delivery Out</code>. Refer to the <a href="../money-weighted/#defining-the-cashflows">Defining Cash flows section</a>, and in particular <a href="../images/transaction-cashflows.svg">Figure 3</a> from the chapter about Money-Weighted Rate of Return for detailed information. Please note that the dividend or sale of <code>share-1</code> does not affect <em>portfolio</em> performance, as the proceeds remain within the portfolio in a deposit account. Figure 1 displays the necessary info for calculating the TTWROR of <code>demo-portfolio-03</code>.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Overview of transactions - Deposit (3x), Buy (3x), Dividend, and partial Sell and charts of share-1 and share-2.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/demo-portfolio-03-info.svg"></p>
 <p>We will use a <strong>2-year reporting period</strong> starting from June 12, 2021 in the following examples. Since the initial purchase of <code>share-1</code> for 155 EUR occurred outside of this reporting period, there are only two cash inflows that impact the performance: a deposit of 84 EUR and a deposit of 67 EUR. By June 12, 2021 the market value of the portfolio (MVB) was 177.94 EUR; see Figure 2. </p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Portfolio from demo-portfolio-3.xml (2 years reporting period).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/TTWROR-manual-calculation-demo-portfolio-03.svg"></p>
@@ -4863,7 +4863,7 @@
 <p>The TTWROR of the whole period is: <code>[(1 - 0.0994) * (1 + 0.0831) * (1 + 0.2873)] - 1 = (0,9006 * 1,0831 * 1,2873) - 1  = 25,58%</code>, which can be verified with the menu <code>View &gt; Reports &gt; Performance</code> </p>
 <h3 id="exporting-data-from-pp">Exporting data from PP</h3>
 <p>You can easily export a CSV-file with the daily portfolio values. Select the menu <code>View &gt; Reports &gt; Performance &gt; Chart</code> and click the icon (top right) <code>Export Data as CSV</code>. Choose <code>Export Entire Portfolio</code> (see Figure 3 for an abbreviated example). The column <code>Delta in %</code> corresponds with the computed rate of return <em>r</em>. The <code>Cumulative Performance in %</code> is the cumulative or total TTWROR, compounding all returns from the previous days.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Extract of CSV-file from Export Data as CSV (2 years period - portfolio level).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/TTWROR-manual-calculation-demo-3-excel.png"></p>
@@ -4876,18 +4876,18 @@
 <li>Special provisions are made for taxes. These are <em>not</em> included in the calculation; see <a href="../money-weighted/#irr-at-security-level">IRR for an explanation</a>.</li>
 </ol>
 <p>In Portfolio Performance you can retrieve the IRR and TTWROR of a security through the menu <code>View &gt; Reports &gt; Performance &gt; Securities</code> (see Figure 4). However, these values are not displayed by default and should be made available with the <img alt="⚙" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2699.svg" title=":gear:"> <code>Show or Hide columns</code> icon (top right).</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Periodic and annual TTWROR for securities (2 years period). </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-ttwror-securities-calculation.png"></p>
 <p>The chart from the menu <code>View &gt; Reports &gt; Performance &gt; Chart</code> can exhibit multiple time series (click the Gear icon). In Figure 5, the cumulative TTWROR for the entire portfolio is depicted, along with individual performance graphs for <code>share-1</code> and <code>share-2</code> over a 2-year reporting period, starting from June 12, 2021. As <code>share-2</code> was acquired on September 30, 2022, its performance until that date registers as zero (indicated by the horizontal orange line). From that point onward, the performance of the total portfolio diverges from that of <code>share-1</code> due to the notably successful yet relatively minor contribution of <code>share-2</code> within the overall portfolio. As can be seen, the TTWROR of the entire portfolio (black line) ends at 25.58%, as calculated in Figure 3.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Graph of the cumulative performance of portfolio, share-1, and share-2 (2 years period).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/TTWROR-chart-portfolio-shares.png"></p>
 <p>For the <em>manual</em> calculation, you need to define the holding periods. This is fairly easy for <code>share-2</code>. One holding period should suffice: from just before the buying date until the end of the reporting period. The MVB of <code>share-2</code> at the beginning of the holding period (just before the buy) is 0 EUR. The MVE equals 111.76. The buy-transaction cost is 66 EUR (fees included; taxes excluded). The TTWROR is thus equal to <code>111.76/(0 + 66) = 69.33%</code>. You can see this in Figure 5, where the orange line ends just below 70%.</p>
 <p>The manual calculation for <code>share-1</code> is more complex. The table below (Figure 6) summarizes all the relevant info and is based on the CSV export of the <em>daily</em> data from the graph in Figure 6 (click the <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M9 16v-6H5l7-7 7 7h-4v6zm-4 4v-2h14v2z"></path></svg></span> up-pointing arrow at the top-right). </p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Manual calculation of (cumulative) performance of share-1.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/TTWROR-manual-calculation-demo-3-excel-share-1.png"></p>

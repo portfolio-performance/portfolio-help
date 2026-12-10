@@ -4896,7 +4896,7 @@
 <p>就本指南而言，我们假定你日后想使用 Yahoo! Finance（下文简称 YF）获取历史报价（价格），并将以此情形为重点。如果你打算使用其他历史报价提供方，则值得先查清该来源使用什么代码符号或其他标识（如 ISIN、WKN），并在此阶段一并填入。YF 的代码符号基本只被 YF 自己使用。更为复杂的是，YF 有时确实会使用一些更通用的符号。下面的例子中，VWRP.L、EQIX 和 GILG.L 就属于这种情况。</p>
 <p>因此，这份 CSV 中的信息将至少包括：代码符号、货币。</p>
 <p>顺便也把证券名称加上。像这样：</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>证券导入电子表格示例。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/image4.png"></p>
@@ -4905,7 +4905,7 @@
 <p><strong>说明</strong></p>
 <p>值得先把所有你想在全部证券账户中使用的证券列成清单，并附上你所选历史报价（价格）提供方的代码符号以及该证券的货币（如 GBP、USD、GBp/GBX）。如果你打算用 YF 获取历史价格，那么你的券商导出文件很可能不会提供 Yahoo! 的代码符号，因此你需要自行补上。</p>
 <p>YF 的投资组合工具在这里会很有帮助：你可以逐个搜索每只证券并加入某个投资组合，从而列出一份证券清单。再把该投资组合的视图设为显示上述所需信息。参见下面的示例：</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>Yahoo! Finance 投资组合视图示例。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/image8.png"></p>
@@ -4913,7 +4913,7 @@
 <p>如果走这条路线，就必须把 YF 用于便士（GBp）的符号改为 PP 的符号（GBX）。但一个简单的"查找/替换"（请记住区分大小写）就能做到。在下面的例子中，列名已改得与 Portfolio Performance 所要求的一致，GBp 也已被替换为 GBX。</p>
 <p>这里有必要重申导入主指南中提出的一点。货币这一列的名称应当是"Transaction Currency"。尽管在导入向导中 Portfolio Performance 称其为"Currency"。如果你把该列标为"Currency"，它就不会被自动选中导入（你会看到在导入向导中该列不是绿色的）。不过如有需要，在导入向导中选中该列标题也很简单。</p>
 <p>"Transaction Currency"这个名字可能让人困惑。当你实际买卖时，你的券商平台大概会用 GBP 而非 GBX 处理一切，因此在这里用 GBX 定义"Transaction Currency"似乎有些奇怪。真正的含义是证券用于定价/报价的计价单位。Portfolio Performance 需要知道提供方所返回的价格/报价是采用哪种货币。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>由 Yahoo! Finance 复制粘贴而来的证券 CSV 导入示例。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/image4.png"></p>
@@ -4926,7 +4926,7 @@
 <h2 id="preparing-your-transaction-data"><strong>准备你的账目数据</strong></h2>
 <p><strong>快速版</strong></p>
 <p>创建一个包含你希望导入的全部账目的 CSV，其列名如下，格式类似下面的（电子表格格式）示例。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>投资组合账目导入数据示例。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/image2.png"></p>
@@ -4935,7 +4935,7 @@
 <p>在这些示例中，账目货币是 GBP。所以金额、费用和税款都以 GBP 计。</p>
 <p>这里的目标是确保你的投资组合账目 CSV 在导入之前保持一致，并具有正确的货币单位与汇率。</p>
 <p>这是必要的，因为从券商平台导出的数据极不可能完全符合 Portfolio Performance 导入的需要，还需要补充数据。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>投资组合账目导入数据示例。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/image2.png"></p>
@@ -4953,7 +4953,7 @@
 <h3 id="importing">导入</h3>
 <p>请按照导入投资组合账目的主指南操作。</p>
 <p>在向导第一屏点击"Next"之后，Portfolio Performance 会在下图的"Status"列中显示哪些账目已成功载入（绿色对勾），哪些可能失败（红圈中的白色叉号，并被划掉）（由于列宽限制，Status 缩写作 S.）。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>导入中显示两笔错误账目和一笔证券不存在的账目。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/image3.png"></p>

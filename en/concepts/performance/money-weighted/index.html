@@ -4971,7 +4971,7 @@
 <p>$$\mathrm{MVB \times (1 + IRR)^{\frac{RD}{365}} + \sum_{t=1} ^{n}CF_t \times (1+IRR)^{\frac{RD_t}{365}} = MVE \qquad \text{(Eq 1)}}$$</p>
 <p>where <em>n</em> = the number of cash flows in the reporting period, CF<sub>t</sub> = the cash flow at time <em>t</em>, and RD<sub>t</sub> = the number of remaining days within the period after CF<sub>t</sub>. For MVB, RD equals the entire period, represented in days. To annualize the return rate, you need to divide the remaining days by 365. To calculate the periodic return rate for the entire period such as 2 years, divide by the number of days of the entire period; e.g. 730 days.</p>
 <p>Equation 1 closely resembles the calculation of Future Value. In Figure 1, assuming a 10% interest on your investments, the initial 1000 EUR capital will grow to a future value of 1331 EUR in three years. Additional cashflows of 500 EUR and 1000 EUR in the following years will result in 605 EUR and 1100 EUR respectively. The total Future Value of the investment will then be 3036 EUR in three years.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Visualisation of Future Value calculation.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-future-value.svg"> </p>
@@ -4983,7 +4983,7 @@
 <p>Unfortunately, there is no easy way to derive the value of IRR from Equation 1. Software tools such as Excel have functions like IRR and XIRR, that employ a brute-force approach, iteratively solving the equation with various "guesses" of IRR until a suitable match is identified. In the examples below we will use the Goal Seek method of Excel to illustrate the solution.</p>
 <h2 id="defining-the-cashflows">Defining the cashflows</h2>
 <p>The concept of cash flows appears to be straightforward: it refers to the cash that flows into or out of a system. However, let's consider the demo-portfolio-03 as an example (see Figure 2).</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Overview of transactions - Deposit (3x), Buy (3x), Dividend, and partial Sell and charts of share-1 and share-2.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/demo-portfolio-03-info.svg"> </p>
@@ -4999,7 +4999,7 @@
 <li><strong>Without fees and taxes (150 EUR)</strong>: This is the value that the 10 shares were worth at the time of purchase. If the security (account) is worth more or less in the future, this is the number to compare with. In this view, fees and taxes should not be taken into account in performance calculations.</li>
 </ul>
 <p>It turns out that Portfolio Performance takes an in-between stance. For the calculation of the performance of the whole portfolio, fees and taxes are included (e.g., 155 EUR). For the performance at the security and security account level, only fees are included, and taxes are left out.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>Defining all possible cash flows within a portfolio.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/transaction-cashflows.svg"> </p>
@@ -5040,7 +5040,7 @@
 </code></pre></div>
 <p>Figure 5 illustrates the calculation in Excel (<a href="../../../assets/demo-portfolio-03-calculation.xlsx">download workbook</a>). The initial cash flow of 155 EUR will have grown to 219.68 EUR, if the holding period was 878 days and the yearly interest rate was 15.60%. The second buy will increase from 84 EUR to 103.03 EUR. The profit of <code>share-2</code> appears smaller due to the smaller amount of holding days. The calculation of IRR can be simulated in Excel using the <code>Data &gt; Goal Seek method</code> (see Figure 4). The method tries to set the value of the calculated MVE (cell F11) to the observed MVE (manual input) by iteratively changing the value of IRR (cell F3), until a match (15.60%) is found.</p>
 <p>Please note that the individual calculated end values of the shares do not necessarily correspond with the observed individual end values. Compare for example the expected and observed value of <code>share-2</code>. The observed value (cell J9) is much higher. Only the sum of the whole portfolio match and the same calculated IRR is applied to all shares. Portfolio Performance can - of course- also calculate the IRR for individual securities; see below to calculate the performance of <a href="#irr-at-security-level">individual securities</a> and <a href="#irr-at-trade-level">trades</a>.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>IRR-calculation for three buy-transactions. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-caluclation-excel-buys-only.png"></p>
@@ -5052,7 +5052,7 @@
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>↓                 ↓                         ↓                         ↓               ↓
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>0 + 155*(1+0.2028)^(878/365) + 84*(1+0.2028)^(514/365) + 67*(1+0.2028)^(255/365) = 426.82`
 </code></pre></div>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>IRR-calculation for buy-sell-dividend transactions. </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-caluclation-excel-buys-dividend-sell.png"></p>
@@ -5082,13 +5082,13 @@
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>             ↓                         ↓                      ↓               ↓
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>177.94 x (1+IRR)^(730/365) + 84*(1+IRR)^(514/365) + 67*(1+IRR)^(255/365) = 426.82`
 </code></pre></div>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>IRR-calculation for a 2 year holding period (MVB &gt; 0).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-caluclation-excel-2y-period.png"></p>
 <h2 id="irr-at-security-level"><span style="color:orange">IRR at security level</span></h2>
 <p>The value of the IRR, calculated at portfolio level, doesn't say much about the performance of a specific security. For example, the IRR of <code>demo-portfolio-03</code> (3 years reporting period) is 20.28% (see Figure 5). The security IRR of <code>share-2</code> is 112.53% (see Figure 7 at the top). A quick look at Figure 7 (bottom) should clarify why: the security is acquired at the lowest price throughout the entire period. You can obtain the IRR for each security separately using the menu <code>View &gt; Reports &gt; Securities</code> (see Figure 7).</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>IRR-calculation for individual securities.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-calculation-securities.png"></p>
@@ -5129,7 +5129,7 @@
 </code></pre></div>
 <h3 id="example-6-a-security-with-multiple-transactions"><strong>Example 6</strong>: a security with multiple transactions</h3>
 <p>As can be seen in Figure 2, <code>share-1</code> has multiple transactions, 2x buy, partial sell and dividend. It's important to get the dates and cash flows correct, see Figure 9.</p>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>IRR-calculation for individual security with multiple transactions.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-calculation-multiple-securities.png"></p>
@@ -5151,7 +5151,7 @@
 <li>Portfolio Performance follows the <strong>FIFO principle</strong> (First-In; First-Out) to determine which shares will be sold. The 5 shares sold on <code>2023-04-12</code> correspond to those acquired on <code>2021-01-15</code>, rather than the ones obtained on <code>2022-01-14</code>.</li>
 </ul>
 </div>
-<p>&lt;figure-caption identifier="Figure"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Figure" class=pp-figure></p>
 <p>IRR-calculation for trades.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-view-reports-trade-irr-example.png"></p>

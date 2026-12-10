@@ -4532,7 +4532,7 @@
 <p>Um auf einen bestimmten Wert innerhalb dieser hierarchischen Struktur zuzugreifen, musst Du den Pfad von der Wurzel zum Element angeben. Um auf ein Element in einer Liste zuzugreifen, musst Du seinen Index verwenden, der eine Zahl ist, die seine Position in der Liste angibt. Der Index beginnt bei 0 für das erste Element. Um auf ein Element von einem Objekt aus zuzugreifen, musst Du seinen Schlüssel verwenden, der eine Zeichenkette ist, die seinen Namen im Objekt angibt. Der Schlüssel wird in doppelte Anführungszeichen "" eingeschlossen.</p>
 <p>Eine Abfragesprache wie <em>JSONPath</em> (von Portfolio Performance verwendet) stellt die Wurzel der JSON-Antwort mit einem $-Symbol dar. Um die Elemente im Pfad zu trennen, musst Du einen Punkt verwenden. Um zum Beispiel auf den Schlusskurs des zweiten Tages zuzugreifen, musst Du den Pfad <code>$[1].close</code> verwenden. Das bedeutet, dass Du mit der Wurzel $ beginnst, dann zum zweiten Element in der Liste <code>$[1]</code> gehst, das ein Objekt ist, und dann zum Wert mit dem Schlüssel "close" im Objekt <code>$[1].close</code> gehst, das eine Zahl ist.</p>
 <p>Du brauchst diesen JSON-Pfad, um den JSON Quote Feed Provider von Portfolio Performance zu vervollständigen. Verwende  die folgenden Parameter, um die historischen Kurse abzurufen (siehe auch Abbildung 1). Eine Erklärung der Bedeutung der verschiedenen Kursnotierungen findest Du unter Grundlagen &gt; <a href="../../../grundlagen/historische-kurse/">Historische Kurse</a>.</p>
-<p>&lt;figure-caption identifier="Abbildung"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Abbildung" class=pp-figure></p>
 <p>Server Antwort mit Kursdaten im JSON-Format (=2D.DE).</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/o2-json-parameter.png"></p>
@@ -4592,7 +4592,7 @@ Es enthält Metadaten des Wertpapiers, Unix-Zeitstempel der beiden abgerufenen D
 </ul>
 <p>Wenn Du das üben möchtest, nutzt Du am besten <a href="https://jsonpath.com/">JSONPath Online Evaluator</a>. Kopiere die JSON-Antwort in die Eingabemaske. Ein weiteres praktisches Tool <a href="https://jsonpathfinder.com/">JSONPath Finder</a>.</p>
 <p>Mit den oben genannten Informationen sollte es ein Leichtes sein, Kurse mit JSON abzurufen.</p>
-<p>&lt;figure-caption identifier="Abbildung"class=pp-figure&gt;</p>
+<p><figure-caption identifier="Abbildung" class=pp-figure></p>
 <p>JSON Kursdaten Parameter.</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/json-yahoo-parameter.png"></p>
@@ -4603,11 +4603,11 @@ Wer historische Daten von vor 10 Jahren und mehr benötigt (bspw. für das Track
 hat hier große Chancen fündig zu werden.</p>
 <p>Auf der Seite eines Assets kann man aktuell unter <code>Alle Kurse</code> ganz unten unter <code>Historische Kurse zu XYZ</code> 
 historische Daten von einem Monat direkt einsehen. Längere Zeiträume müssen als CSV Datei runter geladen werden.</p>
-<p>&lt;figure-caption identifier="Abbildung"class="pp-figure"&gt;</p>
+<p><figure-caption identifier="Abbildung" class="pp-figure"></p>
 <p>Alle Kurse anzeigen Onvista </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/screenshot_onvista_json_alle_kurse.png"></p>
-<p>&lt;figure-caption identifier="Abbildung"class="pp-figure"&gt;</p>
+<p><figure-caption identifier="Abbildung" class="pp-figure"></p>
 <p>Historische Kursdaten Onvista </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/screenshot_onvista_json_historische_Daten.png"></p>
@@ -4644,25 +4644,25 @@ Textfilter <code>eod_history?</code> ein. Zudem löscht man zuvor am besten einm
 <code>Clear Nework Logs</code>-Button. 
 So bekommt man beim Ausführen des Downloads nur die Calls angezeigt, die zum Download der
 CSV gehören. Nach dem erneuten Ausführen des Downloads, kann man den Download Call dann in Log-Liste sehen. </p>
-<p>&lt;figure-caption identifier="Abbildung"class="pp-figure"&gt;</p>
+<p><figure-caption identifier="Abbildung" class="pp-figure"></p>
 <p>Onvista API Call Developer Tools  </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/screenshot_onvista_json_developer_tools.png"></p>
 <p>Durch Anklicken des Calls, kann man den Call genauer betrachten und sich die URL aus den Call-Details
 kopieren. Den Teil <code>&amp;withEarnings=true</code> kann man dabei auslassen. </p>
-<p>&lt;figure-caption identifier="Abbildung"class="pp-figure"&gt;</p>
+<p><figure-caption identifier="Abbildung" class="pp-figure"></p>
 <p>Onvista JSON URL mittels Developer Tools beziehen </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/screenshot_onvista_json_developer_tools_details.png"></p>
 <p>Diese Url kann nun in Portfolio Performance als Kurs-Url eingetragen werden.</p>
-<p>&lt;figure-caption identifier="Abbildung"class="pp-figure"&gt;</p>
+<p><figure-caption identifier="Abbildung" class="pp-figure"></p>
 <p>Onvista JSON in Call Details </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/screenshot_onvista_json_settings_pp.png"></p>
 <h3 id="json-antwort-einsehen">JSON Antwort einsehen</h3>
 <p>Um die oben erläuterten JSON Pfade zu ermitteln, kann man die URL auch einfach in der Browser Adressbar eingeben und 
 man bekommt das JSON direkt im Browser angezeigt. Alternativ ist es auch im Tab <code>Response</code> in den Call-Details zu finden.</p>
-<p>&lt;figure-caption identifier="Abbildung"class="pp-figure"&gt;</p>
+<p><figure-caption identifier="Abbildung" class="pp-figure"></p>
 <p>Onvista JSON in Call Details </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/screenshot_onvista_json_developer_tools_details_json.png"></p>
@@ -4801,7 +4801,7 @@ Aus der Struktur ergeben sich folgenden Eingaben in Portfolio Performance:
 <h4 id="eingabe-in-portfolio-performance">Eingabe in Portfolio Performance</h4>
 <p>Wenn man die URL, den Datums- und den Kurs-Pfad angegeben hat, sollte Portfolio Performance bereits Kursdaten laden und 
 im Dialogfenster unten anzeigen. Die anderen Felder sind nicht zwingend notwendig. </p>
-<p>&lt;figure-caption identifier="Abbildung"class="pp-figure"&gt;</p>
+<p><figure-caption identifier="Abbildung" class="pp-figure"></p>
 <p>Finale Settings Portfolio Performance Onvista JSON </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/screenshot_onvista_json_settings_pp_final.png"></p>

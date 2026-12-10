@@ -4971,7 +4971,7 @@
 <p>$$\mathrm{MVB \times (1 + IRR)^{\frac{RD}{365}} + \sum_{t=1} ^{n}CF_t \times (1+IRR)^{\frac{RD_t}{365}} = MVE \qquad \text{(Eq 1)}}$$</p>
 <p>其中 <em>n</em> = 报告期内现金流的笔数，CF<sub>t</sub> = 时点 <em>t</em> 的现金流，RD<sub>t</sub> = CF<sub>t</sub> 之后至期末所剩的天数。对 MVB 而言，RD 等于整个期间的长度（以天计）。若要求年化收益率，需将剩余天数除以 365。若要计算整个期间（例如 2 年）的期间收益率，则应除以整个期间的天数，例如 730 天。</p>
 <p>公式 1 与未来值的计算非常相似。在图 1 中，假设你的投资年利率为 10%，初始本金 1000 EUR 在三年后会增长到未来值 1331 EUR。其后两年再分别投入 500 EUR 与 1000 EUR，届时将分别变为 605 EUR 与 1100 EUR。三年后，该投资的总未来值为 3036 EUR。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>未来值计算的可视化。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-future-value.svg"> </p>
@@ -4983,7 +4983,7 @@
 <p>遗憾的是，没有简便的方法从公式 1 中解出 IRR 的值。Excel 等软件工具提供 IRR、XIRR 之类的函数，它们采用试算法：用不同的 IRR「猜测值」反复代入公式求解，直到找到合适的匹配结果。在下面的示例中，我们将用 Excel 的单变量求解来说明求解过程。</p>
 <h2 id="defining-the-cashflows">定义现金流</h2>
 <p>现金流的概念看似浅显：它指流入或流出一个系统的现金。不过，我们以 demo-portfolio-03 为例来看（见图 2）。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>账目总览——存款（3 笔）、买入（3 笔）、股息与部分卖出，以及 share-1 与 share-2 的图表。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/demo-portfolio-03-info.svg"> </p>
@@ -4999,7 +4999,7 @@
 <li><strong>不含费用与税款（150 EUR）</strong>：这是这 10 份股票在买入时的价值。今后该证券（账户）更值钱或不值钱时，就与这个数字相比。按这种看法，绩效计算中不应计入费用与税款。</li>
 </ul>
 <p>事实证明，Portfolio Performance 取的是折中立场。计算整个投资组合的绩效时，费用与税款都计入（例如 155 EUR）；而在证券与证券账户层面，只计费用，不计税款。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>定义投资组合内所有可能的现金流。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/transaction-cashflows.svg"> </p>
@@ -5040,7 +5040,7 @@
 </code></pre></div>
 <p>图 5 展示了在 Excel 中的计算过程（<a href="../../../assets/demo-portfolio-03-calculation.xlsx">下载工作簿</a>）。若持有期为 878 天、年利率为 15.60%，初始现金流 155 EUR 将增长到 219.68 EUR。第二笔买入则从 84 EUR 增长到 103.03 EUR。<code>share-2</code> 的收益显得较小，是因为其持有天数更少。可以使用 Excel 的 <code>数据 &gt; 单变量求解</code> 来模拟 IRR 的计算（见图 4）。该方法的做法是：反复改变 IRR 的值（单元格 F3），使计算出的 MVE（单元格 F11）等于观测到的 MVE（手动输入值），直至找到匹配值（15.60%）。</p>
 <p>请注意，各份额单独计算出的期末值未必与实际观测到的期末值一致。比如比较一下 <code>share-2</code> 的预期值与观测值，观测值（单元格 J9）要高得多。只有整个投资组合的总和能够对上，且同一个算出的 IRR 被应用到所有份额上。当然，Portfolio Performance 也能针对单项证券计算 IRR；如何计算<a href="#irr-at-security-level">单项证券</a>与<a href="#irr-at-trade-level">头寸</a>的绩效，见下文。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>三笔买入账目的 IRR 计算。 </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-caluclation-excel-buys-only.png"></p>
@@ -5052,7 +5052,7 @@
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>↓                 ↓                         ↓                         ↓               ↓
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>0 + 155*(1+0.2028)^(878/365) + 84*(1+0.2028)^(514/365) + 67*(1+0.2028)^(255/365) = 426.82`
 </code></pre></div>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>买入—卖出—股息账目的 IRR 计算。 </p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-caluclation-excel-buys-dividend-sell.png"></p>
@@ -5082,13 +5082,13 @@
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>             ↓                         ↓                      ↓               ↓
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>177.94 x (1+IRR)^(730/365) + 84*(1+IRR)^(514/365) + 67*(1+IRR)^(255/365) = 426.82`
 </code></pre></div>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>2 年持有期的 IRR 计算（MVB &gt; 0）。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-caluclation-excel-2y-period.png"></p>
 <h2 id="irr-at-security-level"><span style="color:orange">证券层面的 IRR</span></h2>
 <p>在投资组合层面算出的 IRR，几乎说明不了某一项特定证券的绩效。例如，<code>demo-portfolio-03</code> 的 IRR（3 年报告期）为 20.28%（见图 5），而 <code>share-2</code> 的证券 IRR 为 112.53%（见图 7 上部）。看一眼图 7（下部）就能明白原因：该项证券是在整个期间内价格最低时买入的。你可以用菜单 <code>视图 &gt; 报告 &gt; 证券</code> 分别取得每项证券的 IRR（见图 7）。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>单项证券的 IRR 计算。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-calculation-securities.png"></p>
@@ -5129,7 +5129,7 @@
 </code></pre></div>
 <h3 id="example-6-a-security-with-multiple-transactions"><strong>示例 6</strong>：存在多笔账目的证券</h3>
 <p>如图 2 所示，<code>share-1</code> 存在多笔账目：2 次买入、部分卖出和股息。务必把日期和现金流弄清楚，见图 9。</p>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>存在多笔账目的单项证券的 IRR 计算。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/info-irr-calculation-multiple-securities.png"></p>
@@ -5151,7 +5151,7 @@
 <li>Portfolio Performance 遵循<strong>先进先出原则</strong>来判断卖出的是哪些份额。2023-04-12 卖出的 5 份对应的是 2021-01-15 取得的那部分，而不是 2022-01-14 取得的那部分。</li>
 </ul>
 </div>
-<p>&lt;figure-caption identifier="图："class=pp-figure&gt;</p>
+<p><figure-caption identifier="图：" class=pp-figure></p>
 <p>头寸的 IRR 计算。</p>
 <p><figure-caption-end></figure-caption-end></p>
 <p><img alt="" src="../images/mnu-view-reports-trade-irr-example.png"></p>
