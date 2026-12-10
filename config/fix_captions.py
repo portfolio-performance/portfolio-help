@@ -4,11 +4,17 @@ import re
 print("[fix_captions] Hook loaded!")
 
 
+PREFIX_BY_IDENT = {
+    "Abbildung": "Abbildung {i}.",
+    "Figure": "Figure {i}.",
+    "图": "图 {i}：",
+}
+
 def on_post_page(output, **kwargs):
     if "figure-caption" not in output:
         return output
 
-    # 1. Falls escaped, wiederherstellen + Leerzeichen vor class= ergänzen
+    # 1. Escaped Tags 
     output = re.sub(
         r"&lt;figure-caption\b(.*?)&gt;",
         lambda m: f"<figure-caption{html.unescape(m.group(1))}>",
@@ -20,25 +26,53 @@ def on_post_page(output, **kwargs):
         output,
     )
 
-    # 2. Schnelles, lineares Regex (ohne Backtracking-Gefahr, max. 800 Zeichen Abstand)
-    pattern = re.compile(
+    
+    counter = [0]
+
+    # 2. Case A: mkdocs-caption has <figure> with wrong caption 
+    pattern_fig = re.compile(
         r'<p>\s*<figure-caption\b([^>]*)>\s*</p>\s*'
         r'<p>([^<]{1,400})</p>'
         r'([\s\S]{0,600}?)'
-        r'<figure([^>]*)>\s*<figcaption([^>]*)>(\w+\s+\d+\.)[^<]*</figcaption>\s*(.*?)</figure>',
+        r'<figure([^>]*)>\s*<figcaption([^>]*)>([^\d<]{1,25}(\d+)[.:：]?)[^<]*</figcaption>\s*(.*?)</figure>',
     )
 
-    def _replace(m):
+    def _replace_fig(m):
         raw_attrs = re.sub(r'\bidentifier="[^"]*"', '', m.group(1)).strip()
         caption_text = m.group(2).strip()
         between = m.group(3)
         fig_attrs = m.group(4)
         cap_attrs = m.group(5)
         prefix = m.group(6).strip()
-        inner = m.group(7).strip()
+        counter[0] = int(m.group(7))
+        inner = m.group(8).strip()
 
         merged = f"{fig_attrs} {raw_attrs}".strip()
         fig_attr_str = f" {merged}" if merged else ""
         return f'{between}<figure{fig_attr_str}><figcaption{cap_attrs}>{prefix} {caption_text}</figcaption>{inner}</figure>'
 
-    return pattern.sub(_replace, output)
+    output = pattern_fig.sub(_replace_fig, output)
+
+    # 3. Case B:  <p><img ...></p> 
+    pattern_img = re.compile(
+        r'<p>\s*<figure-caption\b([^>]*)>\s*</p>\s*'
+        r'<p>([^<]{1,400})</p>\s*'
+        r'<p>\s*(<img\b[^>]*>)\s*</p>',
+    )
+
+    def _replace_img(m):
+        attrs_raw = m.group(1)
+        ident_m = re.search(r'identifier="([^"]*)"', attrs_raw)
+        ident = ident_m.group(1) if ident_m else "Figure"
+
+        counter[0] += 1
+        tmpl = PREFIX_BY_IDENT.get(ident, f"{ident} {{i}}.")
+        prefix = tmpl.format(i=counter[0])
+
+        clean_attrs = re.sub(r'\bidentifier="[^"]*"', '', attrs_raw).strip()
+        caption_text = m.group(2).strip()
+        img = m.group(3).strip()
+        fig_attr_str = f" {clean_attrs}" if clean_attrs else ""
+        return f'<figure{fig_attr_str}><figcaption>{prefix} {caption_text}</figcaption>{img}</figure>'
+
+    return pattern_img.sub(_replace_img, output)
