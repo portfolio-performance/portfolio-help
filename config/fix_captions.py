@@ -1,8 +1,7 @@
 import html
 import re
 
-print("[fix_captions] Hook loaded!")
-
+print("[fix_captions] Hook erfolgreich geladen!")
 
 PREFIX_BY_IDENT = {
     "Abbildung": "Abbildung {i}.",
@@ -14,7 +13,7 @@ def on_post_page(output, **kwargs):
     if "figure-caption" not in output:
         return output
 
-    # 1. Escaped Tags 
+    # 1. Escaped Tags wiederherstellen & Leerzeichen vor class= ergänzen
     output = re.sub(
         r"&lt;figure-caption\b(.*?)&gt;",
         lambda m: f"<figure-caption{html.unescape(m.group(1))}>",
@@ -26,10 +25,9 @@ def on_post_page(output, **kwargs):
         output,
     )
 
-    
     counter = [0]
 
-    # 2. Case A: mkdocs-caption has <figure> with wrong caption 
+    # 2. Fall A: mkdocs-caption hat schon ein <figure> mit falscher Caption gebaut (eingerückt in Listen)
     pattern_fig = re.compile(
         r'<p>\s*<figure-caption\b([^>]*)>\s*</p>\s*'
         r'<p>([^<]{1,400})</p>'
@@ -53,11 +51,12 @@ def on_post_page(output, **kwargs):
 
     output = pattern_fig.sub(_replace_fig, output)
 
-    # 3. Case B:  <p><img ...></p> 
+    # 3. Fall B: Normales Bild im Fließtext (ohne <figure> von mkdocs-caption)
     pattern_img = re.compile(
         r'<p>\s*<figure-caption\b([^>]*)>\s*</p>\s*'
-        r'<p>([^<]{1,400})</p>\s*'
-        r'<p>\s*(<img\b[^>]*>)\s*</p>',
+        r'<p>(.*?)</p>'
+        r'([\s\S]{0,250}?)'
+        r'(<img\b[^>]*>)',
     )
 
     def _replace_img(m):
@@ -71,8 +70,8 @@ def on_post_page(output, **kwargs):
 
         clean_attrs = re.sub(r'\bidentifier="[^"]*"', '', attrs_raw).strip()
         caption_text = m.group(2).strip()
-        img = m.group(3).strip()
+        img_tag = m.group(4).strip()
         fig_attr_str = f" {clean_attrs}" if clean_attrs else ""
-        return f'<figure{fig_attr_str}><figcaption>{prefix} {caption_text}</figcaption>{img}</figure>'
+        return f'<figure{fig_attr_str}><figcaption>{prefix} {caption_text}</figcaption>{img_tag}</figure>'
 
     return pattern_img.sub(_replace_img, output)
