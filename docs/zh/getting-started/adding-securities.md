@@ -8,6 +8,10 @@ title: 添加证券
 
     证券是一种具有价值、可在各方之间交易的金融工具。证券大致可分为：债务证券（例如银行券、债券与债券凭证）、权益证券（例如普通股）、衍生品（例如远期、期货、期权与互换）[\[来源：维基百科\]](<https://en.wikipedia.org/wiki/Security_ (finance)>)。
 
+图： 创建新证券后的主界面。{class=pp-figure}
+
+![](images/wertpapier-anlegen.gif)
+
 图： 创建新投资组合后的主界面。{class=pp-figure}
 
 ![](images/adding-securties-starting-screen.svg)
