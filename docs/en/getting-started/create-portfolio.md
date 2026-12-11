@@ -24,7 +24,8 @@ You can quickly create a Portfolio Performance file using a wizard to guide you 
     When at least one security account with a reference account has been created, the `Finish` button becomes available. Don't worry about the next steps if you don't understand what they are about.
 
     !!! note
-        If you have an existing portfolio, Portfolio Performance supports importing CSV files to quickly add securities, buy and sell transactions, and payments. See [this tutorial](https://portfolio-performance.info) for importing a portfolio and dividends.
+        If you have an existing portfolio, Portfolio Performance supports importing CSV files to quickly add securities, buy and sell transactions, and payments. See [this tutorial](https://forum.portfolio-performance.info/t/import-csv-file/17123)
+ for importing a portfolio and dividends.
 
 - **Step 3**
 
