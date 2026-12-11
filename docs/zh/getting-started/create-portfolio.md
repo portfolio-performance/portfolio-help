@@ -24,7 +24,7 @@ title: 创建你的投资组合
     一旦创建了至少一个带有关联账户的证券账户，`完成` 按钮即可使用。若你还不清楚后续步骤的内容，不必担心。
 
     !!! note
-        如果你已有一个现成的投资组合，Portfolio Performance 支持导入 CSV 文件，从而快速添加证券、买卖账目与各类收入。关于导入投资组合与股息，请见[此教程](https://portfolio-performance.info)。
+        如果你已有一个现成的投资组合，Portfolio Performance 支持导入 CSV 文件，从而快速添加证券、买卖账目与各类收入。关于导入投资组合与股息，请见[此教程](https://forum.portfolio-performance.info/t/import-csv-file/17123)。
 
 - **步骤 3**
 
