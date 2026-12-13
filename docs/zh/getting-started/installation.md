@@ -9,11 +9,11 @@ changes:
 
 Portfolio Performance 提供 macOS、Windows 与 Linux 版本。你可以按下述方式下载该应用程序。获取最新版本最简便的办法，通常是通过[主页](https://www.portfolio-performance.info/)上提供的安装文件。主页上也有发布说明的链接。
 
-# 文件名中的版本号
+## 文件名中的版本号
 
 在安装程序与 ZIP 文件的文件名中，通常会看到形如 `X.X.X` 的版本号。第一个数字（`X`）代表主版本号；较大的变更或新的核心功能会使其递增。第二个数字（`XX`）表示次版本号，通常包含新功能或改进。第三个数字（`X`）表示修订版本号，多半包含缺陷修复与小幅改进。
 
-# Windows
+## Windows
 
 在 Windows 上安装 Portfolio Performance 主要有两种方式：使用安装程序，或使用 ZIP 文件。
 
@@ -33,7 +33,7 @@ Portfolio Performance 提供 macOS、Windows 与 Linux 版本。你可以按下�
 
 **关于 32 位与 64 位 Windows：** 主页上提供的 Portfolio Performance 安装程序与 ZIP 文件通常都可在 64 位 Windows 上运行。**请注意，对 32 位 Windows 的支持与维护已经终止。** 应用程序本身基于 Java，由 Java 处理底层系统架构。如果遇到任何问题，请确认已安装兼容的 Java 版本（通常是最新推荐版本）。
 
-# macOS
+## macOS
 
 在 macOS 上，你既可以通过 DMG 文件手动安装 Portfolio Performance，也可以使用 Brew 或 MacPorts 等包管理器安装。
 
@@ -63,7 +63,7 @@ Portfolio Performance 提供 macOS、Windows 与 Linux 版本。你可以按下�
 
 这些包管理器会一并处理 Portfolio Performance 的下载与安装，以及所需的全部依赖项。
 
-# Linux
+## Linux
 
 在 Linux 上安装 Portfolio Performance，推荐通过 [Flathub](https://flathub.org/apps/info.portfolio_performance.PortfolioPerformance) 使用 Flatpak。
 
@@ -92,13 +92,13 @@ Portfolio Performance 提供 macOS、Windows 与 Linux 版本。你可以按下�
     （将 `PortfolioPerformance-*.tar.gz` 替换为实际文件名。）
 4.  要运行 Portfolio Performance，请在终端中进入解压后的目录，执行主应用程序文件（通常是一个名为 `PortfolioPerformance` 或类似名称的 shell 脚本）。你可能想创建一个桌面快捷方式以便访问。
 
-# GitHub
+## GitHub
 
 Portfolio Performance 的安装文件在作者的 [GitHub 仓库](https://github.com/portfolio-performance/portfolio/releases)中也提供。如果你需要下载应用程序的某个较早版本，这会很有用。只需点击左侧的所需版本号即可访问下载链接。
 
 如果你有意参与 Portfolio Performance 的开发，可在[贡献规则](https://github.com/portfolio-performance/portfolio/blob/master/CONTRIBUTING.md#project-setup)中找到如何编辑与编译源代码的说明。
 
-# Workspace 目录
+## Workspace 目录
 
 *Workspace* 目录存放临时信息，例如当前窗口尺寸、最近打开的文件与目录，以及其他运行时信息。
 

@@ -4,7 +4,7 @@ title: Managing bonds
 
 A bond is a financial instrument that represents a debt obligation. When an entity, such as a government or corporation, issues a bond, they are borrowing money from investors. In return, they promise to pay back the principal amount along with periodic interest payments over a specified period [[1](https://www.investopedia.com/articles/bonds/08/bond-market-basics.asp)]. Bonds are not well-supported in Portfolio Performance, but with a few simple workarounds mentioned in the [German forum](https://forum.portfolio-performance.info/t/verbuchung-von-anleihen/1537/43), you can manage them effectively.
 
-# Adding the bond as a security.
+## Adding the bond as a security.
 
 Let's assume you've purchased a Volkswagen bond. You received the following banknote as shown in Figure 1.
 
@@ -16,7 +16,7 @@ Figure: Banknote of buying a bond.{pp-figure}
 
 Before you can add the buying transaction, you must [create the security](../adding-securities.md) in the Securities account. Searching for the ISIN in Portfolio Performance does not yield any results, and searching by name returns the tradable Volkswagen shares. Therefore, you'll need to create an empty instrument and manually input the information for the bond. Historical bond prices aren't particularly crucial since the bond will ultimately be redeemed at 100% upon maturity.  However, -if necessary- they can be [downloaded in table format](../../how-to/downloading-historical-prices/table-website.md) from for example the [ariva.de website ](https://www.ariva.de/XS1972547696/kurse/historische-kurse?go=1&boerse_id=1&month=&clean_bezug=1). It's important to note that bond prices in historical records are typically expressed as percentages, ranging from 0 to 100%, rather than in a specific currency like EUR, as is common for shares.
 
-# Recording the buy transaction
+## Recording the buy transaction
 
 Since historical prices are represented as numbers from 0 to 100, you can use this format also for the buying price. At maturity date, the bond will value 5000 EUR with a price of 100%. In terms of `shares` and `quotes`, this means that you will receive the value of 50 shares x 100 EUR. However, you buy the security at 91.76% (see banknote in Figure 1). The Gross Value becomes 50 x 91.76 EUR = 4588 EUR. Fees and taxes can be registered as usual.
 
@@ -38,7 +38,7 @@ To process the accrued interest correctly, there are a few options; (see [discus
 
 3. The buy transaction of the bond security is recorded without the accrued interest. To handle the accrued interest, you transfer the correct amount (8.01 EUR), from the deposit account associated with the security to a separate deposit account. During the first interest payment, the accrued interest amount then is transferred back to the original deposit account associated with the security. 
 
-# Recording the interest payment
+## Recording the interest payment
 
 The `Transaction > Interest` option is designed for recording interest payments on deposit accounts. While it could be utilized for recording bond interest payments, it lacks the ability to specify the security from which the interest originated. Consequently, the deposit account would aggregate all interest payments, without the ability to attribute a particular interest payment to the performance of a specific security.
 

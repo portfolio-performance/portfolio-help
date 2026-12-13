@@ -3,7 +3,7 @@ title: 记录买入账目
 ---
 当你收到银行或券商发来的账目明细通知（如图 1 所示）时，你需要在 PP 中记录这笔账目。如果它是以纸质形式送达的，你就必须手动录入。否则，你可以尝试[导入](../../reference/file/import/csv-import.md)该笔账目。
 
-# 单币种账目 {#transaction-with-one-currency}
+## 单币种账目 {#transaction-with-one-currency}
 
 图 1 中的账目只涉及一种货币。证券与现金账户使用相同货币（EUR），无需进行货币换算。
 
@@ -43,7 +43,7 @@ title: 记录买入账目
 - 事后修改*借记金额*会改变总价值，进而使买价随之调整。份额数保持不变。
 - 事后修改*总价值*会改变借记金额与买价。费用、税款与份额数不受影响。
 
-# 双币种账目 {#transaction-with-two-currencies}
+## 双币种账目 {#transaction-with-two-currencies}
 
 如果你想以外币买入股份，有两种选择。要么你在某个现金账户中持有该外币的所需金额；要么你需要先[存入](deposit.md#making-a-deposit)一笔该货币，或先把另一种货币[换算](deposit.md#transfer-between-two-currencies)成该外币。
 

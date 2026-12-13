@@ -10,7 +10,7 @@ changes:
         - Update instructions
 ---
 
-# Request for a New PDF Importer
+## Request for a New PDF Importer
 
 If Portfolio Performance doesn't have a PDF importer for your bank or broker, or for the specific type of transaction you need, you can request the development of this importer. Since Portfolio Performance developers don't have access to every bank or broker, you — as a user — must provide some sample PDF documents with **real** but **anonymised** examples of transactions with that specific bank or broker.
 
@@ -131,7 +131,7 @@ A developer will respond to your request. Once the importer is ready, it will be
 
 ---
 
-# Video Tutorial
+## Video Tutorial
 
 <video width="100%" controls>
   <source src="../../assets/videos/request-importer/PP-request-importer.mp4" type="video/mp4">
