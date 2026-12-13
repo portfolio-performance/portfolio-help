@@ -896,8 +896,24 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
-        
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    债券
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -915,6 +931,56 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        添加债券证券
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        记录买入账目
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recording-the-interest-payment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        记录利息支付
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -4594,8 +4660,47 @@
   
   
   
-    
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        添加债券证券
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        记录买入账目
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recording-the-interest-payment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        记录利息支付
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -4620,12 +4725,14 @@
   
 
 
+  <h1>债券</h1>
+
 <p>债券是一种代表债务义务的金融工具。当某个实体（例如政府或公司）发行债券时，他们是在向投资者借钱。作为回报，他们承诺在约定期限内偿还本金，并定期支付利息 [<a href="https://www.investopedia.com/articles/bonds/08/bond-market-basics.asp">1</a>]。Portfolio Performance 对债券的支持不算完善，但借助<a href="https://forum.portfolio-performance.info/t/verbuchung-von-anleihen/1537/43">德文论坛</a>中提到的几种简单变通办法，你仍可以有效地管理债券。</p>
-<h1 id="_1">添加债券证券</h1>
+<h2 id="_1">添加债券证券</h2>
 <p>假设你买入了一只大众汽车债券。你收到了如图 1 所示的如下银行通知。</p>
 <figure pp-figure><figcaption>图： 1. 买入债券的银行通知。</figcaption><img alt="" src="../../../images/info-bank-note-bond-vw.svg"></figure></p>
 <p>在添加买入账目之前，你必须先在证券中<a href="../../adding-securities/">创建该证券</a>。在 Portfolio Performance 中搜索该债券的 ISIN 不会有任何结果，按名称搜索则返回可交易的 Volkswagen 股票。因此，你需要创建一个空的金融工具并手动输入债券信息。债券的历史价格并非特别关键，因为债券最终会在到期时按 100% 兑付。不过——如有需要——你确实可以从例如 <a href="https://www.ariva.de/XS1972547696/kurse/historische-kurse?go=1&amp;boerse_id=1&amp;month=&amp;clean_bezug=1">ariva.de 网站</a><a href="../../../how-to/downloading-historical-prices/table-website/">以表格形式下载</a>它们。需要注意的一点是，历史记录中的债券价格通常以百分比表示，取值范围从 0 到 100%，而不是像股票那样以某种具体货币（如 EUR）表示。</p>
-<h1 id="_2">记录买入账目</h1>
+<h2 id="_2">记录买入账目</h2>
 <p>由于历史价格以 0 到 100 之间的数字表示，你也可以用这种格式表示买入价格。到期时，该债券的价值为 5000 EUR，价格为 100%。就<code>份额数</code>与<code>报价</code>而言，这意味着你将获得 50 份 x 100 EUR 的价值。然而，你是以 91.76% 的价格买入该证券的（见图 1 中的银行通知）。总价值变为 50 x 91.76 EUR = 4588 EUR。费用与税款照常登记即可。</p>
 <p>图 1 所示的债券于 2027 年 10 月 1 日到期，年利率 2.25%，每年 10 月 1 日付息一次。由于你是在 10 月 27 日（起息日）取得该债券的，因此已经累计了 26 天的应计利息。按 2.25% 的利率计算，这相当于 5000 EUR * 2.25% * 26/365，即 8.01 EUR。你必须在购买日向卖方支付这笔应计利息，但会在 2023 年 10 月 1 日的首次付息时把它收回。</p>
 <p>要正确处理这笔应计利息，有几个可选方案（若干变体见论坛中的<a href="https://forum.portfolio-performance.info/t/verbuchung-von-anleihen/1537/43">讨论</a>）。</p>
@@ -4642,7 +4749,7 @@
 <p>记录该债券证券的买入账目时不包含应计利息。为处理这笔应计利息，你把正确的金额（8.01 EUR）从与该证券关联的现金账户转入另一个独立的现金账户。首次付息时，再把该应计利息金额转回与该证券关联的原现金账户。</p>
 </li>
 </ol>
-<h1 id="recording-the-interest-payment">记录利息支付</h1>
+<h2 id="recording-the-interest-payment">记录利息支付</h2>
 <p><code>账目 &gt; 利息</code> 选项专为记录现金账户上的利息支付而设计。虽然它也可以用来记录债券的利息支付，但它无法指明利息来自哪只证券。其结果是，现金账户会把全部利息支付汇总在一起，无法把某笔利息支付归属于某只特定证券的绩效。</p>
 <p>一种更好、尽管略显反直觉的做法，是把该账目记录为 <code>账目 &gt; 股息</code>。股息与某只特定证券（本例中为一只债券）绑定，从而确保该债券的绩效计算准确。根据你先前为买入所选择的记录方式，可以进行以下三笔账目。</p>
 <ol>
@@ -4675,7 +4782,7 @@
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年9月30日 06:00:02 CEST">2026年9月30日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月13日 23:12:02 CET">2026年12月13日</span>
   </span>
 
     

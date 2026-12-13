@@ -784,8 +784,24 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
-        
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    买入证券
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -803,6 +819,45 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#transaction-with-one-currency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        单币种账目
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#transaction-with-two-currencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        双币种账目
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -4594,8 +4649,36 @@
   
   
   
-    
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#transaction-with-one-currency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        单币种账目
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#transaction-with-two-currencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        双币种账目
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -4620,8 +4703,10 @@
   
 
 
+  <h1>买入证券</h1>
+
 <p>当你收到银行或券商发来的账目明细通知（如图 1 所示）时，你需要在 PP 中记录这笔账目。如果它是以纸质形式送达的，你就必须手动录入。否则，你可以尝试<a href="../../../reference/file/import/csv-import/">导入</a>该笔账目。</p>
-<h1 id="transaction-with-one-currency">单币种账目</h1>
+<h2 id="transaction-with-one-currency">单币种账目</h2>
 <p>图 1 中的账目只涉及一种货币。证券与现金账户使用相同货币（EUR），无需进行货币换算。</p>
 <p><figure id="_figure-1"><figcaption>图 1： 银行就你的买入账目出具的纸质通知。</figcaption><img alt="" class="pp-figure" src="../../../images/info-bank-note-share-heidelberg.svg"></figure></p>
 <p>有了这份通知，你就可以把账目详情录入 PP。图 2 显示了用于录入信息的输入面板。该证券（Heidelberg Materials）以 EUR 计价，这笔账目通过 <code>broker-1</code> 证券账户与 <code>broker-1 (EUR)</code> 现金账户处理。<a href="../sell/">卖出账目</a>的示例则涉及更复杂的设置：证券以 USD 计价，但账目通过 EUR 的现金账户处理。</p>
@@ -4655,7 +4740,7 @@
 <li>事后修改<em>借记金额</em>会改变总价值，进而使买价随之调整。份额数保持不变。</li>
 <li>事后修改<em>总价值</em>会改变借记金额与买价。费用、税款与份额数不受影响。</li>
 </ul>
-<h1 id="transaction-with-two-currencies">双币种账目</h1>
+<h2 id="transaction-with-two-currencies">双币种账目</h2>
 <p>如果你想以外币买入股份，有两种选择。要么你在某个现金账户中持有该外币的所需金额；要么你需要先<a href="../deposit/#making-a-deposit">存入</a>一笔该货币，或先把另一种货币<a href="../deposit/#transfer-between-two-currencies">换算</a>成该外币。</p>
 <p>图 4 显示了银行就买入 USD 股份出具的纸质通知。由于费用与税款须以 EUR 结算（因为这是一家欧洲银行），且投资组合用于报告的基准货币也是 EUR，USD 的总金额也会被换算为 EUR。</p>
 <figure class="pp-figure"><figcaption>图： 1. 以某种外币买入股份的纸质通知。</figcaption><img alt="" src="../../../images/info-bank-note-share-adobe.svg"></figure></p>
@@ -4684,7 +4769,7 @@
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年9月30日 06:00:02 CEST">2026年9月30日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月13日 23:12:02 CET">2026年12月13日</span>
   </span>
 
     
