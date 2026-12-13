@@ -7,7 +7,7 @@ changes:
     description: Updated from Java 17 to Java 21, removed images as they are too complex to maintain and add no value, synchronized the installation process between German and English
   - date: 2026-12-03
     author: stoeggich
-    description: Added a launcher (desktop entry) for the manual installation on Linux, corrected the installation folder of the archive
+    description: Added a desktop entry for the manual installation on Linux, corrected the installation folder of the archive
 ---
 
 Portfolio Performance is available for macOS, Windows, and Linux. You can download the application in various ways as described below. The easiest way to get the latest version is usually via the installation files linked on the [homepage](https://www.portfolio-performance.info/). There you will also find a link to the release notes.
@@ -93,9 +93,9 @@ The recommended method for installing Portfolio Performance on Linux is via Flat
     sudo tar -xzf PortfolioPerformance-*.tar.gz -C /opt/
     ```
     (Replace `PortfolioPerformance-*.tar.gz` with the actual file name).
-4.  To run Portfolio Performance, navigate to the extracted directory in the terminal and execute the main application file (usually a shell script named `PortfolioPerformance` or similar). To start Portfolio Performance from the application menu, create a launcher as described below.
+4.  To run Portfolio Performance, navigate to the extracted directory in the terminal and execute the main application file (usually a shell script named `PortfolioPerformance` or similar). To start Portfolio Performance from the application menu, create a desktop entry as described below.
 
-**Create a Launcher (Manual Installation):**
+**Create a Desktop Entry (Manual Installation):**
 
 Extracting the archive does not add Portfolio Performance to the application menu of your desktop. To do so, create a desktop entry:
 
@@ -114,7 +114,7 @@ Extracting the archive does not add Portfolio Performance to the application men
 2.  Log out and log in again. Portfolio Performance now appears in the application menu.
 
 !!! note "Icon in the taskbar"
-    The line `StartupWMClass=Portfolio Performance` tells the desktop which window belongs to the launcher. Without it, some desktops such as Cinnamon (Linux Mint) show no or a generic icon in the taskbar.
+    The line `StartupWMClass=Portfolio Performance` tells the desktop which window belongs to the desktop entry. Without it, some desktops such as Cinnamon (Linux Mint) show no or a generic icon in the taskbar.
 
 # GitHub
 
