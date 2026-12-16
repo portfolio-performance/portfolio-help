@@ -1,10 +1,5 @@
 ---
 title: Getting Started
-description: Introduction to Portfolio Performance – installation, setup, management, and first analyses.
-changes:
-  - date: 2025-05-03
-    author: Nirus2000
-    description: Correction of spelling mistakes, remove spaces
 ---
 
 To track, evaluate, and manage your securities, Portfolio Performance needs the basic data about your securities accounts and past transactions. After that, you can immediately perform your first evaluations and analyze your portfolio and its performance from various perspectives.

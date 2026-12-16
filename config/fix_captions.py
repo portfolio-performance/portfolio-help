@@ -13,7 +13,7 @@ def on_post_page(output, **kwargs):
     if "figure-caption" not in output:
         return output
 
-    # 1. Escaped Tags wiederherstellen & Leerzeichen vor class= ergänzen
+    # 1. Escaped Tags before
     output = re.sub(
         r"&lt;figure-caption\b(.*?)&gt;",
         lambda m: f"<figure-caption{html.unescape(m.group(1))}>",
@@ -27,7 +27,7 @@ def on_post_page(output, **kwargs):
 
     counter = [0]
 
-    # 2. Fall A: mkdocs-caption hat schon ein <figure> mit falscher Caption gebaut (eingerückt in Listen)
+    # 2. Case A: mkdocs-caption with <figure> 
     pattern_fig = re.compile(
         r'<p>\s*<figure-caption\b([^>]*)>\s*</p>\s*'
         r'<p>([^<]{1,400})</p>'
@@ -51,7 +51,7 @@ def on_post_page(output, **kwargs):
 
     output = pattern_fig.sub(_replace_fig, output)
 
-    # 3. Fall B: Normales Bild im Fließtext (ohne <figure> von mkdocs-caption)
+    # 3. Case B: no <figure> from mkdocs-caption
     pattern_img = re.compile(
         r'<p>\s*<figure-caption\b([^>]*)>\s*</p>\s*'
         r'<p>(.*?)</p>'

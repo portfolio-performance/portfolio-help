@@ -1,7 +1,13 @@
 ---
 title: How-to
 ---
-The *how-to* section demonstrates the features and functions of the *Portfolio Performance* program in a real-world context. Check the sidebar (or click the <span style="color:red">:material-menu:</span> menu if it is collapsed) to view all topics. A brief summary of each topic, listed in alphabetical order, is provided below.
+![Documentation framework](../images/docu_framework.svg){class=align-right style="width:50%"}
+
+The *how-to* section of the manual is intended to help you use all the features and functions of Portfolio Performance in a real working environment. In contrast to the *Getting started* section, which is more general and uses simplified examples, the *how-to* section shows you how to use the program in a real environment with real data.
+
+The *how-to* section covers topics such as [different curriencies](../reference/file/currency.md), [reinvesting dividends](handling-choice-dividend.md), recording [stock splits](recording-stock-split.md) and [spin-offs](recording-spin-off.md), [downloading historical prices](downloading-historical-prices/index.md) from various sources, and much more.
+
+Check the sidebar (or click the <span style="color:red">:material-menu:</span> menu if it is collapsed) to view all topics. A brief summary of each topic, listed in alphabetical order, is provided below.
 
 - [Benchmarking your portfolio](./benchmarking.md): Benchmarking involves comparing your portfolio's performance against financial indexes like the *S&P 500*. This section explains how to find and add indexes from sources like Yahoo Finance and investing.com. It also covers displaying benchmarks in performance charts and comparing your portfolio's performance to these benchmarks.
 
@@ -23,6 +29,12 @@ The *how-to* section demonstrates the features and functions of the *Portfolio P
 
 - [User Interface Overview](user-interface.md)
 Describes the elements of the Portfolio Performance user interface, such as the menu bar, sidebar, dual-pane layouts, tables within the main pane, and keyboard shortcuts for essential functions.
+- [Booking of management fees](./fees-on-shares.md): Some brokers charge management fees, typically an annual percentage of the portfolio value, which they collect by selling a small portion of your shares. This page explains how to record such fees with a single delivery transaction so that the total delivery amount is zero.
+
+- [Keyboard shortcuts](./shortcuts.md): An overview of the most important keyboard shortcuts in Portfolio Performance, such as Ctrl+G or Cmd+G for the command palette, Ctrl+F for search, and Ctrl+U, K to update the historical prices of all securities.
+
+
+The *how-to* guides are not a substitute for the tutorials, which provide a more comprehensive and pedagogical introduction to the program. They are also not a substitute for the *Basic concepts* and *Reference manual* sections, which explain the theoretical foundations and the technical details of the program. The *how-to* section is intended to complement these other sections by providing practical guides and tips for effective use of the program.
 
 Most tips and tricks are initially discussed on the [Portfolio Performance forum](https://forum.portfolio-performance.info). Regularly checking this forum will provide you with valuable insights into the Portfolio Performance program. It's worth noting that a significant portion of the information on the forum is in German, but you can use your browser's translation function to understand it in your preferred language.
 

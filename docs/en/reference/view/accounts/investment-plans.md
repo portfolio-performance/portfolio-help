@@ -43,7 +43,7 @@ With a Security Purchase/Delivery investment plan, you can regularly acquire a s
 
 It's important to note the distinction between purchase and delivery when selecting the cash account. If you want to acquire the security through delivery, you should use the `(Inbound Delivery)` option. On the other hand, if you want to purchase the security, you should use the name of an existing cash account from which the funds will be withdrawn.
 
-The following fields/columns are displayed in the main pane (see Figure 1): `Name`, `Security`, `Securities Account`, `Account`, `Start Date`, `Last Execution`, `Next Execution`, `Interval`, `Auto-Generate`, `Amount`, and `Fees`. Most fields are self-explanatory. The `Auto-Generate` field is automatically set when the `Create transactions automatically when opening the file` option is selected during the initial creation of the plan. Two additional fields, `Notes` and `Attributes`, can be added using the `Show or Hide` button (gear symbol at the top right). For information on how to manipulate individual columns, please refer to the [All Transactions section](../accounts/all-transactions.md/#settings) in the manual.
+The following fields/columns are displayed in the main pane (see Figure 1): `Name`, `Security`, `Securities Account`, `Account`, `Start Date`, `Last Execution`, `Next Execution`, `Interval`, `Auto-Generate`, `Amount`, and `Fees`. Most fields are self-explanatory. The `Auto-Generate` field is automatically set when the `Create transactions automatically when opening the file` option is selected during the initial creation of the plan. Two additional fields, `Notes` and `Attributes`, can be added using the `Show or Hide` button (gear symbol at the top right). For information on how to manipulate individual columns, please refer to the [All Transactions section](../accounts/all-transactions.md#settings) in the manual.
 
 ### Interest Plan
 
@@ -91,4 +91,4 @@ You can edit or delete some or all of the generated transactions without affecti
 
 If the most recently generated transaction is deleted, the `Last Execution` field in the main pane will also be cleared.
 
-The chart menu in the Investment Plans view is identical to the chart menu in the [All Securities menu](../../../reference/view/securities/all-securities.md/#chart-menu). The same applies to the Historical Prices.
+The chart menu in the Investment Plans view is identical to the chart menu in the [All Securities menu](../../../reference/view/securities/all-securities.md#chart-menu). The same applies to the Historical Prices.

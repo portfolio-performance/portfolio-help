@@ -6,7 +6,7 @@ To assess the performance of your portfolio, it's essential to have historical p
 
 Figure: Menu Online.{class=pp-figure}
 
-![](./mnu-online.png)
+![](images/mnu-online.png)
 
 
 ## Update quotes
