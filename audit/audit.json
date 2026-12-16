@@ -12875,15 +12875,7 @@
             "screenshot_onvista_json_developer_tools_details_json.png",
             "screenshot_onvista_json_settings_pp_final.png"
           ],
-          "brokenImages": [
-            "images/screenshot_onvista_json_alle_kurse.png",
-            "images/screenshot_onvista_json_historische_Daten.png",
-            "images/screenshot_onvista_json_developer_tools.png",
-            "images/screenshot_onvista_json_developer_tools_details.png",
-            "images/screenshot_onvista_json_settings_pp.png",
-            "images/screenshot_onvista_json_developer_tools_details_json.png",
-            "images/screenshot_onvista_json_settings_pp_final.png"
-          ],
+          "brokenImages": [],
           "captions": 9,
           "untranslatedCaptions": 0,
           "uncaptionedImages": [
@@ -16005,9 +15997,7 @@
             "split-stock-amazon-adjusted-PP.png",
             "stock-split-sell-buy-back-method.svg"
           ],
-          "brokenImages": [
-            "./images/split-stock-amazon-adjusted-investing.png"
-          ],
+          "brokenImages": [],
           "captions": 4,
           "untranslatedCaptions": 0,
           "uncaptionedImages": [
