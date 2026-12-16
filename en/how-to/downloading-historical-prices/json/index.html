@@ -4176,8 +4176,80 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Import the data with an API">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#onvista-api-example-as-of-03082024" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Onvista API Example (as of: 03.08.2024)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Onvista API Example (as of: 03.08.2024)">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#url-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        URL Structure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#determining-the-url" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Determining the URL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#viewing-the-json-response" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Viewing the JSON Response
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#json-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JSON Example
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="JSON Example">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#input-in-portfolio-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input in Portfolio Performance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#further-fields" class="md-nav__link">
@@ -4710,8 +4782,80 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Import the data with an API">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#onvista-api-example-as-of-03082024" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Onvista API Example (as of: 03.08.2024)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Onvista API Example (as of: 03.08.2024)">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#url-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        URL Structure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#determining-the-url" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Determining the URL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#viewing-the-json-response" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Viewing the JSON Response
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#json-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JSON Example
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="JSON Example">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#input-in-portfolio-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input in Portfolio Performance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#further-fields" class="md-nav__link">
@@ -4884,6 +5028,192 @@
 <p>With the above information, it should be easy to provide the JSON Quote Feed provider of Portfolio Performance with the correct input.</p>
 <figure class=pp-figure><figcaption>Figure 2. JSON Quote Feed provider parameters.</figcaption><img alt="" src="../images/json-yahoo-parameters.png"></figure></p>
 <p>For most services, one needs to register and obtain an API key, which is a unique identifier that authenticates the user and grants access to the service. While numerous financial services provide seemingly free API keys, their terms of use and long-term commitment often prove inadequate. Portfolio Performance has, for compatibility reasons, maintained several of these services in its list of Quote Feed providers; e.g. Alpha Vantage, eodhd, .... Although once considered excellent solutions, they have changed their offerings and are no longer as useful as free services. In practical terms, only Portfolio Report and Yahoo Finance can be recommended for a typical portfolio.</p>
+<h2 id="onvista-api-example-as-of-03082024">Onvista API Example (as of: 03.08.2024)</h2>
+<p>Onvista (https://www.onvista.de/) offers a wide range of assets with very long historical data available.
+If you need historical data going back 10 years or more (e.g. for tracking pension plans etc.),
+you have a good chance of finding it here.</p>
+<p>On an asset's page, you can currently view one month of historical data directly under <code>Alle Kurse</code> (All Prices) at the very bottom under <code>Historische Kurse zu XYZ</code> (Historical Prices for XYZ).
+Longer time periods must be downloaded as a CSV file.</p>
+<figure class="pp-figure"><figcaption>Figure 3. Show all prices on Onvista</figcaption><img alt="" src="../images/screenshot_onvista_json_alle_kurse.png"></figure></p>
+<figure class="pp-figure"><figcaption>Figure 4. Historical price data Onvista</figcaption><img alt="" src="../images/screenshot_onvista_json_historische_Daten.png"></figure></p>
+<p>In the filter selection above the table, it is possible to select the respective exchange,
+set the start date, and define the time period to be viewed. Once more than one month is selected,
+a download button appears instead of the price list and you must download a CSV.
+An automated CSV import from a URL is currently not possible via Portfolio Performance.
+However, since the download mechanism calls the Onvista API (HTTP) in the background,
+which returns a JSON object, the call URL and the returned JSON can be used for an automated import.</p>
+<p>Example URL:
+<a href="https://api.onvista.de/api/v1/instruments/FUND/6278016/eod_history?idNotation=35420185&amp;range=M1&amp;startDate=2024-07-03&amp;withEarnings=true">https://api.onvista.de/api/v1/instruments/FUND/6278016/eod_history?idNotation=35420185&amp;range=M1&amp;startDate=2024-07-03&amp;withEarnings=true</a>).</p>
+<h3 id="url-structure">URL Structure</h3>
+<p>The URL differs depending on what was selected in the filter above the table.</p>
+<p>The important parts are:</p>
+<ul>
+<li>The value after <code>/FUND/</code> (here: <code>6278016</code>) in the URI represents the asset to be exported.</li>
+<li>The <code>idNotation</code> parameter (here: <code>35420185</code>) determines the exchange.</li>
+<li>The <code>range</code> parameter (here: <code>M1</code>) specifies the time period (duration).</li>
+<li>The <code>startDate</code> parameter (here: <code>2024-07-03</code>) specifies the start date of the quotes.</li>
+</ul>
+<p>The remaining parameters are irrelevant for the import.</p>
+<h3 id="determining-the-url">Determining the URL</h3>
+<p>To obtain the largest possible historical period, set <code>Dauer</code> (Duration) to <code>max.</code>.
+The start date then automatically jumps to the beginning of the Unix epoch <code>01.01.1970</code>.
+Then select the desired exchange or try a few exchanges and choose the one with the
+longest history or the best data quality. To do this, download the files as examples first and open
+them in Excel or similar.</p>
+<p>To get the URL of the call, you can use the developer tools of your browser. In Chrome, the
+Developer Toolbar can be opened via the <code>F12</code> key or the <code>Ctrl+Shift+I</code> key combination (alternatively via the
+browser menu under <code>More Tools -&gt; Developer Tools</code>).</p>
+<p>In the developer tools, select the <code>Network</code> tab and set the filter to <code>Fetch/XHR</code>. Also set the
+text filter to <code>eod_history?</code>. It is also best to clear all existing calls first using the
+<code>Clear Network Logs</code> button.
+This way, when you run the download, you will only see the calls related to the CSV download.
+After running the download again, you can then see the download call in the log list.</p>
+<figure class="pp-figure"><figcaption>Figure 5. Onvista API Call Developer Tools</figcaption><img alt="" src="../images/screenshot_onvista_json_developer_tools.png"></figure></p>
+<p>By clicking on the call, you can examine it in more detail and copy the URL from the call details.
+The part <code>&amp;withEarnings=true</code> can be omitted.</p>
+<figure class="pp-figure"><figcaption>Figure 6. Obtaining the Onvista JSON URL via Developer Tools</figcaption><img alt="" src="../images/screenshot_onvista_json_developer_tools_details.png"></figure></p>
+<p>This URL can now be entered in Portfolio Performance as the feed URL.</p>
+<figure class="pp-figure"><figcaption>Figure 7. Onvista JSON in Call Details</figcaption><img alt="" src="../images/screenshot_onvista_json_settings_pp.png"></figure></p>
+<h3 id="viewing-the-json-response">Viewing the JSON Response</h3>
+<p>To determine the JSON paths described above, you can simply enter the URL in the browser address bar and
+you will see the JSON directly in the browser. Alternatively, it can also be found in the <code>Response</code> tab in the call details.</p>
+<figure class="pp-figure"><figcaption>Figure 8. Onvista JSON in Call Details</figcaption><img alt="" src="../images/screenshot_onvista_json_developer_tools_details_json.png"></figure></p>
+<h3 id="json-example">JSON Example</h3>
+<p>Here is a shortened example of the Onvista API JSON:</p>
+<p></p><div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"expires"</span><span class="p">:</span><span class="w"> </span><span class="mi">1722542222119</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"entityType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"FUND"</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span><span class="nt">"entityValue"</span><span class="p">:</span><span class="w"> </span><span class="s2">"11680838"</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="nt">"market"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Frankfurt"</span><span class="p">,</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nt">"codeMarket"</span><span class="p">:</span><span class="w"> </span><span class="s2">"_FRA"</span><span class="p">,</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="nt">"nameExchange"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Frankfurt"</span><span class="p">,</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="nt">"codeExchange"</span><span class="p">:</span><span class="w"> </span><span class="s2">"FRA"</span><span class="p">,</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="nt">"idNotation"</span><span class="p">:</span><span class="w"> </span><span class="mi">15911132</span><span class="p">,</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">    </span><span class="nt">"isoCountry"</span><span class="p">:</span><span class="w"> </span><span class="s2">"DE"</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">  </span><span class="p">},</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">  </span><span class="nt">"idInstrument"</span><span class="p">:</span><span class="w"> </span><span class="mi">11680838</span><span class="p">,</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">  </span><span class="nt">"idNotation"</span><span class="p">:</span><span class="w"> </span><span class="mi">15911132</span><span class="p">,</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="w">  </span><span class="nt">"isoCurrency"</span><span class="p">:</span><span class="w"> </span><span class="s2">"EUR"</span><span class="p">,</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="w">  </span><span class="nt">"unitType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"STK"</span><span class="p">,</span>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="w">  </span><span class="nt">"datetimeStartAvailableHistory"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2006-10-20T00:00:00.000+00:00"</span><span class="p">,</span>
+<a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="w">  </span><span class="nt">"datetimeEndAvailableHistory"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2024-07-31T23:59:59.000+00:00"</span><span class="p">,</span>
+<a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="w">  </span><span class="nt">"idTradingSchedule"</span><span class="p">:</span><span class="w"> </span><span class="mi">66</span><span class="p">,</span>
+<a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="w">  </span><span class="nt">"datetimeLast"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a><span class="w">    </span><span class="mi">1719835200</span><span class="p">,</span>
+<a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a><span class="w">    </span><span class="mi">1719921600</span><span class="p">,</span>
+<a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a><span class="w">    </span><span class="mi">1720008000</span><span class="p">,</span>
+<a id="__codelineno-2-24" name="__codelineno-2-24" href="#__codelineno-2-24"></a><span class="w">    </span><span class="mi">1720094400</span><span class="p">,</span>
+<a id="__codelineno-2-25" name="__codelineno-2-25" href="#__codelineno-2-25"></a><span class="w">    </span><span class="mi">1720180800</span><span class="p">,</span>
+<a id="__codelineno-2-26" name="__codelineno-2-26" href="#__codelineno-2-26"></a><span class="w">    </span><span class="mi">1720440000</span><span class="p">,</span>
+<a id="__codelineno-2-27" name="__codelineno-2-27" href="#__codelineno-2-27"></a><span class="w">    </span><span class="mi">1720526400</span><span class="p">,</span>
+<a id="__codelineno-2-28" name="__codelineno-2-28" href="#__codelineno-2-28"></a><span class="w">    </span><span class="mi">1720612800</span><span class="p">,</span>
+<a id="__codelineno-2-29" name="__codelineno-2-29" href="#__codelineno-2-29"></a><span class="w">    </span><span class="mi">1720699200</span>
+<a id="__codelineno-2-30" name="__codelineno-2-30" href="#__codelineno-2-30"></a><span class="w">  </span><span class="p">],</span>
+<a id="__codelineno-2-31" name="__codelineno-2-31" href="#__codelineno-2-31"></a><span class="w">  </span><span class="nt">"first"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-2-32" name="__codelineno-2-32" href="#__codelineno-2-32"></a><span class="w">    </span><span class="mf">2107.229</span><span class="p">,</span>
+<a id="__codelineno-2-33" name="__codelineno-2-33" href="#__codelineno-2-33"></a><span class="w">    </span><span class="mf">2106.275</span><span class="p">,</span>
+<a id="__codelineno-2-34" name="__codelineno-2-34" href="#__codelineno-2-34"></a><span class="w">    </span><span class="mf">2119.345</span><span class="p">,</span>
+<a id="__codelineno-2-35" name="__codelineno-2-35" href="#__codelineno-2-35"></a><span class="w">    </span><span class="mf">2126.186</span><span class="p">,</span>
+<a id="__codelineno-2-36" name="__codelineno-2-36" href="#__codelineno-2-36"></a><span class="w">    </span><span class="mf">2114.754</span><span class="p">,</span>
+<a id="__codelineno-2-37" name="__codelineno-2-37" href="#__codelineno-2-37"></a><span class="w">    </span><span class="mf">2116.483</span><span class="p">,</span>
+<a id="__codelineno-2-38" name="__codelineno-2-38" href="#__codelineno-2-38"></a><span class="w">    </span><span class="mf">2125.949</span><span class="p">,</span>
+<a id="__codelineno-2-39" name="__codelineno-2-39" href="#__codelineno-2-39"></a><span class="w">    </span><span class="mf">2133.487</span><span class="p">,</span>
+<a id="__codelineno-2-40" name="__codelineno-2-40" href="#__codelineno-2-40"></a><span class="w">    </span><span class="mf">2152.971</span>
+<a id="__codelineno-2-41" name="__codelineno-2-41" href="#__codelineno-2-41"></a><span class="w">  </span><span class="p">],</span>
+<a id="__codelineno-2-42" name="__codelineno-2-42" href="#__codelineno-2-42"></a><span class="w">  </span><span class="nt">"last"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-2-43" name="__codelineno-2-43" href="#__codelineno-2-43"></a><span class="w">    </span><span class="mf">2109.383</span><span class="p">,</span>
+<a id="__codelineno-2-44" name="__codelineno-2-44" href="#__codelineno-2-44"></a><span class="w">    </span><span class="mf">2114.109</span><span class="p">,</span>
+<a id="__codelineno-2-45" name="__codelineno-2-45" href="#__codelineno-2-45"></a><span class="w">    </span><span class="mf">2123.822</span><span class="p">,</span>
+<a id="__codelineno-2-46" name="__codelineno-2-46" href="#__codelineno-2-46"></a><span class="w">    </span><span class="mf">2115.041</span><span class="p">,</span>
+<a id="__codelineno-2-47" name="__codelineno-2-47" href="#__codelineno-2-47"></a><span class="w">    </span><span class="mf">2119.793</span><span class="p">,</span>
+<a id="__codelineno-2-48" name="__codelineno-2-48" href="#__codelineno-2-48"></a><span class="w">    </span><span class="mf">2131.636</span><span class="p">,</span>
+<a id="__codelineno-2-49" name="__codelineno-2-49" href="#__codelineno-2-49"></a><span class="w">    </span><span class="mf">2133.645</span><span class="p">,</span>
+<a id="__codelineno-2-50" name="__codelineno-2-50" href="#__codelineno-2-50"></a><span class="w">    </span><span class="mf">2143.027</span><span class="p">,</span>
+<a id="__codelineno-2-51" name="__codelineno-2-51" href="#__codelineno-2-51"></a><span class="w">    </span><span class="mf">2132.029</span>
+<a id="__codelineno-2-52" name="__codelineno-2-52" href="#__codelineno-2-52"></a><span class="w">  </span><span class="p">],</span>
+<a id="__codelineno-2-53" name="__codelineno-2-53" href="#__codelineno-2-53"></a><span class="w">  </span><span class="nt">"high"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-2-54" name="__codelineno-2-54" href="#__codelineno-2-54"></a><span class="w">    </span><span class="mf">2109.777</span><span class="p">,</span>
+<a id="__codelineno-2-55" name="__codelineno-2-55" href="#__codelineno-2-55"></a><span class="w">    </span><span class="mf">2114.109</span><span class="p">,</span>
+<a id="__codelineno-2-56" name="__codelineno-2-56" href="#__codelineno-2-56"></a><span class="w">    </span><span class="mf">2123.822</span><span class="p">,</span>
+<a id="__codelineno-2-57" name="__codelineno-2-57" href="#__codelineno-2-57"></a><span class="w">    </span><span class="mf">2126.186</span><span class="p">,</span>
+<a id="__codelineno-2-58" name="__codelineno-2-58" href="#__codelineno-2-58"></a><span class="w">    </span><span class="mf">2119.793</span><span class="p">,</span>
+<a id="__codelineno-2-59" name="__codelineno-2-59" href="#__codelineno-2-59"></a><span class="w">    </span><span class="mf">2134.405</span><span class="p">,</span>
+<a id="__codelineno-2-60" name="__codelineno-2-60" href="#__codelineno-2-60"></a><span class="w">    </span><span class="mf">2138.599</span><span class="p">,</span>
+<a id="__codelineno-2-61" name="__codelineno-2-61" href="#__codelineno-2-61"></a><span class="w">    </span><span class="mf">2143.078</span><span class="p">,</span>
+<a id="__codelineno-2-62" name="__codelineno-2-62" href="#__codelineno-2-62"></a><span class="w">    </span><span class="mf">2154.079</span>
+<a id="__codelineno-2-63" name="__codelineno-2-63" href="#__codelineno-2-63"></a><span class="w">  </span><span class="p">],</span>
+<a id="__codelineno-2-64" name="__codelineno-2-64" href="#__codelineno-2-64"></a><span class="w">  </span><span class="nt">"low"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-2-65" name="__codelineno-2-65" href="#__codelineno-2-65"></a><span class="w">    </span><span class="mf">2102.052</span><span class="p">,</span>
+<a id="__codelineno-2-66" name="__codelineno-2-66" href="#__codelineno-2-66"></a><span class="w">    </span><span class="mf">2098.794</span><span class="p">,</span>
+<a id="__codelineno-2-67" name="__codelineno-2-67" href="#__codelineno-2-67"></a><span class="w">    </span><span class="mf">2110.312</span><span class="p">,</span>
+<a id="__codelineno-2-68" name="__codelineno-2-68" href="#__codelineno-2-68"></a><span class="w">    </span><span class="mf">2114.702</span><span class="p">,</span>
+<a id="__codelineno-2-69" name="__codelineno-2-69" href="#__codelineno-2-69"></a><span class="w">    </span><span class="mf">2112.632</span><span class="p">,</span>
+<a id="__codelineno-2-70" name="__codelineno-2-70" href="#__codelineno-2-70"></a><span class="w">    </span><span class="mf">2116.483</span><span class="p">,</span>
+<a id="__codelineno-2-71" name="__codelineno-2-71" href="#__codelineno-2-71"></a><span class="w">    </span><span class="mf">2125.949</span><span class="p">,</span>
+<a id="__codelineno-2-72" name="__codelineno-2-72" href="#__codelineno-2-72"></a><span class="w">    </span><span class="mf">2133.487</span><span class="p">,</span>
+<a id="__codelineno-2-73" name="__codelineno-2-73" href="#__codelineno-2-73"></a><span class="w">    </span><span class="mf">2132.029</span>
+<a id="__codelineno-2-74" name="__codelineno-2-74" href="#__codelineno-2-74"></a><span class="w">  </span><span class="p">],</span>
+<a id="__codelineno-2-75" name="__codelineno-2-75" href="#__codelineno-2-75"></a><span class="w">  </span><span class="nt">"volume"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-2-76" name="__codelineno-2-76" href="#__codelineno-2-76"></a><span class="w">    </span><span class="mf">0.0</span><span class="p">,</span>
+<a id="__codelineno-2-77" name="__codelineno-2-77" href="#__codelineno-2-77"></a><span class="w">    </span><span class="mf">0.0</span><span class="p">,</span>
+<a id="__codelineno-2-78" name="__codelineno-2-78" href="#__codelineno-2-78"></a><span class="w">    </span><span class="mf">0.0</span><span class="p">,</span>
+<a id="__codelineno-2-79" name="__codelineno-2-79" href="#__codelineno-2-79"></a><span class="w">    </span><span class="mf">0.0</span><span class="p">,</span>
+<a id="__codelineno-2-80" name="__codelineno-2-80" href="#__codelineno-2-80"></a><span class="w">    </span><span class="mf">0.0</span><span class="p">,</span>
+<a id="__codelineno-2-81" name="__codelineno-2-81" href="#__codelineno-2-81"></a><span class="w">    </span><span class="mf">0.0</span><span class="p">,</span>
+<a id="__codelineno-2-82" name="__codelineno-2-82" href="#__codelineno-2-82"></a><span class="w">    </span><span class="mf">0.0</span><span class="p">,</span>
+<a id="__codelineno-2-83" name="__codelineno-2-83" href="#__codelineno-2-83"></a><span class="w">    </span><span class="mf">0.0</span><span class="p">,</span>
+<a id="__codelineno-2-84" name="__codelineno-2-84" href="#__codelineno-2-84"></a><span class="w">    </span><span class="mf">40.0</span>
+<a id="__codelineno-2-85" name="__codelineno-2-85" href="#__codelineno-2-85"></a><span class="w">  </span><span class="p">],</span>
+<a id="__codelineno-2-86" name="__codelineno-2-86" href="#__codelineno-2-86"></a><span class="w">  </span><span class="nt">"numberPrices"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-2-87" name="__codelineno-2-87" href="#__codelineno-2-87"></a><span class="w">    </span><span class="mi">23</span><span class="p">,</span>
+<a id="__codelineno-2-88" name="__codelineno-2-88" href="#__codelineno-2-88"></a><span class="w">    </span><span class="mi">27</span><span class="p">,</span>
+<a id="__codelineno-2-89" name="__codelineno-2-89" href="#__codelineno-2-89"></a><span class="w">    </span><span class="mi">23</span><span class="p">,</span>
+<a id="__codelineno-2-90" name="__codelineno-2-90" href="#__codelineno-2-90"></a><span class="w">    </span><span class="mi">18</span><span class="p">,</span>
+<a id="__codelineno-2-91" name="__codelineno-2-91" href="#__codelineno-2-91"></a><span class="w">    </span><span class="mi">22</span><span class="p">,</span>
+<a id="__codelineno-2-92" name="__codelineno-2-92" href="#__codelineno-2-92"></a><span class="w">    </span><span class="mi">23</span><span class="p">,</span>
+<a id="__codelineno-2-93" name="__codelineno-2-93" href="#__codelineno-2-93"></a><span class="w">    </span><span class="mi">20</span><span class="p">,</span>
+<a id="__codelineno-2-94" name="__codelineno-2-94" href="#__codelineno-2-94"></a><span class="w">    </span><span class="mi">28</span><span class="p">,</span>
+<a id="__codelineno-2-95" name="__codelineno-2-95" href="#__codelineno-2-95"></a><span class="w">    </span><span class="mi">1</span>
+<a id="__codelineno-2-96" name="__codelineno-2-96" href="#__codelineno-2-96"></a><span class="w">  </span><span class="p">],</span>
+<a id="__codelineno-2-97" name="__codelineno-2-97" href="#__codelineno-2-97"></a><span class="w">  </span><span class="nt">"displayUnit"</span><span class="p">:</span><span class="w"> </span><span class="s2">"EUR"</span>
+<a id="__codelineno-2-98" name="__codelineno-2-98" href="#__codelineno-2-98"></a><span class="p">}</span>
+</code></pre></div>
+From the structure, the following entries in Portfolio Performance result:
+<table>
+<thead>
+<tr>
+<th>Portfolio Performance Field</th>
+<th>JSON Path</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Path to Date</td>
+<td><code>$.datetimeLast[*]</code></td>
+</tr>
+<tr>
+<td>Path to Close</td>
+<td><code>$.last.*</code></td>
+</tr>
+<tr>
+<td>Path to Day's Low</td>
+<td><code>$.low.*</code></td>
+</tr>
+<tr>
+<td>Path to Day's High</td>
+<td><code>$.high.*</code></td>
+</tr>
+<tr>
+<td>Path to Volume</td>
+<td><code>$.volume.*</code></td>
+</tr>
+</tbody>
+</table>
+<h4 id="input-in-portfolio-performance">Input in Portfolio Performance</h4>
+<p>Once you have provided the URL, the date path, and the close path, Portfolio Performance should already load price data and
+display it in the dialog window at the bottom. The other fields are not strictly necessary.</p>
+<figure class="pp-figure"><figcaption>Figure 9. Final Settings Portfolio Performance Onvista JSON</figcaption><img alt="" src="../images/screenshot_onvista_json_settings_pp_final.png"></figure></p>
 <h3 id="further-fields">Further Fields</h3>
 <h4 id="date-format">Date Format</h4>
 <p>Portfolio Performance automatically detects common date formats. This includes ISO date format (e.g. 2025-06-21) and UNIX timestamps (seconds since midnight 1970-01-01, UTC). If an API represents dates another way, it can be described using this field. E.g. for a date in month/day/year format, type in "MM/dd/yyyy". For a complete list of all possible identifier characters see <a href="https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns">https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns</a>.</p>
@@ -4911,7 +5241,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="July 25, 2025 14:55:41 CEST">July 25, 2025</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 13:04:17 CET">December 16, 2026</span>
   </span>
 
     

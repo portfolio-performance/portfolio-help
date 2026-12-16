@@ -2,374 +2,418 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://help.portfolio-performance.info/de/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/ueber/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/about/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/installation/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/cost-methodology/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/intro-bestaende-erstmalig-aufbauen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/financial-terminology/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/intro-neue-portfoliodatei-anlegen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/historical-prices/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/intro-wertpapiere-anlegen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/portfolio-performance-terminology/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/performance-messen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/purchase-value/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/reporting-period/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/anleihen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/performance/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/auslieferung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/performance/money-weighted/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/auszahlung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/performance/time-weighted/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/dividende/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/system-overview/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/einlieferung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/concepts/system-overview/system-overview-example/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/einzahlung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/kauf/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/adding-securities/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/erste-schritte/manage-portfolio/verkauf/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/classify-assets/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/create-portfolio/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/berichtszeitraum/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/installation/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/einstandspreis/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/measure-performance/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/finanz-terminologie/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/rebalancing/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/historische-kurse/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/updating-portfolio/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/portfolio-performance-terminologie/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/manage-portfolio/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/performance/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/manage-portfolio/bonds/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/performance/geld-gewichtet/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/manage-portfolio/buy/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/performance/zeit-gewichtet/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/manage-portfolio/delivery/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/system-uebersicht/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/manage-portfolio/deposit/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/grundlagen/system-uebersicht/system-uebersicht-beispiel/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/getting-started/manage-portfolio/dividend/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/getting-started/manage-portfolio/sell/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://help.portfolio-performance.info/de/how-to/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/aktien-splitt/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/benchmarking/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/benutzeroberflaeche/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/copy-securities/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/bewertung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/fees-on-shares/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/buchungen_erfassen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/gold-prices/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/gold-preise/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/handling-choice-dividend/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://help.portfolio-performance.info/de/how-to/import-gbx/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/insolvenzen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/insolvency/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/konten_anlegen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/inspect-source-code/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/kursdaten_laden/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/recording-merger/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/morningstar/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/recording-spin-off/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/reconstruct-sample-portfolio/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/recording-stock-split/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/spin-off/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/requesting-new-importer/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/waehrungen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/shortcuts/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/wahldividenden/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/user-interface/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/wertpapiere-kopieren/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/xml%20bearbeiten/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/alpha-vantage/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/zusammenschluss-zweier-firmen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/csv-file/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/historische-aktienkurse/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/eodhd/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/historische-aktienkurse/alpha-vantage/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/indian/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/historische-aktienkurse/csv-file/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/json/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/historische-aktienkurse/eodhd/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/morningstar/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/historische-aktienkurse/json/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/portfolioperformance/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/historische-aktienkurse/table-website/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/table-website/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/how-to/historische-aktienkurse/yahoo-finance/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/how-to/downloading-historical-prices/yahoo-finance/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/menue/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/online/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/online/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/file/currency/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/allgemeine-daten/einstellungen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/file/export/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/allgemeine-daten/waehrungen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/file/new/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/optionen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/file/save/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/performance/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/file/import/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/performance/berechnung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/file/import/csv-import/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/performance/performance-diagramm/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/file/import/ibflex-import/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/performance/trades/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/file/import/pdf-import/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/performance/wertpapiere/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/help/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/performance/zahlungen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/help/about/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/vermoegensaufstellung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/help/check-updates/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/vermoegensaufstellung/bestand/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/help/join-translation-teams/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/berichte/vermoegensaufstellung/vermoegensaufstellung-diagramm/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/help/preferences/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/stammdaten/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/help/trouble-shooting/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/stammdaten/alle-transaktionen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/help/welcome/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/stammdaten/depots/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/transaction/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/stammdaten/konten/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/transaction/buy-sell/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/stammdaten/sparplaene/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/transaction/delivery/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/stammdaten/waehrungen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/transaction/deposit-withdrawal/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/wertpapiere/alle-wertpapiere/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/transaction/dividend/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/ansichten/wertpapiere/kontext-menue/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/transaction/fees-taxes/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/datei/export/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/transaction/interest/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/datei/import/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/transaction/transfer/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/datei/neu/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/options/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/datei/speichern/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/accounts/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/datei/waehrungen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/accounts/all-transactions/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/hilfe/einstellungen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/accounts/deposit-account/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/hilfe/fehlerprotokoll/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/accounts/grouped-accounts/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/hilfe/nach-aktualisierung-suchen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/accounts/investment-plans/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/hilfe/ueber/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/accounts/security-account/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/transaktionen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/general-data/currencies/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/transaktionen/dividende/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/general-data/price-update-status/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/transaktionen/ein-auslieferung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/general-data/settings/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/transaktionen/einlage-entnahme/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/performance/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/transaktionen/kauf-verkauf/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/performance/calculation/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/transaktionen/steuern-gebuehren/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/performance/dashboard/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/transaktionen/wertpapier-umbuchen/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/performance/payments/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
-         <loc>https://help.portfolio-performance.info/de/referenzhandbuch/transaktionen/zinsen-zinsbelastung/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/performance/performance-chart/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/performance/securities/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/performance/trades/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/statement/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/statement/holdings/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/reports/statement/statement-chart/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/securities/all-securities/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/securities/context-menu/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/taxonomies/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/taxonomies/managing-taxonomies/</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://help.portfolio-performance.info/de/reference/view/taxonomies/using-taxonomies/</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
 </urlset>

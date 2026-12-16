@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Handbuch für Portfolio Performance Software">
+        <meta name="description" content="Handbuch von Portfolio Performance">
       
       
         <meta name="author" content="Andreas Buchen, et. al.">
@@ -15,10 +15,10 @@
         <link rel="canonical" href="https://help.portfolio-performance.info/de/how-to/import-gbx/">
       
       
-        <link rel="prev" href="../gold-preise/">
+        <link rel="prev" href="../handling-choice-dividend/">
       
       
-        <link rel="next" href="../insolvenzen/">
+        <link rel="next" href="../inspect-source-code/">
       
       
         
@@ -35,7 +35,7 @@
     
     
       
-        <title>Wie man den csv import für gbx Kurse nutzen kann - Portfolio Performance Handbuch</title>
+        <title>Wie man den CSV-Import für GBX-Kurse nutzen kann - Portfolio Performance Handbuch</title>
       
     
     
@@ -89,6 +89,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#wie-man-die-csv-import-funktionen-fur-gbx-bepreiste-wertpapiere-nutzt" class="md-skip">
+          Zum Inhalt
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -118,7 +123,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Wie man den csv import für gbx Kurse nutzen kann
+              Wie man den CSV-Import für GBX-Kurse nutzen kann
             
           </span>
         </div>
@@ -255,20 +260,17 @@
   
   
   
-    
-    
-      <li class="md-tabs__item">
-        <a href="../.." class="md-tabs__link">
-          
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
   
   
     
   
   Einleitung
 
-        </a>
-      </li>
-    
+      </a>
+    </li>
   
 
       
@@ -280,7 +282,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../erste-schritte/" class="md-tabs__link">
+        <a href="../../getting-started/" class="md-tabs__link">
           
   
   
@@ -302,13 +304,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../grundlagen/" class="md-tabs__link">
+        <a href="../../concepts/" class="md-tabs__link">
           
   
   
     
   
-  Grundlagen
+  Grundkonzept
 
         </a>
       </li>
@@ -324,7 +326,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../referenzhandbuch/" class="md-tabs__link">
+        <a href="../../reference/" class="md-tabs__link">
           
   
   
@@ -354,7 +356,7 @@
   
     
   
-  How to
+  How-to
 
         </a>
       </li>
@@ -368,7 +370,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../ueber/" class="md-tabs__link">
+      <a href="../../about/" class="md-tabs__link">
         
   
   
@@ -426,32 +428,9 @@
   
   
   
-    
-    
-      
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
         
-          
-        
-      
-    
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../.." class="md-nav__link ">
-              
   
   
   <span class="md-ellipsis">
@@ -465,26 +444,7 @@
   
   
 
-            </a>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_1">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Einleitung
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
-      
+      </a>
     </li>
   
 
@@ -500,6 +460,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -531,7 +495,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../erste-schritte/" class="md-nav__link ">
+            <a href="../../getting-started/" class="md-nav__link ">
               
   
   
@@ -575,7 +539,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/installation/" class="md-nav__link">
+      <a href="../../getting-started/installation/" class="md-nav__link">
         
   
   
@@ -603,14 +567,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/intro-neue-portfoliodatei-anlegen/" class="md-nav__link">
+      <a href="../../getting-started/create-portfolio/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Portfoliodatei anlegen
+    Neue Portfolio Datei anlegen
   
 
     
@@ -631,35 +595,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/intro-wertpapiere-anlegen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Wertpapiere anlegen
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../erste-schritte/intro-bestaende-erstmalig-aufbauen/" class="md-nav__link">
+      <a href="../../getting-started/adding-securities/" class="md-nav__link">
         
   
   
@@ -705,10 +641,6 @@
       
         
       
-        
-      
-        
-      
     
     
     
@@ -722,18 +654,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_5" >
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../erste-schritte/manage-portfolio/" class="md-nav__link ">
+            <a href="../../getting-started/manage-portfolio/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Verwalten deines Portfolios
+    Verwaltung Deines Portfolios
   
 
     
@@ -744,18 +676,18 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Verwalten deines Portfolios
+    Verwaltung Deines Portfolios
   
 
           </label>
@@ -770,14 +702,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/manage-portfolio/einzahlung/" class="md-nav__link">
+      <a href="../../getting-started/manage-portfolio/deposit/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Einzahlungen
+    Einzahlung
   
 
     
@@ -798,14 +730,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/manage-portfolio/auszahlung/" class="md-nav__link">
+      <a href="../../getting-started/manage-portfolio/buy/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Auszahlungen
+    Wertpapierkauf
   
 
     
@@ -826,14 +758,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/manage-portfolio/kauf/" class="md-nav__link">
+      <a href="../../getting-started/manage-portfolio/sell/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Wertpapier Kauf
+    Wertpapierverkauf
   
 
     
@@ -854,35 +786,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/manage-portfolio/verkauf/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Wertpapier Verkauf
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../erste-schritte/manage-portfolio/einlieferung/" class="md-nav__link">
+      <a href="../../getting-started/manage-portfolio/delivery/" class="md-nav__link">
         
   
   
@@ -910,35 +814,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/manage-portfolio/auslieferung/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Auslieferung
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../erste-schritte/manage-portfolio/dividende/" class="md-nav__link">
+      <a href="../../getting-started/manage-portfolio/dividend/" class="md-nav__link">
         
   
   
@@ -966,7 +842,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/manage-portfolio/anleihen/" class="md-nav__link">
+      <a href="../../getting-started/manage-portfolio/bonds/" class="md-nav__link">
         
   
   
@@ -1002,14 +878,98 @@
   
   
     <li class="md-nav__item">
-      <a href="../../erste-schritte/performance-messen/" class="md-nav__link">
+      <a href="../../getting-started/measure-performance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Auswerten deines Portfolios
+    Performance Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/classify-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Klassifizierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/rebalancing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Portfolio Strategie und Rabalancing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/updating-portfolio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Portfolio aktualisieren
   
 
     
@@ -1057,6 +1017,8 @@
       
         
       
+        
+      
     
     
     
@@ -1074,14 +1036,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../grundlagen/" class="md-nav__link ">
+            <a href="../../concepts/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Grundlagen
+    Grundkonzept
   
 
     
@@ -1103,7 +1065,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Grundlagen
+    Grundkonzept
   
 
           </label>
@@ -1118,14 +1080,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../grundlagen/portfolio-performance-terminologie/" class="md-nav__link">
+      <a href="../../concepts/portfolio-performance-terminology/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Portfolio Performance Terminologie
+    Portfolio Performance Begriffsübersicht
   
 
     
@@ -1146,14 +1108,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../grundlagen/finanz-terminologie/" class="md-nav__link">
+      <a href="../../concepts/financial-terminology/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Finanz Terminologie
+    Finanzterminologie
   
 
     
@@ -1199,7 +1161,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../grundlagen/system-uebersicht/" class="md-nav__link ">
+            <a href="../../concepts/system-overview/" class="md-nav__link ">
               
   
   
@@ -1243,14 +1205,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../grundlagen/system-uebersicht/system-uebersicht-beispiel/" class="md-nav__link">
+      <a href="../../concepts/system-overview/system-overview-example/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Beispiel
+    Systemübersicht Beispiel
   
 
     
@@ -1279,7 +1241,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../grundlagen/berichtszeitraum/" class="md-nav__link">
+      <a href="../../concepts/reporting-period/" class="md-nav__link">
         
   
   
@@ -1307,14 +1269,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../grundlagen/einstandspreis/" class="md-nav__link">
+      <a href="../../concepts/purchase-value/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Einstandspreis
+    Verkaufserlös
   
 
     
@@ -1362,14 +1324,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../grundlagen/performance/" class="md-nav__link ">
+            <a href="../../concepts/performance/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Performance
+    Wertentwicklung
   
 
     
@@ -1391,7 +1353,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Performance
+    Wertentwicklung
   
 
           </label>
@@ -1406,14 +1368,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../grundlagen/performance/geld-gewichtet/" class="md-nav__link">
+      <a href="../../concepts/performance/money-weighted/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Geldgewichtete Rendite
+    Geld gewichtete Rendite
   
 
     
@@ -1434,14 +1396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../grundlagen/performance/zeit-gewichtet/" class="md-nav__link">
+      <a href="../../concepts/performance/time-weighted/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Zeitgewichtete Rendite
+    Geld gewichtete Rendite
   
 
     
@@ -1470,7 +1432,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../grundlagen/historische-kurse/" class="md-nav__link">
+      <a href="../../concepts/historical-prices/" class="md-nav__link">
         
   
   
@@ -1478,6 +1440,34 @@
     
   
     Historische Kurse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../concepts/cost-methodology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kostenberechnung
   
 
     
@@ -1509,8 +1499,6 @@
       
         
           
-        
-      
         
       
         
@@ -1540,7 +1528,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../referenzhandbuch/" class="md-nav__link ">
+            <a href="../../reference/" class="md-nav__link ">
               
   
   
@@ -1583,34 +1571,6 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../../referenzhandbuch/menue/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Übersicht
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
     
     
       
@@ -1637,17 +1597,17 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_2" >
         
           
-          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Datei
+    Datei Menü
   
 
     
@@ -1658,12 +1618,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Datei
+    Datei Menü
   
 
           </label>
@@ -1676,7 +1636,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/datei/neu/" class="md-nav__link">
+      <a href="../../reference/file/new/" class="md-nav__link">
         
   
   
@@ -1704,14 +1664,115 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/datei/speichern/" class="md-nav__link">
+      <a href="../../reference/file/save/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Speichern
+    Speichern - Speichern unter - Alle speichern
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../reference/file/import/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Import
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2_3" id="__nav_4_2_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Import
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/file/import/csv-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CSV Importieren
   
 
     
@@ -1732,14 +1793,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/datei/import/" class="md-nav__link">
+      <a href="../../reference/file/import/pdf-import/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Importieren
+    PDF Import
   
 
     
@@ -1760,7 +1821,43 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/datei/export/" class="md-nav__link">
+      <a href="../../reference/file/import/ibflex-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Flexqery Import
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/file/export/" class="md-nav__link">
         
   
   
@@ -1788,14 +1885,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/datei/waehrungen/" class="md-nav__link">
+      <a href="../../reference/file/currency/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Währung
+    Wechselkurse
   
 
     
@@ -1836,6 +1933,8 @@
       
         
       
+        
+      
     
     
     
@@ -1849,17 +1948,17 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3" >
         
           
-          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Ansicht
+    Ansicht Menü
   
 
     
@@ -1870,12 +1969,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Ansicht
+    Ansicht Menü
   
 
           </label>
@@ -1888,7 +1987,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/optionen/" class="md-nav__link">
+      <a href="../../reference/view/options/" class="md-nav__link">
         
   
   
@@ -1935,17 +2034,17 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4_2" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3_2" >
         
           
-          <label class="md-nav__link" for="__nav_4_4_2" id="__nav_4_4_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_3_2" id="__nav_4_3_2_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Wertpapiere
+    Securities
   
 
     
@@ -1956,12 +2055,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_4_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4_2">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3_2">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Wertpapiere
+    Securities
   
 
           </label>
@@ -1974,7 +2073,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/wertpapiere/alle-wertpapiere/" class="md-nav__link">
+      <a href="../../reference/view/securities/all-securities/" class="md-nav__link">
         
   
   
@@ -2002,14 +2101,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/wertpapiere/kontext-menue/" class="md-nav__link">
+      <a href="../../reference/view/securities/context-menu/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Kontextmenü
+    Wertpapier Kontextmenü
   
 
     
@@ -2052,6 +2151,8 @@
       
         
       
+        
+      
     
     
     
@@ -2065,18 +2166,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4_3" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3_3" >
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../referenzhandbuch/ansichten/stammdaten/" class="md-nav__link ">
+            <a href="../../reference/view/accounts/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Stammdaten
+    Übersicht der Stammdaten
   
 
     
@@ -2087,18 +2188,18 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_4_4_3" id="__nav_4_4_3_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_4_3_3" id="__nav_4_3_3_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4_3">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3_3">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Stammdaten
+    Übersicht der Stammdaten
   
 
           </label>
@@ -2113,7 +2214,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/stammdaten/konten/" class="md-nav__link">
+      <a href="../../reference/view/accounts/deposit-account/" class="md-nav__link">
         
   
   
@@ -2141,7 +2242,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/stammdaten/depots/" class="md-nav__link">
+      <a href="../../reference/view/accounts/security-account/" class="md-nav__link">
         
   
   
@@ -2169,7 +2270,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/stammdaten/sparplaene/" class="md-nav__link">
+      <a href="../../reference/view/accounts/grouped-accounts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grupierte Konten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/view/accounts/investment-plans/" class="md-nav__link">
         
   
   
@@ -2197,7 +2326,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/stammdaten/alle-transaktionen/" class="md-nav__link">
+      <a href="../../reference/view/accounts/all-transactions/" class="md-nav__link">
         
   
   
@@ -2252,17 +2381,17 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4_4" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3_4" >
         
           
-          <label class="md-nav__link" for="__nav_4_4_4" id="__nav_4_4_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_3_4" id="__nav_4_3_4_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Berichte
+    Reports
   
 
     
@@ -2273,12 +2402,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_4_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4_4">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Berichte
+    Reports
   
 
           </label>
@@ -2314,18 +2443,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4_4_1" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3_4_1" >
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../referenzhandbuch/ansichten/berichte/vermoegensaufstellung/" class="md-nav__link ">
+            <a href="../../reference/view/reports/statement/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Vermögensaufstellung
+    Vermögensübersicht
   
 
     
@@ -2336,18 +2465,18 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_4_4_4_1" id="__nav_4_4_4_1_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_4_3_4_1" id="__nav_4_3_4_1_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_4_4_4_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4_4_1">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_4_3_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3_4_1">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Vermögensaufstellung
+    Vermögensübersicht
   
 
           </label>
@@ -2362,7 +2491,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/berichte/vermoegensaufstellung/vermoegensaufstellung-diagramm/" class="md-nav__link">
+      <a href="../../reference/view/reports/statement/statement-chart/" class="md-nav__link">
         
   
   
@@ -2390,7 +2519,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/berichte/vermoegensaufstellung/bestand/" class="md-nav__link">
+      <a href="../../reference/view/reports/statement/holdings/" class="md-nav__link">
         
   
   
@@ -2442,6 +2571,8 @@
       
         
       
+        
+      
     
     
     
@@ -2455,11 +2586,11 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4_4_2" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3_4_2" >
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../referenzhandbuch/ansichten/berichte/performance/" class="md-nav__link ">
+            <a href="../../reference/view/reports/performance/" class="md-nav__link ">
               
   
   
@@ -2477,14 +2608,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_4_4_4_2" id="__nav_4_4_4_2_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_4_3_4_2" id="__nav_4_3_4_2_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_4_4_4_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4_4_2">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_4_3_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3_4_2">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2503,14 +2634,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/berichte/performance/berechnung/" class="md-nav__link">
+      <a href="../../reference/view/reports/performance/dashboard/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Berechnung
+    Dashboard
   
 
     
@@ -2531,14 +2662,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/berichte/performance/performance-diagramm/" class="md-nav__link">
+      <a href="../../reference/view/reports/performance/calculation/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Diagramm
+    Berechnungen
   
 
     
@@ -2559,7 +2690,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/berichte/performance/wertpapiere/" class="md-nav__link">
+      <a href="../../reference/view/reports/performance/performance-chart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance - Chart
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/view/reports/performance/securities/" class="md-nav__link">
         
   
   
@@ -2587,7 +2746,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/berichte/performance/zahlungen/" class="md-nav__link">
+      <a href="../../reference/view/reports/performance/payments/" class="md-nav__link">
         
   
   
@@ -2615,7 +2774,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/ansichten/berichte/performance/trades/" class="md-nav__link">
+      <a href="../../reference/view/reports/performance/trades/" class="md-nav__link">
         
   
   
@@ -2662,6 +2821,10 @@
     
       
         
+          
+        
+      
+        
       
         
       
@@ -2678,17 +2841,150 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4_5" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3_5" >
         
           
-          <label class="md-nav__link" for="__nav_4_4_5" id="__nav_4_4_5_label" tabindex="0">
+          <div class="md-nav__link md-nav__container">
+            <a href="../../reference/view/taxonomies/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Klassifizierung
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_3_5" id="__nav_4_3_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Klassifizierung
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/view/taxonomies/managing-taxonomies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Klassifizierung bearbeiten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/view/taxonomies/using-taxonomies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Klassifizierung benutzen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3_6" id="__nav_4_3_6_label" tabindex="0">
             
   
   
   <span class="md-ellipsis">
     
   
-    Allgemeine Daten
+    Stammdaten
   
 
     
@@ -2699,12 +2995,12 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_4_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4_5">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Allgemeine Daten
+    Stammdaten
   
 
           </label>
@@ -2717,7 +3013,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/allgemeine-daten/einstellungen/" class="md-nav__link">
+      <a href="../../reference/view/general-data/settings/" class="md-nav__link">
         
   
   
@@ -2745,7 +3041,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/allgemeine-daten/waehrungen/" class="md-nav__link">
+      <a href="../../reference/view/general-data/currencies/" class="md-nav__link">
         
   
   
@@ -2753,6 +3049,34 @@
     
   
     Währungen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/view/general-data/price-update-status/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Letzte Kurse
   
 
     
@@ -2822,18 +3146,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_5" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_4" >
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../referenzhandbuch/transaktionen/" class="md-nav__link ">
+            <a href="../../reference/transaction/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Transaktionsmenü
+    Transaktionen
   
 
     
@@ -2844,18 +3168,18 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Transaktionsmenü
+    Transaktionen
   
 
           </label>
@@ -2870,14 +3194,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/transaktionen/kauf-verkauf/" class="md-nav__link">
+      <a href="../../reference/transaction/buy-sell/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Kauf & Verkauf
+    Kauf und Verkauf
   
 
     
@@ -2898,14 +3222,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/transaktionen/ein-auslieferung/" class="md-nav__link">
+      <a href="../../reference/transaction/delivery/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Ein- & Auslieferung
+    Einlieferung und Auslieferung
   
 
     
@@ -2926,14 +3250,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/transaktionen/wertpapier-umbuchen/" class="md-nav__link">
+      <a href="../../reference/transaction/transfer/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Umbuchung
+    Wertpapier umbuchen
   
 
     
@@ -2954,7 +3278,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/transaktionen/dividende/" class="md-nav__link">
+      <a href="../../reference/transaction/dividend/" class="md-nav__link">
         
   
   
@@ -2982,14 +3306,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/transaktionen/einlage-entnahme/" class="md-nav__link">
+      <a href="../../reference/transaction/deposit-withdrawal/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Einlage & Entnahme
+    Einlage und Entnahme
   
 
     
@@ -3010,14 +3334,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/transaktionen/zinsen-zinsbelastung/" class="md-nav__link">
+      <a href="../../reference/transaction/interest/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Zinsen & Zinsbelastung
+    Zinsen und Zinsbelastung
   
 
     
@@ -3038,14 +3362,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/transaktionen/steuern-gebuehren/" class="md-nav__link">
+      <a href="../../reference/transaction/fees-taxes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Steuer & Gebühren
+    Steuern und Gebühren
   
 
     
@@ -3074,14 +3398,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/online/" class="md-nav__link">
+      <a href="../../reference/online/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Online
+    Menü Online
   
 
     
@@ -3103,6 +3427,16 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
       
         
       
@@ -3123,17 +3457,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_7" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_6" >
         
           
-          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../reference/help/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Hilfe
+    Hilfe Menü
   
 
     
@@ -3141,19 +3476,27 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Hilfe
+    Hilfe Menü
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -3162,14 +3505,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/hilfe/nach-aktualisierung-suchen/" class="md-nav__link">
+      <a href="../../reference/help/welcome/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Nach Aktualisierungen suchen
+    Wilkommen
   
 
     
@@ -3190,7 +3533,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/hilfe/ueber/" class="md-nav__link">
+      <a href="../../reference/help/about/" class="md-nav__link">
         
   
   
@@ -3218,7 +3561,91 @@
   
   
     <li class="md-nav__item">
-      <a href="../../referenzhandbuch/hilfe/fehlerprotokoll/" class="md-nav__link">
+      <a href="../../reference/help/preferences/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Einstellungen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/help/check-updates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nach Update suchen ...
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/help/join-translation-teams/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Übersetzungsteam
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/help/trouble-shooting/" class="md-nav__link">
         
   
   
@@ -3297,14 +3724,6 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
     
     
     
@@ -3330,7 +3749,7 @@
   <span class="md-ellipsis">
     
   
-    How to
+    How-to
   
 
     
@@ -3352,7 +3771,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    How to
+    How-to
   
 
           </label>
@@ -3367,14 +3786,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../benutzeroberflaeche/" class="md-nav__link">
+      <a href="../benchmarking/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Benutzeroberfläche
+    Auswerten deines Portfolios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../copy-securities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wertpapiere von einer Portfolio Datei in eine weitere Portfolio Datei kopieren
   
 
     
@@ -3399,6 +3846,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -3426,18 +3879,18 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_4" >
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../historische-aktienkurse/" class="md-nav__link ">
+            <a href="../downloading-historical-prices/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Quellen für historische Kurse
+    Download von historischen Aktienkursen
   
 
     
@@ -3448,18 +3901,18 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Quellen für historische Kurse
+    Download von historischen Aktienkursen
   
 
           </label>
@@ -3474,7 +3927,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../historische-aktienkurse/alpha-vantage/" class="md-nav__link">
+      <a href="../downloading-historical-prices/portfolioperformance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Built-In
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloading-historical-prices/alpha-vantage/" class="md-nav__link">
         
   
   
@@ -3502,14 +3983,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../historische-aktienkurse/eodhd/" class="md-nav__link">
+      <a href="../downloading-historical-prices/eodhd/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    EODHistorical Data
+    EODHD
   
 
     
@@ -3530,7 +4011,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../historische-aktienkurse/yahoo-finance/" class="md-nav__link">
+      <a href="../downloading-historical-prices/yahoo-finance/" class="md-nav__link">
         
   
   
@@ -3558,14 +4039,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../historische-aktienkurse/csv-file/" class="md-nav__link">
+      <a href="../downloading-historical-prices/csv-file/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    CSV File
+    Download einer CSV-Datei
   
 
     
@@ -3586,14 +4067,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../historische-aktienkurse/json/" class="md-nav__link">
+      <a href="../downloading-historical-prices/json/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    JSON
+    JSON als Kurs Provider
   
 
     
@@ -3614,14 +4095,70 @@
   
   
     <li class="md-nav__item">
-      <a href="../historische-aktienkurse/table-website/" class="md-nav__link">
+      <a href="../downloading-historical-prices/table-website/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Tabelle auf einer Webseite
+    Tabelle auf einer Website
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloading-historical-prices/morningstar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datenimport von Morningstar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloading-historical-prices/indian/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Indien ETF's
   
 
     
@@ -3650,238 +4187,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../wahldividenden/" class="md-nav__link">
+      <a href="../handling-choice-dividend/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Handhabung Wahldividende
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../spin-off/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Handhabung Spin-Off
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../waehrungen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Währungen
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../konten_anlegen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Konten anlegen
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../aktien-splitt/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Aktien Splitt
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../kursdaten_laden/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Kursdaten laden
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../buchungen_erfassen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Buchungen erfassen
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../bewertung/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Portfolio Auswerten
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../gold-preise/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Gold Preise
+    Wahldividende
   
 
     
@@ -3908,6 +4221,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wie man den csv import für gbx Kurse nutzen kann
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -3916,7 +4249,7 @@
   <span class="md-ellipsis">
     
   
-    GBX Daten importieren
+    Wie man den csv import für gbx Kurse nutzen kann
   
 
     
@@ -3925,6 +4258,125 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#einfuhrung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Einführung
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#die-grundlagen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die Grundlagen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#erstellen-deiner-wertpapiere" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Erstellen deiner Wertpapiere
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Erstellen deiner Wertpapiere">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vorbereiten-der-wertpapierdaten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vorbereiten der Wertpapierdaten
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#importieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vorbereiten-deiner-transaktionsdaten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vorbereiten deiner Transaktionsdaten
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Vorbereiten deiner Transaktionsdaten">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#importieren_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#importieren-von-dividenden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importieren von Dividenden
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -3938,7 +4390,119 @@
   
   
     <li class="md-nav__item">
-      <a href="../insolvenzen/" class="md-nav__link">
+      <a href="../inspect-source-code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    xml händisch bearbeiten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recording-spin-off/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spin Off
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recording-stock-split/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aktiensplitt buchen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recording-merger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zusammenschluss (Fusion)zweier Firmen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../insolvency/" class="md-nav__link">
         
   
   
@@ -3966,14 +4530,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../morningstar/" class="md-nav__link">
+      <a href="../requesting-new-importer/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Morningstar
+    Neue PDF Importer
   
 
     
@@ -3994,14 +4558,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../reconstruct-sample-portfolio/" class="md-nav__link">
+      <a href="../gold-prices/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Beispiel Portfolio
+    Gold und Edelmetal Preise
   
 
     
@@ -4022,14 +4586,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../wertpapiere-kopieren/" class="md-nav__link">
+      <a href="../user-interface/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Wertpapiere kopieren
+    Benutzeroberfläche
   
 
     
@@ -4050,42 +4614,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../xml%20bearbeiten/" class="md-nav__link">
+      <a href="../fees-on-shares/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    xml bearbeiten
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../zusammenschluss-zweier-firmen/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Zusammenschluss zweier Firmen
+    Verwaltungsgebühren
   
 
     
@@ -4113,7 +4649,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../ueber/" class="md-nav__link">
+      <a href="../../about/" class="md-nav__link">
         
   
   
@@ -4150,6 +4686,116 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#einfuhrung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Einführung
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#die-grundlagen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die Grundlagen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#erstellen-deiner-wertpapiere" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Erstellen deiner Wertpapiere
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Erstellen deiner Wertpapiere">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vorbereiten-der-wertpapierdaten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vorbereiten der Wertpapierdaten
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#importieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vorbereiten-deiner-transaktionsdaten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vorbereiten deiner Transaktionsdaten
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Vorbereiten deiner Transaktionsdaten">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#importieren_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#importieren-von-dividenden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importieren von Dividenden
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -4174,9 +4820,124 @@
   
 
 
-  <h1>GBX Daten importieren</h1>
-
-
+<h1 id="wie-man-die-csv-import-funktionen-fur-gbx-bepreiste-wertpapiere-nutzt">Wie man die CSV-Import-Funktionen für GBX-bepreiste Wertpapiere nutzt</h1>
+<p>Das folgende <em>How-to</em> basiert auf einer Diskussion <em><a href="https://forum.portfolio-performance.info/t/getting-started-cash-vs-deposit-reference-accounts/27365/20">Getting started: Cash vs Deposit/Reference accounts</a></em> im englischsprachigen Forum.</p>
+<h2 id="einfuhrung">Einführung</h2>
+<p>Portfolio Performance (im Folgenden PP) unterstützt den Import verschiedener Währungen beim Import von Transaktionen und Bewegungen auf Einlagekonten. Bevor du diesen Leitfaden liest, solltest du den Hauptleitfaden zum Importieren lesen, der Dinge abdeckt, die hier nicht wiederholt werden.</p>
+<p>Dieser Leitfaden behandelt hauptsächlich die besonderen Situationen, die aus der britischen Marktgewohnheit entstehen, einige Wertpapiere (insbesondere Fonds) in Pence (GBX in PP-Sprache) statt in Pfund (GBP) zu bepreisen. Das verursacht Komplikationen, weil unsere Konten (Depotkonten, auf denen wir die Wertpapiere halten, und Einlagekonten, die das Geld für Käufe und Verkäufe zeigen) in GBP sind. GBP und GBX sind aus Sicht von Portfolio Performance (und vielen anderen Portfolio-Tools) verschiedene Währungen. Es findet also tatsächlich eine Umrechnung statt, die von Portfolio Performance als Devisenwechsel behandelt wird – ein Sonderfall.</p>
+<p>Der Importer macht vieles gut, hat aber Einschränkungen und ist bei Fehlermeldungen manchmal hilfreich oder weniger hilfreich. Der Prozess, der nötig ist, um dies zum Laufen zu bringen, ist nicht immer intuitiv. Es ist auch möglich, erfolgreich zu importieren und später festzustellen, dass die Transaktionen nicht korrekt sind.</p>
+<p>Der Hauptleitfaden zum Importieren hilft jetzt sehr viel. Es ist möglich herauszufinden, wie man es macht, seit es diesen Leitfaden gibt. Diese zusätzlichen Informationen sollen genau erklären, wie es geht, und hoffentlich einige Frustration ersparen.</p>
+<h2 id="die-grundlagen">Die Grundlagen</h2>
+<p>Wenn du ein Depotkonto (und wahrscheinlich ein zugehöriges Einlagekonto) in Pfund (GBP) hast und etwas importieren musst, das in Pence abgewickelt wurde, <em>machst du während des Imports eine Währungsumrechnung</em>. Der Wechselkurs ist immer derselbe (1 GBP = 100 GBX), aber es ist trotzdem eine Umrechnung, die Portfolio Performance nicht automatisch vornimmt, es sei denn, du teilst ihm die Währung und den Wechselkurs mit.</p>
+<p>Dies ist <strong>kein</strong> Leitfaden zum Importieren von GBP- und GBX-Transaktionen in Konten, die in einer anderen Währung geführt werden (z. B. Euro oder USD). Einige dieser Informationen können in solchen Fällen dennoch nützlich sein, aber er wurde geschrieben, geprüft und getestet, um ein spezifisches Szenario abzudecken.</p>
+<p>Es lohnt sich zu lernen, wie man die Importdaten in einer Tabellenkalkulation vorbereitet. Je mehr so vorbereitet wird, desto einfacher und zuverlässiger werden deine Imports. Es ist mehr Arbeit im Voraus (besonders wenn du einige Tabellen-Tricks lernen musst), zahlt sich aber später aus.</p>
+<p>Für nun behandeln wir den Import unter der Annahme, dass Tabellenkalkulationen in der richtigen Form verwendet werden. Genauer gesagt verwenden wir für den eigentlichen Import CSV-Dateien (comma separated values), aber die wahrscheinlichste Methode, diese zu erstellen, ist ein Tabellenkalkulations-Tool (z. B. Excel oder Google Sheets). Der Prozess umfasst:</p>
+<ul>
+<li>Erstellen deiner Wertpapiere</li>
+<li>Vorbereiten deiner Transaktionsdaten</li>
+<li>Importieren von Depottransaktionen</li>
+<li>Importieren von Dividenden</li>
+</ul>
+<h2 id="erstellen-deiner-wertpapiere">Erstellen deiner Wertpapiere</h2>
+<p><strong><em>Besondere Sorgfalt ist beim Erstellen von Wertpapieren nötig, die in GBX bepreist sind.</em></strong></p>
+<p>Es ist besser, deine Wertpapiere ZUERST in PP zu erstellen.</p>
+<p>Wenn du Transaktionen importierst, bei denen ein Wertpapier noch nicht existiert, erstellt Portfolio Performance das Wertpapier. Aber es erstellt es mit der Währung GBP, wenn das Depotkonto in GBP ist.</p>
+<p>Du kannst die Währung eines Wertpapiers nicht ändern, sobald du Transaktionen dagegen importiert hast, und es erzeugt auch anderen zusätzlichen Aufwand. Das sollte daher vermieden werden.</p>
+<p>Du kannst die Wertpapiere manuell erstellen, aber hier behandeln wir, wie man einen Import nutzt.</p>
+<h3 id="vorbereiten-der-wertpapierdaten">Vorbereiten der Wertpapierdaten</h3>
+<p>Der Hauptleitfaden zum Import behandelt, wie man Wertpapiere importiert, daher konzentrieren wir uns hier auf Dinge, auf die man bei der Erstellung von GBX-Wertpapieren achten sollte.</p>
+<p><strong>Kurzfassung</strong></p>
+<p>Erstelle eine CSV-Datei für den Import mit den richtigen Überschriften und Informationen für jedes Wertpapier. Wie der Hauptleitfaden zum Importieren von Wertpapieren erklärt, gibt es keine Pflichtfelder für einen Wertpapier-Import, aber einer der Deskriptoren des Wertpapiers (Ticker-Symbol, ISIN, WKN oder Wertpapiername) wird benötigt, sonst importierst du nichts.</p>
+<p>Für die Zwecke dieses Leitfadens nehmen wir an, dass wir später Yahoo! Finance (YF) für unsere historischen Kurse (Preise) nutzen möchten, und konzentrieren uns auf diesen Fall. Wenn du einen anderen Anbieter historischer Kurse nutzen möchtest, lohnt es sich, herauszufinden, welches Ticker-Symbol oder andere Kennung (z. B. ISIN, WKN) diese Quelle verwendet und es in diesem Stadium einzubeziehen. Die YF-Ticker-Symbole werden tatsächlich nur von YF verwendet. Um es komplexer zu machen, verwendet YF manchmal auch allgemeinere Symbole. Du kannst dies im folgenden Beispiel für VWRP.L, EQIX und GILG.L sehen.</p>
+<p>Die Informationen in dieser CSV bestehen also (mindestens) aus: Ticker-Symbol, Währung.</p>
+<p>Es lohnt sich, den Wertpapier-Namen hinzuzufügen, solange du dabei bist. So:</p>
+<figure class=pp-figure><figcaption>Abbildung 1. Beispiel für ein Wertpapier-Import-Spreadsheet.</figcaption><img alt="" src="../images/image4.png"></figure></p>
+<p>Die obige Abbildung zeigt ein Beispiel einer Tabellenkalkulation mit mehreren definierten Wertpapieren. Diese kann als CSV-Datei (comma-separated values) für den Import in PP gespeichert werden.</p>
+<p>Folge dem Hauptleitfaden für Wertpapier-Import, um die Datei zu importieren.</p>
+<p><strong>Erklärung</strong></p>
+<p>Es lohnt sich, die Liste aller Wertpapiere zusammenzustellen, die du über alle Depotkonten hinweg nutzen möchtest, mit dem Ticker-Symbol deines gewählten Anbieters historischer Kurse (Preise) und der Währung des Wertpapiers (z. B. GBP, USD, GBp/GBX). Wenn du YF für deine historischen Preise nutzen möchtest, ist es unwahrscheinlich, dass dein Broker-Export das Yahoo!-Ticker-Symbol liefert, daher musst du es hinzufügen.</p>
+<p>YFs Portfolio-Tools können hier hilfreich sein, da es möglich ist, eine Liste von Wertpapieren zu erstellen, indem man jedes einzeln sucht und einem Portfolio hinzufügt. Du kannst eine Ansicht dieses Portfolios erstellen, die die oben benötigten Informationen zeigt. Siehe Beispiel unten:</p>
+<figure class=pp-figure><figcaption>Abbildung 2. Beispiel für eine Yahoo! Finance Portfolio-Ansicht.</figcaption><img alt="" src="../images/image8.png"></figure></p>
+<p>Leider respektiert die YF-Exportfunktion <strong>nicht</strong> die Ansicht, die du erstellt hast. Stattdessen selektiere die Daten im Browser und kopiere sie in eine Tabellenkalkulation. Wähle beim Einfügen "nur Text".</p>
+<p>Wenn du diesen Weg nutzt, musst du YFs Symbol für Pence (GBp) in PPs Symbol (GBX) ändern. Aber ein einfaches (aber case-sensitives) Suchen/Ersetzen kann das. Im folgenden Beispiel wurden die Spaltennamen an die Anforderungen von Portfolio Performance angepasst und GBp durch GBX ersetzt.</p>
+<p>Es lohnt sich, einen Punkt aus dem Haupt-Import-Leitfaden zu wiederholen. Die Währungsspalte sollte "Transaktionswährung" heißen. Obwohl Portfolio Performance sie im Import-Assistenten "Währung" nennt. Wenn du die Spalte "Währung" benennst, wird sie nicht automatisch für den Import ausgewählt (du wirst sehen, dass die Spalte im Import-Assistenten nicht grün ist). Es ist jedoch einfach, die Spaltenüberschrift im Import-Assistenten auszuwählen, falls nötig.</p>
+<p>Der Name "Transaktionswährung" kann verwirren. Wenn du tatsächlich kaufst und verkauft, macht deine Broker-Plattform wahrscheinlich alles in GBP, nicht GBX, daher mag es seltsam erscheinen, dass die Transaktionswährung hier in GBX definiert wird. Gemeint ist tatsächlich die Währung, in der das Wertpapier bepreist wird. Portfolio Performance muss verstehen, in welcher Währung der Preis/Kurs vom Anbieter geliefert wird.</p>
+<figure class=pp-figure><figcaption>Abbildung 3. Beispiel für einen Wertpapier-CSV-Import, erstellt durch Kopieren/Einfügen von Yahoo! Finance.</figcaption><img alt="" src="../images/image4.png"></figure></p>
+<h3 id="importieren">Importieren</h3>
+<p>Folge dem Hauptleitfaden zum Importieren von Wertpapieren.</p>
+<p>Stelle sicher, dass alle Spalten deiner Daten im Portfolio Performance Import-Assistenten grün hervorgehoben sind, wenn du den Import startest. Verschiedene Probleme (wie unsichtbare Zeichen in der Spaltenbezeichnung der CSV) können dazu führen, dass Portfolio Performance die richtige Spaltenzuordnung nicht automatisch erkennt. Wenn das passiert, doppelklicke dort, wo "Doppelklick hier" steht, und wähle den richtigen Feldnamen aus der Dropdown-Liste.</p>
+<p>Wie im Hauptleitfaden diskutiert, obwohl Portfolio Performance nach Anbietern historischer Kurse (Preise) sucht, wird es wahrscheinlich wenige finden und YF nicht als Quelle auswählen.</p>
+<p>Du kannst historische Preisanbieter später manuell auswählen, nachdem du die Wertpapiere importiert hast. Möglicherweise möchtest du diesen Schritt aufschieben, bis du einige Transaktionsdaten geprüft und importiert hast, damit du sicher bist, dass deine Wertpapiere korrekt erstellt wurden.</p>
+<p>Jetzt, da wir unsere Wertpapiere geladen haben, können wir zum Importieren von Transaktionen übergehen.</p>
+<h2 id="vorbereiten-deiner-transaktionsdaten">Vorbereiten deiner Transaktionsdaten</h2>
+<p><strong>Kurzfassung</strong></p>
+<p>Erstelle eine CSV mit allen Transaktionen, die du importieren möchtest, die wie das (Spreadsheet-Format) Beispiel unten aussieht und diese Spaltennamen hat.</p>
+<figure class=pp-figure><figcaption>Abbildung 4. Beispiel für Depottransaktionen-Importdaten.</figcaption><img alt="" src="../images/image2.png"></figure></p>
+<p>Wichtig – Importiere mit dem Datentyp "Depottransaktionen" im Import-Assistenten. Die Standard-Einstellung "Kontotransaktionen" funktioniert nicht.</p>
+<p><strong>Erklärung</strong></p>
+<p>In diesen Beispielen ist die Transaktionswährung GBP. Also sind Wert, Gebühren und Steuern in GBP.</p>
+<p>Das Ziel hier ist sicherzustellen, dass deine CSV mit Depottransaktionen konsistent ist und die richtigen Währungseinheiten und Wechselkurse hat, bevor du importierst.</p>
+<p>Das ist notwendig, weil Daten, die von Broker-Plattformen exportiert werden, sehr wahrscheinlich nicht genau richtig für den Portfolio Performance Import sind und zusätzliche Daten benötigt werden.</p>
+<figure class=pp-figure><figcaption>Abbildung 5. Beispiel für Depottransaktionen-Importdaten.</figcaption><img alt="" src="../images/image2.png"></figure></p>
+<p>Im obigen Beispiel haben wir folgende Spalten:</p>
+<p>Datum – das Transaktionsdatum. Hier haben wir das Standard-Datum- und Zeitformat von Portfolio Performance verwendet. Es kann auch nur im YYYY-MM-DD-Format sein. Dies kann durch Verwendung eines "Benutzerdefinierten" Zahlenformats in Excel geändert werden, indem YYYY-MM-DD als Format eingegeben wird. Das Datum kann in anderen Formaten vorliegen, aber dann musst du das richtige Format im Import-Assistenten wählen, was langsamer ist und leicht vergessen wird, was zu falschen importierten Daten führt. Essentiell.</p>
+<p>Depotkonto – dies hilft, Fehler durch Übersehen der Auswahl des richtigen Depotkontos im Import-Assistenten zu vermeiden. Es ist essentiell, wenn du Transaktionen in mehr als ein Konto im selben Import importieren möchtest, sonst ist es optional.</p>
+<p>Konto – dies ist aus denselben Gründen wie das Depotkonto enthalten.</p>
+<p>Typ – der Typ der Transaktion. Essentiell.</p>
+<p>Wert – der Nettowert der Transaktion in der Basiswährung des Depotkontos (d. h. die Anzahl der Anteile × der Preis der Transaktion in der Basiswährung des Depotkontos). In diesem Fall sind alle Werte hier in GBP (£), NICHT GBX/Pence. Essentiell.</p>
+<p>Währung Bruttobetrag – die Währung, in der das Wertpapier bepreist ist. NICHT die Transaktionswährung. Wenn die Bepreisungswährung des Wertpapiers mit der Währung des Depotkontos übereinstimmt, ist dies leer, aber essentiell, wenn es einen Unterschied gibt.</p>
+<p>Wechselkurs – der Kurs, um <strong><em>von</em></strong> dem Wert <strong><em>zur</em></strong> Bepreisungswährung (GBX) des Wertpapierbetrags durch <strong><em>Multiplikation</em></strong> umzurechnen. Essentiell, wenn die Währung nicht dieselbe ist wie die Depotkonto-Währung – d. h. essentiell bei GBX- oder USD-bepreisten Wertpapieren. Nur nicht essentiell, wenn das Wertpapier in GBP bepreist ist.</p>
+<p>Gebühren und Steuern – selbsterklärend und optional. Diese müssen in der Basiswährung des Depot-/Einlagekontos sein – in unserem Fall GBP/£. Optional.</p>
+<p>Anteile – die Anzahl der gehandelten Einheiten/Anteile. Essentiell.</p>
+<p>Ticker-Symbol – das eindeutige Ticker-Symbol zur Identifizierung des Wertpapiers. In diesem Fall ist dies der YF-Ticker. Eines von Ticker-Symbol, Wertpapiername, ISIN oder WKN ist erforderlich. Als wir die Wertpapiere erstellt haben (siehe oben), haben wir nur das Ticker-Symbol und den Wertpapier-Namen angegeben. Beides funktioniert.</p>
+<h3 id="importieren_1">Importieren</h3>
+<p>Folge dem Hauptleitfaden zum Importieren von Depottransaktionen.</p>
+<p>Wenn du nach dem ersten Bildschirm des Assistenten auf "Weiter" klickst, zeigt Portfolio Performance, welche Transaktionen geladen wurden (grüner Häkchen) und welche möglicherweise fehlgeschlagen sind (weißes Kreuz in einem roten Kreis und durchgestrichen) in der "Status"-Spalte, wie unten gezeigt (Status ist wegen der Spaltenbreite zu S. abgekürzt).</p>
+<figure class=pp-figure><figcaption>Abbildung 6. Import mit zwei fehlerhaften Transaktionen und einer Transaktion, bei der kein Wertpapier existiert.</figcaption><img alt="" src="../images/image3.png"></figure></p>
+<p>Im obigen Beispiel sind zwei Transaktionen als Fehler markiert. Das Wertpapier (iShares Global Inflation Linked Govt...) ist tatsächlich in GBP bepreist, aber ich habe die Währung des Wertpapiers in Portfolio Performance vor diesem Import auf GBX geändert, um den Fehler zu illustrieren.</p>
+<p>Weil die Import-CSV (siehe oben) keinen Wechselkurs für Transaktionen dieses Wertpapiers hat, weiß Portfolio Performance nicht, wie es von der Transaktionswährung (GBP) zur Wertpapierwährung (GBX) umrechnen soll.</p>
+<p>Beachte auch die letzte Zeile dieses Importbildschirms mit einem Transaktionstyp "Wertpapier". Diese ist vorhanden, weil ich dieses Wertpapier in Portfolio Performance nicht vor dem Import der Transaktionen erstellt habe (du wirst bemerken, dass es im Wertpapier-Import-Beispiel oben fehlte). Portfolio Performance ist clever genug, das Wertpapier zu erstellen, wenn du erstmals eine Transaktion importierst. Wenn es ein GBP-Wertpapier ist, ist das hilfreich und zeitsparend.</p>
+<p>ABER, wenn das Wertpapier ein GBX-bepreistes Wertpapier ist, verursacht das ein Problem, weil Portfolio Performance das Wertpapier mit GBP als Währung erstellt (es verwendet standardmäßig die Währung des Depotkontos). Du solltest daher den Import abbrechen und das Problem beheben, indem du das Wertpapier erst erstellst, bevor du den Import erneut versuchst.</p>
+<p>Wenn du das nicht machst, musst du alle Transaktionen für das Problem-Wertpapier löschen, das Wertpapier löschen, es mit der Währung GBX neu erstellen und dann erneut importieren.</p>
+<p>Du <strong><em>kannst</em></strong> dieselbe Transaktions-CSV-Importdatei verwenden, weil Portfolio Performance alle bereits aus dieser Datei geladenen Transaktionen ignoriert und diese als Fehler anzeigt.</p>
+<p>Alternativ lösche alle Transaktionen und lade alles neu. Es ist nicht langsamer und vielleicht sicherer, von einem leeren Zustand zu starten. So sind alle angezeigten Fehler echte Fehler, und du vermeidest das Risiko, echte Fehler zu übersehen, weil du einige Fehler für doppelte Transaktionen erwartest.</p>
+<p>Das war es zu den Transaktionen. Wenn du Dividenden importieren möchtest, lies weiter.</p>
+<h2 id="importieren-von-dividenden">Importieren von Dividenden</h2>
+<p><strong>Kurzfassung</strong></p>
+<p>Das Importieren von Dividenden wird auch im Hauptleitfaden behandelt. Das Importieren von GBP-Dividenden für ein GBX-bepreistes Wertpapier ist ein Beispiel für eine Dividende in einer anderen Währung, und der Import sieht so aus.</p>
+<p>&lt;figure-caption identifier="Abbildung"class=pp-figure}
+<img alt="" src="../images/image7.png"></p>
+<p><strong>Erklärung</strong></p>
+<p>Einige Dividenden sind allgemein für das Einlagekonto. Zum Beispiel Ein- und Auszahlungen auf das Einlagekonto. Diese sind nicht an ein bestimmtes Wertpapier gebunden, daher ist kein besonderer Prozess nötig.</p>
+<p>Einige Dividenden werden zusammen mit Kauf-/Verkaufstransaktionen erfasst. Das sind Transaktionsgebühren und Transaktionssteuern (Stamp Duty in UK). Diese müssen wir hier nicht berücksichtigen (sie werden oben und im Haupt-Import-Leitfaden behandelt).</p>
+<p>Die Situation ist anders für Dividenden, die an Wertpapiere gebunden sind, die in GBX bepreist sind. Normalerweise sind das nur Dividenden und Equalization-Zahlungen. Seltener können Corporate Actions zu einer Kapitalfreisetzung oder anderen Zahlung führen. Jede solche Zahlung eines Geldbetrags während des Haltens von Wertpapieren verwendet den Transaktionstyp "Dividende".</p>
+<p>Der Haupt-Import-Leitfaden behandelt, wie man Dividenden-Imports mit Fremdwährung handhabt. Dieser Prozess kann für Dividenden auf GBX-bepreiste Wertpapiere befolgt werden.</p>
+<p>In der folgenden Importdatei gibt es vier Dividenden:</p>
+<ol>
+<li>GBP-bepreistes Wertpapier mit GBP-Dividende, die auf ein GBP-Einlagekonto gezahlt wird</li>
+<li>GBX-bepreistes Wertpapier mit GBP-Dividende, die auf ein GBP-Einlagekonto gezahlt wird</li>
+<li>USD-bepreistes Wertpapier, bei dem die USD-Dividende auf ein USD-Einlagekonto gezahlt wird</li>
+<li>USD-bepreistes Wertpapier mit USD-Dividende, die auf ein GBP-Einlagekonto gezahlt wird.</li>
+</ol>
+<p>Abbildung: Beispiel für Dividenden-Importdaten. {class=pp-figure&gt;</p>
+<p>Import einer GBP-Dividende für ein GBX-bepreistes Wertpapier. </p>
+<p><figure-caption-end></figure-caption-end></p>
+<p><img alt="" src="../images/image5.png"></p>
+<p>Datum, Typ, Wert, Bruttobetrag und Wechselkurs sind Pflicht. Eines von Ticker-Symbol, Wertpapiername, ISIN oder WKN ist erforderlich, um zu identifizieren, welches Wertpapier betroffen ist.</p>
+<p>Konto ist normalerweise optional, wenn alle Dividenden auf dasselbe Einlagekonto angewendet werden (das im Import-Assistenten angegeben wird). Hier sind wir jedoch spezifisch bezüglich des Kontos, um Dividenden für mehr als ein Einlagekonto gemeinsam zu importieren.</p>
+<p>Notiz ist optional.</p>
+<ul>
+<li>Der Bruttobetrag, Währung Bruttobetrag und Wechselkurs können für die erste Zeile (GBP zu GBP) weggelassen werden</li>
+<li>Der Wechselkurs für die GBX-Dividende ist immer 0.01.</li>
+<li>Der Wechselkurs für die USD-Dividende, die auf ein USD-Einlagekonto gezahlt wird, ist immer 1.</li>
+<li>Der Wechselkurs für die USD-Dividende, die auf ein GBP-Einlagekonto gezahlt wird, ist der Kurs, der die Umrechnung zwischen Bruttobetrag und Wert ermöglicht (siehe Haupt-Import-Leitfaden).</li>
+</ul>
+<p>Eine seltenere Art von Dividende tritt auf, wenn das Wertpapier in GBP bepreist ist, aber Dividenden in USD erhalten werden. HMEF.L ist ein Beispiel für einen solchen Fonds. Es scheint derzeit keine Möglichkeit zu geben, diese Situation durch Import zu handhaben.</p>
+<p>Die Optionen, damit umzugehen, sind:</p>
+<ul>
+<li>Manuell in GBP umrechnen und als GBP importieren</li>
+<li>Die USD-Dividende manuell auf ein USD-Einlagekonto eingeben</li>
+</ul>
 
 
 
@@ -4197,7 +4958,7 @@
     <span class="md-icon" title="Letztes Update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="9. Februar 2025 10:20:04 CET">9. Februar 2025</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="16. Dezember 2026 13:04:18 CET">16. Dezember 2026</span>
   </span>
 
     
@@ -4227,7 +4988,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Dieses Werk ist lizenziert unter <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+      This work is licensed under <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
     </div>
   
   
