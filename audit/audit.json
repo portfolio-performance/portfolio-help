@@ -4695,14 +4695,12 @@
             "[moving average](../../../concepts/purchase-value.md)",
             "[Security Attribute](../general-data/settings.md#attributes-securities)",
             "[Additional Attribute](../../file/new.md#security-master-data)",
-            "[menu Online > Update quotes (selected security)](../../online.md#update-quotes-no-instrument-selectedxxx-instruments-selected)",
+            "[menu Online > Update quotes (selected security)](../../online.md#update-quotes)",
             "[File > New](../../file/new.md#historical-quotes)",
             "[File > New](../../file/new.md)",
             "[File > Import](../../file/import/csv-import.md)"
           ],
-          "brokenLinks": [
-            "../../online.md#update-quotes-no-instrument-selectedxxx-instruments-selected (Anchor #update-quotes-no-instrument-selectedxxx-instruments-selected missing in online.md)"
-          ],
+          "brokenLinks": [],
           "wrongLangLinks": [],
           "markers": 0
         },
@@ -5241,11 +5239,9 @@
             "[操作指南 > 下载历史价格](./downloading-historical-prices/csv-file.md#investingcom)",
             "[公式 1（MVE+out/MVB+in）](../concepts/performance/time-weighted.md)",
             "[视图 > 报告 > 证券](../reference/view/reports/performance/securities.md)",
-            "[参考 > 视图 > 报告 > 收益](../reference/view/reports/performance/index.md#configuring-the-dashboard)"
+            "[参考 > 视图 > 报告 > 收益](../reference/view/reports/performance/dashboard.md)"
           ],
-          "brokenLinks": [
-            "../reference/view/reports/performance/index.md#configuring-the-dashboard (Anchor #configuring-the-dashboard missing in index.md)"
-          ],
+          "brokenLinks": [],
           "wrongLangLinks": [],
           "markers": 0
         }
@@ -7664,13 +7660,11 @@
           "words": 98,
           "internalLinks": 3,
           "internalLinkList": [
-            "[`文件 > 导入 > CSV 文件`](../../reference/file/import/csv-import.md#1-historical-quotes-import)",
+            "[`文件 > 导入 > CSV 文件`](../../reference/file/import/csv-import.md#2-historical-quotes-import)",
             "[保留已有的历史报价](../../reference/file/import/images/mnu-file-import-reload-quotes.png)",
             "[网页表格](./table-website.md)"
           ],
-          "brokenLinks": [
-            "../../reference/file/import/csv-import.md#1-historical-quotes-import (Anchor #1-historical-quotes-import missing in csv-import.md)"
-          ],
+          "brokenLinks": [],
           "wrongLangLinks": [],
           "markers": 0
         }
@@ -8203,17 +8197,13 @@
           "words": 212,
           "internalLinks": 5,
           "internalLinkList": [
-            "[欧洲中央银行的参考汇率](#欧洲中央银行的参考汇率)",
-            "[自定义汇率](#自定义汇率)",
-            "[数量报价或价格报价](#报价方式)",
+            "[欧洲中央银行的参考汇率](#_4)",
+            "[自定义汇率](#_5)",
+            "[数量报价或价格报价](#_2)",
             "[此处说明](../view/securities/all-securities.md#chart-menu)",
             "[历史报价](../../how-to/downloading-historical-prices/index.md)"
           ],
-          "brokenLinks": [
-            "#欧洲中央银行的参考汇率 (Anchor missing on this page)",
-            "#自定义汇率 (Anchor missing on this page)",
-            "#报价方式 (Anchor missing on this page)"
-          ],
+          "brokenLinks": [],
           "wrongLangLinks": [],
           "markers": 0
         }
@@ -10741,11 +10731,9 @@
           "internalLinks": 2,
           "internalLinkList": [
             "[操作指南一节](../how-to/downloading-historical-prices/index.md)",
-            "[导入 HTML 表格](../reference/view/securities/all-securities.md#import-html-table)"
+            "[导入 HTML 表格](../reference/view/securities/context-menu.md)"
           ],
-          "brokenLinks": [
-            "../reference/view/securities/all-securities.md#import-html-table (Anchor #import-html-table missing in all-securities.md)"
-          ],
+          "brokenLinks": [],
           "wrongLangLinks": [],
           "markers": 0
         }

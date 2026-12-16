@@ -81,6 +81,7 @@ def extract_heading_anchors(md_path: Path) -> set[str]:
 
     text_no_code = re.sub(r"```[\s\(\S\)]*?```", "", raw)
     anchors = set()
+    counts ={}
     seen_counts: dict[str, int] = {}
 
     # Capture explicit HTML anchors like <a id="..."></a> or <span id="...">
@@ -108,6 +109,10 @@ def extract_heading_anchors(md_path: Path) -> set[str]:
         clean = unicodedata.normalize("NFKD", clean).encode("ascii", "ignore").decode("ascii")
         slug = re.sub(r"[^\w\s-]", " ", clean)
         slug = re.sub(r"[\s-]+", "-", slug).strip("-")
+        if not slug:
+            empty_count = counts.get("_empty", 0) + 1
+            counts["_empty"] = empty_count
+            slug = f"_{empty_count}"
         if not slug:
             continue
 
