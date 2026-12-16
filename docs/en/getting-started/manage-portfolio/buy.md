@@ -3,7 +3,7 @@ title: Recording a Buy transaction
 ---
 When you receive a notification from your bank or broker detailing a transaction, as shown in Figure 1, you need to record this transaction in PP. If it's on paper, you must do this manually. Otherwise, you can attempt to [import](../../reference/file/import/csv-import.md) the transaction.
 
-# Transaction with one currency
+## Transaction with one currency
 
 The transaction in Figure 1 involves only one currency. Both the Security and the Deposit Account use the same currency (EUR). There is no need for currency conversion.
 
@@ -43,7 +43,7 @@ Figure: Calculation flow between Shares and Debit Note.
 - Changing the *Debit note* (afterward) will modify the Gross Value, and consequently, the Quote Price will be adjusted. The number of shares remains unchanged.
 - Changing the *Gross Value* afterward will alter the Debit Note and the Quote Price. Fees, taxes, and the number of shares are unaffected.
 
-# Transaction with two currencies
+## Transaction with two currencies
 
 If you want to purchase shares in a foreign currency, there are two options. Either you have the required amount in the foreign currency in a deposit account. Or, you'll need to [make a deposit](deposit.md#making-a-deposit) or [convert](deposit.md#transfer-between-two-currencies) another currency into the foreign currency first.
 
