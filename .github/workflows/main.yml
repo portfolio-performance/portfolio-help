@@ -60,7 +60,7 @@ jobs:
       run: |
         linkchecker site/
 
-        - name: Generate and copy audit dashboard
+    - name: Generate and copy audit dashboard
       run: |
         python3 audit/generate_audit.py
         mkdir -p site/audit
