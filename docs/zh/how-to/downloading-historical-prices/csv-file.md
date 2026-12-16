@@ -1,7 +1,7 @@
 ---
 title: 下载 CSV 文件
 ---
-在 PP 中，通过菜单 [`文件 > 导入 > CSV 文件`](../../reference/file/import/csv-import.md#1-historical-quotes-import)从 CSV 文件导入历史价格是一个直接了当的过程。当然，为此你需要一个包含相关报价的文件。
+在 PP 中，通过菜单 [`文件 > 导入 > CSV 文件`](../../reference/file/import/csv-import.md#2-historical-quotes-import)从 CSV 文件导入历史价格是一个直接了当的过程。当然，为此你需要一个包含相关报价的文件。
 
 CSV 文件即逗号分隔值文件，是一种存储表格数据的文本文件。文件中的每一行代表一条记录，每一列代表一个字段。例如，典型的历史报价 CSV 文件包含两列（日期和报价）和若干行，每个日期一行，并带有相应的历史报价。CSV 文件可以用电子表格软件打开和编辑，也很容易导入 PP。
 

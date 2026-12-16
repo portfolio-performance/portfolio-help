@@ -78,7 +78,7 @@ title: 为投资组合设定基准
     ![](images/benchmark-kommer-02.svg)
 
 
-基准的整体绩效可以从图中读出。若想获取 `实际的 share-1`更精确的数值，可查看[视图 > 报告 > 证券](../reference/view/reports/performance/securities.md)下的证券表格。遗憾的是，对基准做不到这一点（它没有账目）。不过，把基准的绩效图与两个指数的 TTWROR 值作为组件展示出来是可行的。关于配置仪表板，请见[参考 > 视图 > 报告 > 收益](../reference/view/reports/performance/index.md#configuring-the-dashboard)。
+基准的整体绩效可以从图中读出。若想获取 `实际的 share-1`更精确的数值，可查看[视图 > 报告 > 证券](../reference/view/reports/performance/securities.md)下的证券表格。遗憾的是，对基准做不到这一点（它没有账目）。不过，把基准的绩效图与两个指数的 TTWROR 值作为组件展示出来是可行的。关于配置仪表板，请见[参考 > 视图 > 报告 > 收益](../reference/view/reports/performance/dashboard.md)。
 
 图： 含绩效图表与 TTWROR 组件的仪表板。{class=pp-figure}
 
