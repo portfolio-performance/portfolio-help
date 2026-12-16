@@ -29,14 +29,14 @@ Seit Anfang 2012 gibt es [Portfolio Performance](https://portfolio-performance.i
 
 Die **Portfolio Performance** (PP) Anleitung besteht aus vier Kapiteln, die von einem bekannten [Framework zur Erstellung von Dokumentationen](https://fachglossar.platinus.at/docs/Glossar/D-Glossar/Diataxis-Framework/) abgeleitet sind. Die Dokumentation ist entlang zweier Achsen strukturiert: praktisches versus theoretisches Wissen und Lernen versus Anwenden.
 
-- [Erste Schritte](erste-schritte/index.md)
+- [Erste Schritte](getting-started/index.md)
 Wenn du neu in Portfolio Performance bist, wird dir dieses Kapitel den Einstieg erleichtern.
 Es behandelt alles von der Installation über die Erstellung eines neuen Portfolios, den Import von Wertpapieren und Transaktionsdaten bis hin zur Auswertung Ihres gesamten Portfolios.
 
-- [Grundlagen](grundlagen/index.md)
+- [Grundlagen](concepts/index.md)
 Obwohl Portfolio Performance ein äußerst intuitives und benutzerfreundliches Programm ist, können die zugrunde liegenden Finanzkonzepte komplex sein. Dieses Kapitel vermittelt ein kurzes, aber klares Verständnis der wichtigsten Portfolio-Performance-Konzepte, wie Konten, Transaktionen, Berichtszeiträume, interner Zinsfuß und mehr.
 
-- [Referenzhandbuch](referenzhandbuch/index.md)
+- [Referenzhandbuch](reference/index.md)
 ist eine detaillierte und technische Beschreibung aller Funktionen und Elemente der Benutzeroberfläche des Programms.
 
 - [How-to](how-to/index.md)

@@ -13,7 +13,7 @@ changes:
         - Deaktivierung der Navigation für diese Seite.
 ---
 
-# Über Portfolio Performance
+## Über Portfolio Performance
 
 Portfolio Performance ist eine Eclipse-basierte Desktop-Anwendung, die in Java geschrieben wurde. Dieses Open-Source-Projekt startete im Jahr 2012 und wurde seitdem zahlreiche Male [aktualisiert](https://github.com/portfolio-performance/portfolio/releases). Mit Portfolio Performance können Sie:
 
@@ -26,13 +26,13 @@ Portfolio Performance ist eine Eclipse-basierte Desktop-Anwendung, die in Java g
 
 Warum eine weitere Anwendung wählen? Während Sie einige dieser Berechnungen mit Excel simulieren oder sich auf die Informationen Ihres Brokers verlassen können, liefern diese oft unkorrekte Ergebnisse. Sie basieren typischerweise nur auf absoluten Zahlen am Anfang und Ende eines Berichtszeitraums und berücksichtigen Käufe und Verkäufe oder variable Berichtszeiträume nicht richtig. Portfolio Performance berechnet die Performance präzise mithilfe der True-Time Weighted Rate of Return und des internen Zinsfußes und berücksichtigt die Käufe und Verkäufe zu ihren jeweiligen Ausführungsdaten.
 
-# Weitere Informationsquellen
+## Weitere Informationsquellen
 
 Der Quellcode wird auf [GitHub](https://github.com/portfolio-performance/portfolio) gehostet. Die Untersuchung dieses Codes gibt Ihnen direkten Einblick in die Funktionsweise des Programms.
 
 Es steht auch ein aktives [Diskussionsforum](https://forum.portfolio-performance.info/) in deutscher und englischer Sprache zur Verfügung.
 
-# Lizenz
+## Lizenz
 
 Dieses Handbuch ist unter einer [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Lizenz](http://creativecommons.org/licenses/by-nc-sa/4.0/) lizenziert. Der [Quellcode](https://github.com/portfolio-performance/portfolio) von [Portfolio Performance](https://www.portfolio-performance.info) ist unter der [Eclipse Public License 1.0](https://github.com/portfolio-performance/portfolio/blob/master/LICENSE) lizenziert.
 
