@@ -60,6 +60,13 @@ jobs:
       run: |
         linkchecker site/
 
+        - name: Generate and copy audit dashboard
+      run: |
+        python3 audit/generate_audit.py
+        mkdir -p site/audit
+        cp audit/dashboard.html audit/audit.json site/audit/
+
+
     - name: Deploy to GitHub Pages
       if: github.ref == 'refs/heads/master' && success()
       uses: peaceiris/actions-gh-pages@v4
