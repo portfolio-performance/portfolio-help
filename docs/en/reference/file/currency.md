@@ -20,7 +20,7 @@ The available exchange rates are found under `View > General Data > Currencies`.
 
 !!! Note
 
-    Only a chart can be displayed; there is no numerical data. The context menu of the chart is described [elsewhere](../../view/securities/all-securities.md#chart-menu).
+    Only a chart can be displayed; there is no numerical data. The context menu of the chart is described [elsewhere](../view/securities/all-securities.md#chart-menu).
 
 !!! Note
 

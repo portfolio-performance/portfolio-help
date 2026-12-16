@@ -19,7 +19,7 @@ Portfolio Performance 支持以外币计价的账户和证券。
 
 !!! Note
 
-    这里只能显示图表，没有数值数据。图表的右键菜单另见[此处说明](../../view/securities/all-securities.md#chart-menu)。
+    这里只能显示图表，没有数值数据。图表的右键菜单另见[此处说明](../view/securities/all-securities.md#chart-menu)。
 
 !!! Note
 

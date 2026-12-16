@@ -8170,12 +8170,10 @@
             "[European Central Bank](#reference-exchange-rates-of-the-european-central-bank)",
             "[user-defined exchange rates](#user-defined-exchange-rates)",
             "[quantity or price quotation](#quotation)",
-            "[elsewhere](../../view/securities/all-securities.md#chart-menu)",
+            "[elsewhere](../view/securities/all-securities.md#chart-menu)",
             "[historical prices](../../how-to/downloading-historical-prices/index.md)"
           ],
-          "brokenLinks": [
-            "../../view/securities/all-securities.md#chart-menu"
-          ],
+          "brokenLinks": [],
           "wrongLangLinks": [],
           "markers": 0
         },
@@ -8208,14 +8206,13 @@
             "[欧洲中央银行的参考汇率](#欧洲中央银行的参考汇率)",
             "[自定义汇率](#自定义汇率)",
             "[数量报价或价格报价](#报价方式)",
-            "[此处说明](../../view/securities/all-securities.md#chart-menu)",
+            "[此处说明](../view/securities/all-securities.md#chart-menu)",
             "[历史报价](../../how-to/downloading-historical-prices/index.md)"
           ],
           "brokenLinks": [
             "#欧洲中央银行的参考汇率 (Anchor missing on this page)",
             "#自定义汇率 (Anchor missing on this page)",
-            "#报价方式 (Anchor missing on this page)",
-            "../../view/securities/all-securities.md#chart-menu"
+            "#报价方式 (Anchor missing on this page)"
           ],
           "wrongLangLinks": [],
           "markers": 0
@@ -16008,7 +16005,9 @@
             "split-stock-amazon-adjusted-PP.png",
             "stock-split-sell-buy-back-method.svg"
           ],
-          "brokenImages": [],
+          "brokenImages": [
+            "./images/split-stock-amazon-adjusted-investing.png"
+          ],
           "captions": 4,
           "untranslatedCaptions": 0,
           "uncaptionedImages": [
