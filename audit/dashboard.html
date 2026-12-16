@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation Migration Dashboard</title>
+  <style>
+    :root {
+      --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #64748b;
+      --border: #e2e8f0; --primary: #2563eb; --green: #16a34a; --green-bg: #dcfce7;
+      --amber: #d97706; --amber-bg: #fef3c7; --red: #dc2626; --red-bg: #fee2e2;
+      --purple: #7c3aed; --purple-bg: #ede9fe;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); margin: 0; padding: 2rem; line-height: 1.5;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+    h1 { margin: 0; font-size: 1.75rem; }
+    h2 { margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.25rem; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+    details.section-toggle { margin-left: 0; margin-top: 2.5rem; }
+    details.section-toggle > summary { font-size: 1.25rem; font-weight: 700; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-bottom: 1rem; list-style: revert; }
+
+    .controls { display: flex; gap: 0.5rem; align-items: center; }
+    button, .file-btn {
+      background: var(--card); border: 1px solid var(--border); padding: 0.45rem 0.9rem;
+      border-radius: 6px; cursor: pointer; font-size: 0.875rem; font-weight: 500;
+    }
+    button:hover, .file-btn:hover { background: #f1f5f9; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.1rem; }
+    .card .label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
+    .card .value { font-size: 1.75rem; font-weight: 700; margin: 0.25rem 0; }
+    .card .sub { font-size: 0.85rem; color: var(--muted); }
+    .progress-bar { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-top: 0.6rem; }
+    .progress-fill { height: 100%; background: var(--primary); }
+    .data-table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 0.9rem; }
+    .data-table th, .data-table td { padding: 0.65rem 0.9rem; text-align: left; border-bottom: 1px solid var(--border); }
+    .data-table th { background: #f1f5f9; font-weight: 600; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.75rem; font-weight: 600; margin-right: 0.25rem; }
+    .badge-content { background: var(--green-bg); color: var(--green); }
+    .badge-title { background: var(--amber-bg); color: var(--amber); }
+    .badge-missing { background: var(--red-bg); color: var(--red); }
+    .badge-exclusive { background: var(--purple-bg); color: var(--purple); }
+    .badge-all { background: #dbeafe; color: var(--primary); }
+    .tree-box { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+    details { margin-left: 1.1rem; }
+    details > summary { cursor: pointer; padding: 0.25rem 0; font-weight: 600; user-select: none; }
+    .tree-leaf { margin-left: 1.25rem; padding: 0.25rem 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed #f1f5f9; font-size: 0.9rem; }
+    .filter-bar { display: flex; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap; }
+    input[type="search"], select { padding: 0.5rem 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 0.9rem; background: var(--card); }
+    input[type="search"] { min-width: 260px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Documentation Migration Dashboard</h1>
+        <div id="statusText" style="color: var(--muted); font-size: 0.9rem;">Loading audit.json...</div>
+      </div>
+      <div class="controls">
+        <select id="refLangSelect" style="border-color: var(--primary); font-weight: 600;">
+          <option value="all">Reference: All Languages (Union)</option>
+        </select>
+        <label class="file-btn" id="filePickerLabel" style="display:none;">
+          Load audit.json
+          <input type="file" id="fileInput" accept=".json" style="display:none;" />
+        </label>
+      </div>
+
+    </header>
+
+    <section><h2>Page Coverage Overview</h2><div id="overviewGrid" class="grid"></div></section>
+    <section>
+      <details class="section-toggle" open>
+        <summary>Quality Overview (vs. Reference)</summary>
+        <div class="filter-bar" style="margin-top: 0.5rem;">
+          <label for="qualityTargetSelect" style="align-self:center; font-weight:600; font-size:0.9rem;">Compare Target Language:</label>
+          <select id="qualityTargetSelect"></select>
+        </div>
+        <div id="qualityOverviewGrid" class="grid"></div>
+      </details>
+    </section>
+
+    <section><details class="section-toggle" open><summary>Coverage By Section</summary><div id="sectionTableContainer"></div></details></section>
+    <section><details class="section-toggle" open><summary>Content Status &amp; Translation Debt</summary><div id="contentStatusContainer"></div></details></section>
+    <section>
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-top: 2.5rem; margin-bottom: 1rem;">
+        <h2 style="margin: 0; border: none; padding: 0;">Structure Tree</h2>
+        <div style="display: flex; gap: 0.35rem;">
+          <button id="expandAllBtn" style="padding: 0.18rem 0.45rem; font-size: 0.72rem;">Expand All</button>
+          <button id="collapseAllBtn" style="padding: 0.18rem 0.45rem; font-size: 0.72rem;">Collapse All</button>
+        </div>
+      </div>
+      <div id="treeContainer" class="tree-box"></div>
+    </section>
+
+    <section><details class="section-toggle"><summary>Exclusive Content (By Language)</summary><div id="exclusiveContainer" class="grid"></div></details></section>
+
+    <section>
+      <h2>All Pages</h2>
+      <div class="filter-bar" style="align-items: flex-end;">
+        <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+          <label for="searchInput" style="font-size: 0.72rem; font-weight: 600; color: var(--muted); text-transform: uppercase;">Search</label>
+          <input type="search" id="searchInput" placeholder="Filter by path or title..." />
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+          <label for="targetLangFilter" style="font-size: 0.72rem; font-weight: 600; color: var(--muted); text-transform: uppercase;">Target</label>
+          <select id="targetLangFilter">
+            <option value="all">All Languages</option>
+          </select>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+          <label for="statusFilter" style="font-size: 0.72rem; font-weight: 600; color: var(--muted); text-transform: uppercase;">Status</label>
+          <select id="statusFilter">
+            <option value="all">All Statuses</option>
+            <option value="in_all">In All Languages</option>
+            <option value="partial">Partial (Missing in some)</option>
+            <option value="exclusive">Exclusive (Single language)</option>
+            <option value="missing_in_target">Missing vs. Reference</option>
+          </select>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+          <label for="contentFilter" style="font-size: 0.72rem; font-weight: 600; color: var(--muted); text-transform: uppercase;">Content</label>
+          <select id="contentFilter">
+            <option value="all">All Content States</option>
+            <option value="quality_warnings">Quality Warnings</option>
+            <option value="needs_translation">Needs Translation</option>
+            <option value="has_missing">Has Missing (NOT_PRESENT)</option>
+            <option value="has_title_only">Has Title Only</option>
+            <option value="complete">100% Complete</option>
+          </select>
+        </div>
+        <div style="margin-left: auto; display: flex; gap: 0.35rem; align-items: center;">
+          <button id="reloadJsonBtn" style="padding: 0.18rem 0.45rem; font-size: 0.72rem;" title="Reload audit.json without resetting filters">↻ Reload JSON</button>
+          <button id="exportCsvBtn" style="padding: 0.18rem 0.45rem; font-size: 0.72rem; background: var(--primary); color: #fff; border-color: var(--primary);">Export Filtered CSV</button>
+        </div>
+      </div>
+      <div id="categoryCheckboxBar" style="display: flex; flex-wrap: wrap; gap: 0.45rem 0.85rem; align-items: center; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.65rem 0.9rem; margin-bottom: 1rem; font-size: 0.82rem;">
+        <span style="font-size: 0.72rem; font-weight: 700; color: var(--muted); text-transform: uppercase;">Quality Checks:</span>
+        <button type="button" id="catCheckAllBtn" style="padding: 0.15rem 0.5rem; font-size: 0.72rem;">All</button>
+        <button type="button" id="catUncheckAllBtn" style="padding: 0.15rem 0.5rem; font-size: 0.72rem;">None</button>
+        <span id="categoryCheckboxesList" style="display: flex; flex-wrap: wrap; gap: 0.45rem 0.9rem; align-items: center;"></span>
+      </div>
+      <div id="pagesTableContainer"></div>
+    </section>
+  </div>
+  <script>
+        const LANG_NAMES = {
+      de: "German (DE)", en: "English (EN)", es: "Spanish (ES)", zh: "Chinese (ZH)",
+      fr: "French (FR)", it: "Italian (IT)", ja: "Japanese (JA)", pt: "Portuguese (PT)"
+    };
+    const formatLang = (c) => LANG_NAMES[c.toLowerCase()] || c.toUpperCase();
+
+    function makeBadge(text, cls) {
+      const s = document.createElement("span");
+      s.className = "badge " + cls;
+      s.textContent = text;
+      return s;
+    }
+
+    function langStatusBadge(lang, status) {
+      const u = lang.toUpperCase();
+      if (status === "CONTENT") return makeBadge(u + ": Content", "badge-content");
+      if (status === "TITLE_ONLY") return makeBadge(u + ": Title Only", "badge-title");
+      return makeBadge(u + ": Missing", "badge-missing");
+    }
+
+    function getQualityIssues(page, lang, refLang) {
+      const m = page.metrics?.[lang];
+      if (!m || m.empty || page.contentStatus?.[lang] !== "CONTENT") return [];
+
+      const issues = [];
+      if (m.brokenLinks?.length) {
+        issues.push({
+          cat: "broken_links",
+          text: `Broken links (${m.brokenLinks.length})`,
+          details: `Broken links in ${lang.toUpperCase()}:\n• ` + m.brokenLinks.join("\n• ")
+        });
+      }
+      if (m.wrongLangLinks?.length) {
+        issues.push({
+          cat: "broken_links",
+          text: `Wrong-lang links (${m.wrongLangLinks.length})`,
+          details: `Links to wrong language:\n• ` + m.wrongLangLinks.join("\n• ")
+        });
+      }
+      if (m.markers > 0) {
+        issues.push({
+          cat: "text_length",
+          text: `TODO/WIP markers (${m.markers})`,
+          details: `${m.markers} incomplete placeholders (TODO/WIP/FIXME) found.`
+        });
+      }
+      if (m.uncaptionedImages?.length) {
+        issues.push({
+          cat: "captions",
+          text: `Missing pp-figure (${m.uncaptionedImages.length})`,
+          details: `Images without 'Abbildung: ...{class=pp-figure}' in ${lang.toUpperCase()}:\n• ` + m.uncaptionedImages.join("\n• ")
+        });
+      }
+      if (m.brokenImages?.length) {
+        issues.push({
+          cat: "broken_images",
+          text: `Broken images (${m.brokenImages.length})`,
+          details: `Missing image files in ${lang.toUpperCase()}:\n• ` + m.brokenImages.join("\n• ")
+        });
+      }
+      if (m.formatWarnings?.length) {
+        issues.push({
+          cat: "admonitions",
+          text: `Admonition indent (${m.formatWarnings.length})`,
+          details: `Admonition boxes (!!!) without 4-space indentation:\n• ` + m.formatWarnings.join("\n• ")
+        });
+      }
+
+      const baseLang = refLang !== "all"
+        ? refLang
+        : (page.languages?.en ? "en" : (page.languages?.de ? "de" : page.presentIn?.[0]));
+
+      const ref = baseLang && baseLang !== lang ? page.metrics?.[baseLang] : null;
+      if (ref && !ref.empty) {
+        // 1. Heading Count
+        if (ref.headings !== m.headings) {
+          let det = `Reference (${baseLang.toUpperCase()}): ${ref.headings} | Target (${lang.toUpperCase()}): ${m.headings}`;
+          if (ref.headingList?.length) det += `\n\nReference structure:\n• ` + ref.headingList.join("\n• ");
+          if (m.headingList?.length) det += `\n\nTarget structure:\n• ` + m.headingList.join("\n• ");
+          issues.push({ cat: "heading_count", text: `Headings ${m.headings}/${ref.headings}`, details: det });
+        }
+
+        // 2. Heading Levels (# vs ## vs ###) + Multiple H1
+        const getLevels = (list) => (list || []).map(h => h.replace(/^-\s+/, "").split(" ")[0]);
+        const refLevels = getLevels(ref.headingList);
+        const curLevels = getLevels(m.headingList);
+        const h1Count = curLevels.filter(l => l === "#").length;
+
+        if (h1Count > 1) {
+          issues.push({
+            cat: "heading_levels",
+            text: `Multiple H1 (${h1Count}x #)`,
+            details: `Page has ${h1Count} main headings (#) in ${lang.toUpperCase()} (only 1x # allowed):\n• ` + (m.headingList || []).join("\n• ")
+          });
+        }
+        if (refLevels.length && curLevels.length && refLevels.join(",") !== curLevels.join(",")) {
+          issues.push({
+            cat: "heading_levels",
+            text: `Heading levels mismatch`,
+            details: `Heading levels (# vs. ##) mismatch:\n\n${baseLang.toUpperCase()}: ${refLevels.join(" → ")}\n${lang.toUpperCase()}: ${curLevels.join(" → ")}\n\nTarget structure (${lang.toUpperCase()}):\n• ` + (m.headingList || []).join("\n• ")
+          });
+        }
+
+        // 3. Internal Link Parity
+        if ((ref.internalLinks ?? 0) !== (m.internalLinks ?? 0)) {
+          const extractTarget = (mdLink) => {
+            const match = mdLink.match(/\]\(([^)#\s]+)/);
+            return match ? match[1].replace(/^\.\//, "") : mdLink;
+          };
+          const refList = ref.internalLinkList || [];
+          const curList = m.internalLinkList || [];
+          const curTargets = new Set(curList.map(extractTarget));
+          const refTargets = new Set(refList.map(extractTarget));
+
+          const missingInCur = refList.filter(l => !curTargets.has(extractTarget(l)));
+          const extraInCur = curList.filter(l => !refTargets.has(extractTarget(l)));
+
+          let det = `Internal links: ${m.internalLinks ?? 0} in ${lang.toUpperCase()} vs. ${ref.internalLinks ?? 0} in ${baseLang.toUpperCase()}`;
+          if (missingInCur.length) det += `\n\n❌ Missing in ${lang.toUpperCase()} (from ${baseLang.toUpperCase()}):\n• ` + missingInCur.join("\n• ");
+          if (extraInCur.length) det += `\n\n➕ Additional in ${lang.toUpperCase()} (not in ${baseLang.toUpperCase()}):\n• ` + extraInCur.join("\n• ");
+          if (!missingInCur.length && !extraInCur.length) {
+            det += `\n\n(Same target pages, but different number of links to the same page)`;
+            if (refList.length) det += `\n\nLinks in ${baseLang.toUpperCase()}:\n• ` + refList.join("\n• ");
+            if (curList.length) det += `\n\nLinks in ${lang.toUpperCase()}:\n• ` + curList.join("\n• ");
+          }
+
+          issues.push({
+            cat: "link_count",
+            text: `Internal links ${m.internalLinks ?? 0}/${ref.internalLinks ?? 0}`,
+            details: det
+          });
+        }
+
+        // 4. Image Count
+        if (ref.images !== m.images) {
+          const refImgs = ref.imageFiles || [];
+          const tarImgs = m.imageFiles || [];
+          const missingImgs = refImgs.filter(img => !tarImgs.includes(img));
+          const extraImgs = tarImgs.filter(img => !refImgs.includes(img));
+
+          let det = `Reference (${baseLang.toUpperCase()}): ${ref.images} images | Target (${lang.toUpperCase()}): ${m.images} images`;
+          if (missingImgs.length) det += `\n\nMissing in ${lang.toUpperCase()}:\n• ` + missingImgs.join("\n• ");
+          if (extraImgs.length) det += `\n\nPresent only in ${lang.toUpperCase()}:\n• ` + extraImgs.join("\n• ");
+          issues.push({ cat: "image_count", text: `Images ${m.images}/${ref.images}`, details: det });
+        }
+
+        // 5. Captions & pp-figure
+        if ((ref.captions ?? 0) !== (m.captions ?? 0)) {
+          issues.push({
+            cat: "captions",
+            text: `Captions ${m.captions ?? 0}/${ref.captions ?? 0}`,
+            details: `Number of {class=pp-figure} captions mismatches (${m.captions ?? 0} instead of ${ref.captions ?? 0}).`
+          });
+        }
+        if ((m.untranslatedCaptions ?? 0) > 0) {
+          issues.push({
+            cat: "captions",
+            text: `German 'Abbildung:' (${m.untranslatedCaptions})`,
+            details: `Found ${m.untranslatedCaptions} untranslated German word(s) 'Abbildung:'.`
+          });
+        }
+
+        // 6. Code & Tables
+        if (ref.codeBlocks !== m.codeBlocks) {
+          issues.push({ cat: "code_tables", text: `Code ${m.codeBlocks}/${ref.codeBlocks}`, details: `Code blocks: ${m.codeBlocks} in ${lang.toUpperCase()} vs. ${ref.codeBlocks} in ${baseLang.toUpperCase()}.` });
+        }
+        if (ref.tables !== m.tables) {
+          issues.push({ cat: "code_tables", text: `Tables ${m.tables}/${ref.tables}`, details: `Tables: ${m.tables} in ${lang.toUpperCase()} vs. ${ref.tables} in ${baseLang.toUpperCase()}.` });
+        }
+
+        // 7. Admonitions
+        if (ref.admonitions !== m.admonitions) {
+          issues.push({ cat: "admonitions", text: `Boxes ${m.admonitions}/${ref.admonitions}`, details: `Admonition boxes (!!!): ${m.admonitions} in ${lang.toUpperCase()} vs. ${ref.admonitions} in ${baseLang.toUpperCase()}.` });
+        }
+
+        // 8. Text Length / Sentences
+        const isCjk = ["zh", "ja", "ko"].includes(lang.toLowerCase()) || ["zh", "ja", "ko"].includes(baseLang.toLowerCase());
+        if (isCjk) {
+          if (ref.words >= 30) {
+            const cjkRatio = m.words / ref.words;
+            if (cjkRatio < 0.18 || cjkRatio > 1.2) {
+              issues.push({ cat: "text_length", text: `Length mismatch (${Math.round(cjkRatio * 100)}%)`, details: `Significantly different text length compared to ${baseLang.toUpperCase()}.` });
+            }
+          }
+        } else if (ref.sentences >= 4) {
+          const ratio = m.sentences / ref.sentences;
+          if (ratio < 0.65 || ratio > 1.55) {
+            issues.push({
+              cat: "text_length",
+              text: `Sentences ${m.sentences}/${ref.sentences} (${Math.round(ratio * 100)}%)`,
+              details: `Sentence count differs significantly: ${m.sentences} sentences in ${lang.toUpperCase()} vs. ${ref.sentences} sentences in ${baseLang.toUpperCase()}.`
+            });
+          }
+        }
+      }
+      return issues;
+    }
+
+    function buildDomTable(headers, rowsData) {
+      const tbl = document.createElement("table");
+      tbl.className = "data-table";
+      const thead = tbl.createTHead();
+      const hRow = thead.insertRow();
+      headers.forEach(h => {
+        const th = document.createElement("th");
+        th.textContent = h;
+        hRow.appendChild(th);
+      });
+      const tbody = tbl.createTBody();
+      rowsData.forEach(cells => {
+        const r = tbody.insertRow();
+        cells.forEach(cell => {
+          const td = r.insertCell();
+          if (cell instanceof Node) td.appendChild(cell);
+          else if (Array.isArray(cell)) cell.forEach(n => td.appendChild(n instanceof Node ? n : document.createTextNode(n)));
+          else td.textContent = cell;
+        });
+      });
+      return tbl;
+    }
+
+    let currentAuditData = null;
+
+    function renderAll(data) {
+      currentAuditData = data;
+      const langs = data.languages || [];
+      const refSelect = document.getElementById("refLangSelect");
+
+      refSelect.innerHTML = `<option value="all">Reference: All Languages (Union)</option>`;
+      langs.forEach(l => {
+        const opt = document.createElement("option");
+        opt.value = l;
+        opt.textContent = `Reference: ${formatLang(l)} = 100%`;
+        refSelect.appendChild(opt);
+      });
+
+            const qTarget = document.getElementById("qualityTargetSelect");
+      const tFilter = document.getElementById("targetLangFilter");
+      qTarget.innerHTML = "";
+      tFilter.innerHTML = `<option value="all">Target: All Languages</option>`;
+
+      langs.forEach(l => {
+        const opt1 = document.createElement("option");
+        opt1.value = l;
+        opt1.textContent = formatLang(l);
+        qTarget.appendChild(opt1);
+
+        const opt2 = document.createElement("option");
+        opt2.value = l;
+        opt2.textContent = `Target: ${formatLang(l)}`;
+        tFilter.appendChild(opt2);
+      });
+
+      
+      if (langs.length > 1) qTarget.value = langs[1];
+
+      refSelect.onchange = () => {
+        // If reference == selected target language in Quality Overview, automatically switch to another language
+        if (refSelect.value !== "all" && qTarget.value === refSelect.value) {
+          const other = langs.find(l => l !== refSelect.value);
+          if (other) qTarget.value = other;
+        }
+        renderDashboardView();
+      };
+      qTarget.onchange = () => renderDashboardView();
+
+      renderDashboardView();
+    }
+
+    function renderDashboardView() {
+      if (!currentAuditData) return;
+      const data = currentAuditData;
+      const langs = data.languages || [];
+      const allPages = data.pages || [];
+      const refLang = document.getElementById("refLangSelect").value;
+
+      const scopedPages = refLang === "all"
+        ? allPages
+        : allPages.filter(p => p.languages && p.languages[refLang]);
+
+      document.getElementById("statusText").textContent = refLang === "all"
+        ? `Detected ${langs.length} languages (${langs.map(l => l.toUpperCase()).join(", ")}) · ${allPages.length} total unique pages`
+        : `Reference: ${formatLang(refLang)} · ${scopedPages.length} reference pages (out of ${allPages.length} total)`;
+
+      renderOverview(langs, scopedPages, allPages, refLang);
+      renderQualityOverview(scopedPages, refLang);
+      renderSectionCoverage(langs, scopedPages, refLang);
+      renderContentStatus(langs, scopedPages, refLang);
+      renderTree(langs, scopedPages, refLang);
+      renderExclusive(langs, allPages);
+      setupPagesTable(langs, allPages, refLang);
+    }
+
+    function renderOverview(langs, scopedPages, allPages, refLang) {
+      const grid = document.getElementById("overviewGrid");
+      grid.innerHTML = "";
+      const total = scopedPages.length;
+      const inAllCount = scopedPages.filter(p => p.inAllLanguages).length;
+      const allPct = total ? Math.round((inAllCount / total) * 1000) / 10 : 0;
+
+      const addCard = (label, value, sub, pct, color) => {
+        const c = document.createElement("div");
+        c.className = "card";
+        c.innerHTML = `<div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div>
+          <div class="progress-bar"><div class="progress-fill" style="width:${pct}%;background:${color}"></div></div>`;
+        grid.appendChild(c);
+      };
+
+      const baseTitle = refLang === "all" ? "Total Unique Pages" : `Reference (${refLang.toUpperCase()}) Pages`;
+      addCard(baseTitle, total, `${inAllCount} in all languages (${allPct}%)`, allPct, "var(--green)");
+
+      langs.forEach(l => {
+        const presentInScope = scopedPages.filter(p => p.languages?.[l]).length;
+        const totalGlobal = allPages.filter(p => p.languages?.[l]).length;
+        const extra = totalGlobal - presentInScope;
+        const missing = total - presentInScope;
+        const pct = total ? Math.round((presentInScope / total) * 1000) / 10 : 0;
+
+        let subText = `${presentInScope} / ${total} present · ${missing} missing`;
+        if (refLang !== "all" && l !== refLang && extra > 0) {
+          subText += ` (+${extra} extra)`;
+        }
+
+        addCard(
+          formatLang(l) + (l === refLang ? " ★" : ""),
+          pct + "%",
+          subText,
+          pct,
+          l === refLang ? "var(--green)" : "var(--primary)"
+        );
+      });
+    }
+
+    const QUALITY_CHECKS = [
+      { key: "heading_count", label: "Heading Count", tip: "Compares the number of headings between reference and target language." },
+      { key: "heading_levels", label: "Heading Levels", tip: "Checks heading hierarchy (# vs. ## vs. ###) and multiple H1 headings." },
+      { key: "broken_images", label: "Broken Images", tip: "Checks whether all embedded image files actually exist in the directory." },
+      { key: "image_count", label: "Image Count", tip: "Compares the number of embedded images with the reference language." },
+      { key: "captions", label: "Captions & pp-figure", tip: "Checks {class=pp-figure} captions and untranslated 'Abbildung:' texts." },
+      { key: "broken_links", label: "Broken Links & Anchors", tip: "Searches for broken internal links, missing #anchors, and wrong language folders." },
+      { key: "link_count", label: "Internal Link Parity", tip: "Compares internal link count and shows missing target links in diff." },
+      { key: "code_tables", label: "Code & Tables", tip: "Checks whether code blocks (```) and tables exist in equal counts." },
+      { key: "admonitions", label: "Admonitions", tip: "Checks count and 4-space indentation of admonition boxes (!!!)." },
+      { key: "text_length", label: "Text Length & TODOs", tip: "Warns on significantly different sentence counts or unfinished TODO/WIP markers." }
+    ];
+
+    function renderQualityOverview(scopedPages, refLang) {
+      const grid = document.getElementById("qualityOverviewGrid");
+      const targetLang = document.getElementById("qualityTargetSelect").value;
+      grid.innerHTML = "";
+      grid.style.gridTemplateColumns = "repeat(5, minmax(180px, 1fr))";
+
+      if (!targetLang || targetLang === refLang) {
+        grid.innerHTML = `<div class="card" style="grid-column: 1 / -1;"><div class="sub">Please select a target language that differs from the reference language.</div></div>`;
+        return;
+      }
+
+      const comparable = scopedPages.filter(p => p.contentStatus?.[targetLang] === "CONTENT");
+      const total = comparable.length;
+
+      QUALITY_CHECKS.forEach(cat => {
+        const failed = comparable.filter(p =>
+          getQualityIssues(p, targetLang, refLang).some(i => i.cat === cat.key)
+        ).length;
+        const passed = total - failed;
+        const pct = total ? Math.round((passed / total) * 1000) / 10 : 100;
+        const color = failed === 0 ? "var(--green)" : (pct >= 85 ? "var(--amber)" : "var(--red)");
+
+        const c = document.createElement("div");
+        c.className = "card";
+        c.style.cursor = "pointer";
+        c.title = `${cat.tip}\n\n(Click to filter below specifically by this check)`;
+
+        c.innerHTML = `<div class="label" style="display:flex;justify-content:space-between;align-items:center;">
+            <span>${cat.label}</span>
+            <span style="font-size:0.9rem;color:var(--primary);">ⓘ</span>
+          </div>
+          <div class="value">${pct}%</div>
+          <div class="sub">${passed} / ${total} OK · ${failed} warnings (${targetLang.toUpperCase()})</div>
+          <div class="progress-bar"><div class="progress-fill" style="width:${pct}%;background:${color}"></div></div>`;
+
+        c.onclick = () => {
+          document.getElementById("targetLangFilter").value = targetLang;
+          document.getElementById("contentFilter").value = "quality_warnings";
+          document.querySelectorAll(".cat-checkbox").forEach(cb => {
+            cb.checked = (cb.value === cat.key);
+          });
+          document.getElementById("categoryCheckboxBar").dispatchEvent(new Event("change"));
+          document.getElementById("pagesTableContainer").scrollIntoView({ behavior: "smooth" });
+        };
+
+        grid.appendChild(c);
+      });
+    }
+
+    function renderSectionCoverage(langs, scopedPages, refLang) {
+
+      const container = document.getElementById("sectionTableContainer");
+      container.innerHTML = "";
+      const sections = [...new Set(scopedPages.map(p => p.section))].sort();
+      const baseHeader = refLang === "all" ? "Base (All)" : `Base (${refLang.toUpperCase()})`;
+      const headers = ["Section", baseHeader, ...langs.map(l => l.toUpperCase())];
+
+      const rows = sections.map(sec => {
+        const secPages = scopedPages.filter(p => p.section === sec);
+        const total = secPages.length;
+        return [
+          sec,
+          String(total),
+          ...langs.map(l => {
+            const count = secPages.filter(p => p.languages?.[l]).length;
+            const cov = total ? Math.round((count / total) * 1000) / 10 : 0;
+            return `${cov}% (${count})`;
+          })
+        ];
+      });
+      container.appendChild(buildDomTable(headers, rows));
+    }
+
+    function renderContentStatus(langs, scopedPages, refLang) {
+      const container = document.getElementById("contentStatusContainer");
+      container.innerHTML = "";
+      const debtLabel = refLang === "all" ? "Missing (Union)" : `Debt vs. ${refLang.toUpperCase()}`;
+      const headers = ["Language", "Present (in Base)", "Full Content", "Title Only", "Exclusive", debtLabel];
+
+      const rows = langs.map(l => {
+        let present = 0, content = 0, titleOnly = 0, exclusive = 0, missing = 0;
+        scopedPages.forEach(p => {
+          const st = p.contentStatus?.[l] || "NOT_PRESENT";
+          if (st !== "NOT_PRESENT") present++;
+          if (st === "CONTENT") content++;
+          else if (st === "TITLE_ONLY") titleOnly++;
+          else missing++;
+          if (p.exclusiveTo === l) exclusive++;
+        });
+
+        return [
+          formatLang(l),
+          String(present),
+          makeBadge(content, "badge-content"),
+          makeBadge(titleOnly, "badge-title"),
+          makeBadge(exclusive, "badge-exclusive"),
+          makeBadge(missing, "badge-missing")
+        ];
+      });
+      container.appendChild(buildDomTable(headers, rows));
+    }
+        function renderTree(langs, scopedPages, refLang) {
+      const container = document.getElementById("treeContainer");
+      container.innerHTML = "";
+
+      const tree = {};
+      scopedPages.forEach(p => {
+        const segments = (refLang !== "all" && p.pathSegmentsByLang?.[refLang])
+          ? p.pathSegmentsByLang[refLang]
+          : (p.pathSegments || []);
+        if (!segments.length) return;
+
+        let curr = tree;
+        segments.slice(0, -1).forEach(seg => {
+          curr[seg] = curr[seg] || {};
+          curr = curr[seg];
+        });
+        curr[segments[segments.length - 1]] = p;
+      });
+
+      function buildNode(node) {
+        const frag = document.createDocumentFragment();
+        Object.keys(node).sort().forEach(key => {
+          const val = node[key];
+          if (val && typeof val === "object" && "contentStatus" in val) {
+            const row = document.createElement("div");
+            row.className = "tree-leaf";
+            const left = document.createElement("span");
+            left.innerHTML = `<strong>${key}</strong> <span style="color:var(--muted)">(${val.id})</span>`;
+            const right = document.createElement("span");
+            if (val.exclusiveTo) right.appendChild(makeBadge("Only " + val.exclusiveTo.toUpperCase(), "badge-exclusive"));
+            else if (val.inAllLanguages) right.appendChild(makeBadge("All", "badge-all"));
+            langs.forEach(l => right.appendChild(langStatusBadge(l, val.contentStatus[l])));
+            row.append(left, right);
+            frag.appendChild(row);
+          } else if (val && typeof val === "object") {
+            const det = document.createElement("details");
+            det.open = false;
+            const sum = document.createElement("summary");
+            sum.textContent = key + "/";
+            det.append(sum, buildNode(val));
+            frag.appendChild(det);
+          }
+        });
+        return frag;
+      }
+
+      container.appendChild(buildNode(tree));
+      document.getElementById("expandAllBtn").onclick = () => container.querySelectorAll("details").forEach(d => d.open = true);
+      document.getElementById("collapseAllBtn").onclick = () => container.querySelectorAll("details").forEach(d => d.open = false);
+    }
+
+    function renderExclusive(langs, pages) {
+      const container = document.getElementById("exclusiveContainer");
+      container.innerHTML = "";
+      langs.forEach(l => {
+        const exPages = pages.filter(p => p.exclusiveTo === l);
+        const card = document.createElement("div");
+        card.className = "card";
+        const lbl = document.createElement("div");
+        lbl.className = "label";
+        lbl.textContent = `${formatLang(l)} Exclusive (${exPages.length})`;
+        card.appendChild(lbl);
+
+        if (!exPages.length) {
+          const empty = document.createElement("div");
+          empty.style.cssText = "color:var(--muted);font-size:0.85rem;margin-top:0.5rem;";
+          empty.textContent = "No exclusive pages.";
+          card.appendChild(empty);
+        } else {
+          const ul = document.createElement("ul");
+          ul.style.cssText = "padding-left:1.2rem;margin:0.5rem 0 0;";
+          exPages.forEach(p => {
+            const li = document.createElement("li");
+            li.innerHTML = `<code>${p.paths[l] || p.id}</code>`;
+            ul.appendChild(li);
+          });
+          card.appendChild(ul);
+        }
+        container.appendChild(card);
+      });
+    }
+        
+    function getSelectedCategories() {
+      const boxes = [...document.querySelectorAll(".cat-checkbox")];
+      if (!boxes.length) return new Set(QUALITY_CHECKS.map(c => c.key));
+      return new Set(boxes.filter(cb => cb.checked).map(cb => cb.value));
+    }
+
+    function setupPagesTable(langs, pages, refLang) {
+      const container = document.getElementById("pagesTableContainer");
+      const searchInput = document.getElementById("searchInput");
+      const targetFilter = document.getElementById("targetLangFilter");
+      const statusFilter = document.getElementById("statusFilter");
+      const contentFilter = document.getElementById("contentFilter");
+      const cbBar = document.getElementById("categoryCheckboxBar");
+      const cbList = document.getElementById("categoryCheckboxesList");
+      let lastFilteredPages = [];
+
+      if (!cbList.children.length) {
+        QUALITY_CHECKS.forEach(c => {
+          const lbl = document.createElement("label");
+          lbl.style.cssText = "display: inline-flex; align-items: center; gap: 0.3rem; cursor: pointer; user-select: none;";
+          lbl.title = c.tip;
+          const cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.className = "cat-checkbox";
+          cb.value = c.key;
+          cb.checked = true;
+          lbl.append(cb, document.createTextNode(c.label));
+          cbList.appendChild(lbl);
+        });
+        document.getElementById("catCheckAllBtn").onclick = () => {
+          document.querySelectorAll(".cat-checkbox").forEach(cb => { cb.checked = true; });
+          render();
+        };
+        document.getElementById("catUncheckAllBtn").onclick = () => {
+          document.querySelectorAll(".cat-checkbox").forEach(cb => { cb.checked = false; });
+          render();
+        };
+      }
+
+      const render = () => {
+        container.innerHTML = "";
+        const q = searchInput.value.trim().toLowerCase();
+        const tLang = targetFilter.value;
+        const f = statusFilter.value;
+        const cf = contentFilter.value;
+        const selectedCats = getSelectedCategories();
+        const isSubsetChecked = selectedCats.size < QUALITY_CHECKS.length;
+
+        const activeLangs = tLang === "all" ? langs : [tLang];
+        const visibleBadgeLangs = tLang === "all"
+          ? langs
+          : langs.filter(l => l === tLang || (refLang !== "all" && l === refLang));
+
+        const filtered = pages.filter(p => {
+          if (f === "in_all" && !p.inAllLanguages) return false;
+          if (f === "exclusive" && !p.exclusiveTo) return false;
+          if (f === "partial" && (p.inAllLanguages || p.exclusiveTo)) return false;
+          if (f === "missing_in_target") {
+            if (refLang !== "all" && !p.languages?.[refLang]) return false;
+            if (activeLangs.every(l => p.contentStatus?.[l] === "CONTENT")) return false;
+          }
+
+          if (cf !== "all") {
+            if (refLang !== "all" && !p.languages?.[refLang]) return false;
+            const states = activeLangs.map(l => p.contentStatus?.[l] || "NOT_PRESENT");
+            if (cf === "needs_translation" && !states.some(s => s === "NOT_PRESENT" || s === "TITLE_ONLY")) return false;
+            if (cf === "has_missing" && !states.includes("NOT_PRESENT")) return false;
+            if (cf === "has_title_only" && !states.includes("TITLE_ONLY")) return false;
+            if (cf === "complete" && !states.every(s => s === "CONTENT")) return false;
+            if (cf === "quality_warnings") {
+              if (!activeLangs.some(l => getQualityIssues(p, l, refLang).some(i => selectedCats.has(i.cat)))) return false;
+            }
+          }
+
+          if (isSubsetChecked && cf !== "quality_warnings") {
+            if (refLang !== "all" && !p.languages?.[refLang]) return false;
+            if (!activeLangs.some(l => getQualityIssues(p, l, refLang).some(i => selectedCats.has(i.cat)))) return false;
+          }
+
+          const allPathsText = Object.values(p.paths || {}).join(" ").toLowerCase();
+          if (q && !p.id.toLowerCase().includes(q) && !p.displayName.toLowerCase().includes(q) && !allPathsText.includes(q)) return false;
+          return true;
+        });
+
+        const rows = filtered.map(p => {
+          const titleBox = document.createElement("div");
+          titleBox.innerHTML = `<strong>${p.displayName}</strong><br><span style="color:var(--muted);font-size:0.8rem;">${p.id}</span>`;
+
+          const segments = (refLang !== "all" && p.pathSegmentsByLang?.[refLang])
+            ? p.pathSegmentsByLang[refLang]
+            : (p.pathSegments || []);
+          const folderPath = segments.length > 1 ? segments.slice(0, -1).join("/") : "— (root)";
+
+          const folderBox = document.createElement("code");
+          folderBox.style.fontSize = "0.82rem";
+          folderBox.textContent = folderPath;
+
+          const langCol = document.createElement("div");
+          const badgeRow = document.createElement("div");
+          if (p.exclusiveTo) badgeRow.appendChild(makeBadge("Exclusive: " + p.exclusiveTo.toUpperCase(), "badge-exclusive"));
+
+          const issueLines = [];
+          const detailBlocks = [];
+
+          visibleBadgeLangs.forEach(l => {
+            const issues = getQualityIssues(p, l, refLang).filter(i => selectedCats.has(i.cat));
+            const badge = langStatusBadge(l, p.contentStatus[l]);
+            if (issues.length > 0 && (tLang === "all" || tLang === l)) {
+              const fullTip = issues.map(i => i.details || i.text).join("\n\n---\n\n");
+              badge.textContent += " ⚠";
+              badge.title = fullTip;
+              badge.style.cursor = "help";
+              issueLines.push(`<span title="${fullTip.replace(/"/g, '&quot;')}" style="cursor:help;"><strong>${l.toUpperCase()}:</strong> ${issues.map(i => i.text).join(", ")}</span>`);
+              detailBlocks.push(`[${l.toUpperCase()}]\n${fullTip}`);
+            }
+            badgeRow.appendChild(badge);
+          });
+          langCol.appendChild(badgeRow);
+
+          if (issueLines.length > 0) {
+            const det = document.createElement("details");
+            det.style.cssText = "margin-left:0; margin-top:0.35rem;";
+            const sum = document.createElement("summary");
+            sum.style.cssText = "font-size:0.78rem; color:var(--amber); font-weight:500;";
+            sum.innerHTML = "⚠ " + issueLines.join(" &nbsp;|&nbsp; ") + ` <span style="color:var(--muted);font-size:0.72rem;">(Details)</span>`;
+            const pre = document.createElement("pre");
+            pre.style.cssText = "background:#fffbeb; border:1px solid #fde68a; border-radius:6px; padding:0.5rem 0.7rem; font-size:0.75rem; color:#78350f; white-space:pre-wrap; margin:0.35rem 0 0; font-family:inherit;";
+            pre.textContent = detailBlocks.join("\n\n====================\n\n");
+            det.append(sum, pre);
+            langCol.appendChild(det);
+          }
+
+          return [titleBox, folderBox, langCol];
+        });
+
+        container.appendChild(buildDomTable(["Page ID", "Folder Path", "Languages & Quality"], rows));
+        lastFilteredPages = filtered;
+      };
+
+      document.getElementById("exportCsvBtn").onclick = () => {
+        const exportLangs = targetFilter.value === "all" ? langs : [targetFilter.value];
+        const selectedCats = getSelectedCategories();
+        const headers = [
+          "Page ID", "Display Name", "Folder Path",
+          ...exportLangs.map(l => `${l.toUpperCase()} Status`),
+          ...exportLangs.map(l => `${l.toUpperCase()} Quality Issues`),
+          ...exportLangs.map(l => `${l.toUpperCase()} Path`)
+        ];
+        const escapeCsv = (val) => `"${String(val ?? "").replace(/"/g, '""')}"`;
+        const csvLines = [
+          headers.map(escapeCsv).join(";"),
+          ...lastFilteredPages.map(p => {
+            const segments = (refLang !== "all" && p.pathSegmentsByLang?.[refLang])
+              ? p.pathSegmentsByLang[refLang] : (p.pathSegments || []);
+            const folderPath = segments.length > 1 ? segments.slice(0, -1).join("/") : "";
+            return [
+              p.id, p.displayName, folderPath,
+              ...exportLangs.map(l => p.contentStatus?.[l] || "NOT_PRESENT"),
+              ...exportLangs.map(l => getQualityIssues(p, l, refLang).filter(i => selectedCats.has(i.cat)).map(i => i.text).join(" | ")),
+              ...exportLangs.map(l => p.paths?.[l] || "")
+            ].map(escapeCsv).join(";");
+          })
+        ];
+        const blob = new Blob(["\uFEFF" + csvLines.join("\n")], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `audit-export-${refLang}-${targetFilter.value}-${new Date().toISOString().slice(0, 10)}.csv`;
+        a.click();
+        URL.revokeObjectURL(url);
+      };
+
+      searchInput.oninput = render;
+      targetFilter.onchange = render;
+      statusFilter.onchange = render;
+      contentFilter.onchange = render;
+      cbBar.onchange = render;
+      render();
+    }
+    async function init() {
+      const statusEl = document.getElementById("statusText");
+      const fileLabel = document.getElementById("filePickerLabel");
+      document.getElementById("fileInput").onchange = (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const r = new FileReader();
+        r.onload = (ev) => renderAll(JSON.parse(ev.target.result));
+        r.readAsText(file);
+      };
+
+      const loadJson = async (preserveState = false) => {
+        const btn = document.getElementById("reloadJsonBtn");
+        const scrollY = window.scrollY;
+        const prevRef = document.getElementById("refLangSelect").value;
+        const prevQTarget = document.getElementById("qualityTargetSelect")?.value;
+        const prevTarget = document.getElementById("targetLangFilter").value;
+        const prevStatus = document.getElementById("statusFilter").value;
+        const prevContent = document.getElementById("contentFilter").value;
+        const prevCheckedCats = new Set(
+          [...document.querySelectorAll(".cat-checkbox")].filter(cb => cb.checked).map(cb => cb.value)
+        );
+
+        try {
+          if (btn) btn.textContent = "↻ Loading...";
+          const res = await fetch("audit.json?t=" + Date.now(), { cache: "no-store" });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          renderAll(await res.json());
+
+          if (preserveState) {
+            const restore = (id, val) => {
+              const el = document.getElementById(id);
+              if (el && val && [...el.options].some(o => o.value === val)) el.value = val;
+            };
+            restore("refLangSelect", prevRef);
+            restore("qualityTargetSelect", prevQTarget);
+            restore("targetLangFilter", prevTarget);
+            restore("statusFilter", prevStatus);
+            restore("contentFilter", prevContent);
+            document.querySelectorAll(".cat-checkbox").forEach(cb => {
+              cb.checked = prevCheckedCats.has(cb.value);
+            });
+            renderDashboardView();
+            window.scrollTo(0, scrollY);
+          }
+
+          if (btn) {
+            btn.textContent = "✓ Reloaded";
+            setTimeout(() => { btn.textContent = "↻ Reload JSON"; }, 1200);
+          }
+        } catch (err) {
+          if (btn) btn.textContent = "↻ Reload JSON";
+          fileLabel.style.display = "inline-block";
+          statusEl.textContent = "Click 'Load audit.json' top right or run: python3 -m http.server";
+        }
+      };
+
+      document.getElementById("reloadJsonBtn").onclick = () => loadJson(true);
+      await loadJson(false);
+    }
+    init();
+
+
+
+  </script>
+</body>
+</html>
