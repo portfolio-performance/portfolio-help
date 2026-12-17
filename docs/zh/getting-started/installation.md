@@ -5,6 +5,9 @@ changes:
   - date: 2025-05-03
     author: Nirus2000
     description: 从 Java 17 更新为 Java 21；删除图片（维护成本过高且无实际价值）；同步德文版与英文版的安装流程
+  - date: 2026-12-17
+    author: Sn1kk3r5
+    description: 为 Linux 手动安装添加桌面入口（Desktop Entry）说明，并更正压缩包的解压目录为 /opt/portfolio
 ---
 
 Portfolio Performance 提供 macOS、Windows 与 Linux 版本。你可以按下述方式下载该应用程序。获取最新版本最简便的办法，通常是通过[主页](https://www.portfolio-performance.info/)上提供的安装文件。主页上也有发布说明的链接。
@@ -85,12 +88,33 @@ Portfolio Performance 提供 macOS、Windows 与 Linux 版本。你可以按下�
     ```
     对于其他发行版，请使用相应的包管理器（例如 Fedora/CentOS 用 `yum`，Arch Linux 用 `pacman`）。
 2.  前往 [Portfolio Performance 下载页面](https://www.portfolio-performance.info)，下载适合你系统架构的 GZIP 压缩包（64 位用 `x86_64`，ARM64 用 `aarch64`）。
-3.  把下载的 GZIP 压缩包解压到合适的位置，例如 `/opt/portfolio-performance`。你可以在终端中完成：
+3.  把下载的 GZIP 压缩包解压到合适的位置，例如 `/opt`。压缩包内包含 `portfolio` 文件夹，因此解压后 Portfolio Performance 位于 `/opt/portfolio`。你可以在终端中完成：
     ```bash
     sudo tar -xzf PortfolioPerformance-*.tar.gz -C /opt/
     ```
     （将 `PortfolioPerformance-*.tar.gz` 替换为实际文件名。）
-4.  要运行 Portfolio Performance，请在终端中进入解压后的目录，执行主应用程序文件（通常是一个名为 `PortfolioPerformance` 或类似名称的 shell 脚本）。你可能想创建一个桌面快捷方式以便访问。
+4.  要运行 Portfolio Performance，请在终端中进入解压后的目录，执行主应用程序文件（通常是一个名为 `PortfolioPerformance` 或类似名称的 shell 脚本）。如需从应用程序菜单启动 Portfolio Performance，请按下方说明创建一个桌面入口（Desktop Entry）。
+
+**创建桌面入口（手动安装）：**
+
+仅解压压缩包不会让 Portfolio Performance 出现在桌面环境的应用程序菜单中。为此，需要创建一个桌面入口文件：
+
+1.  创建文件 `~/.local/share/applications/info.portfolio_performance.PortfolioPerformance.desktop`，并填入以下内容。如果你将压缩包解压到了其他位置，请相应调整 `Exec` 和 `Icon` 的路径。
+    ```ini
+    [Desktop Entry]
+    Type=Application
+    Name=Portfolio Performance
+    Comment=Calculate the overall performance of an investment portfolio
+    Exec=/opt/portfolio/PortfolioPerformance %f
+    Icon=/opt/portfolio/icon.xpm
+    Terminal=false
+    Categories=Office;Finance;
+    StartupWMClass=Portfolio Performance
+    ```
+2.  注销并重新登录。此后，Portfolio Performance 便会出现在应用程序菜单中。
+
+!!! note "任务栏图标"
+    `StartupWMClass=Portfolio Performance` 这一行用于告知桌面环境哪个窗口对应此桌面入口。如果没有这一行，某些桌面环境（例如 Linux Mint 的 Cinnamon）在任务栏中可能不显示图标，或仅显示默认通用图标。
 
 ## GitHub
 

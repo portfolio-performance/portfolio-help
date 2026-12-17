@@ -8,16 +8,16 @@ changes:
       - Erstellt initialen Leitfaden für das Beitreten von Übersetzungsteams
       - Anweisungen für Übersetzer und Mitwirkende hinzugefügt
 ---
-
+grep -nE "\b(Sie|Ihnen|Ihr|Ihre|Ihrem|Ihren|Ihrer)\b" docs/de/getting-started/installation.md
 # Übersetzungsteams beitreten
 
-Portfolio Performance wird derzeit in mehrere Sprachen übersetzt. Um seine Zugänglichkeit zu erweitern und die Qualität der Übersetzungen zu verbessern, laden wir Mitwirkende herzlich ein, unseren Übersetzungsteams beizutreten.
+Portfolio Performance wird derzeit in mehrere Sprachen übersetzt. Um die Zugänglichkeit zu erweitern und die Qualität der Übersetzungen zu verbessern, laden wir Mitwirkende herzlich ein, unseren Übersetzungsteams beizutreten.
 
 ---
 
 ## Warum am Übersetzungsprojekt teilnehmen?
 
-Genauige und natürliche Übersetzungen machen Portfolio Performance für Sprecher vieler Sprachen weltweit einfacher und angenehmer zu nutzen. deine Hilfe stellt sicher, dass die App nativ und poliert wirkt.
+Genaue und natürliche Übersetzungen machen Portfolio Performance für Sprecher vieler Sprachen weltweit einfacher und angenehmer zu nutzen. Deine Hilfe stellt sicher, dass die App native wirkt.
 
 ---
 
