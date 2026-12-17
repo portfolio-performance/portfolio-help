@@ -10,7 +10,7 @@ changes:
         - 更新说明
 ---
 
-# 申请新的 PDF 导入器
+## 申请新的 PDF 导入器
 
 如果 Portfolio Performance 没有针对你的银行或券商的 PDF 导入器，或者没有针对你所需要的特定账目类型的导入器，你可以提出开发该导入器的请求。由于 Portfolio Performance 的开发者无法接触每一家银行或券商，作为用户的你必须提供若干样例 PDF 文档，其中包含与该银行或券商相关的**真实**但**已匿名化**的账目示例。
 
@@ -131,7 +131,7 @@ Your extracted PDF debug ...
 
 ---
 
-# 视频教程 {#video-tutorial}
+## 视频教程 {#video-tutorial}
 
 <video width="100%" controls>
   <source src="../../assets/videos/request-importer/PP-request-importer.mp4" type="video/mp4">

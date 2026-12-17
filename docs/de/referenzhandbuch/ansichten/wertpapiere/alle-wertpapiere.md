@@ -1,4 +1,0 @@
----
-title: Ansicht > Alle Wertpapiere
----
-

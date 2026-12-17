@@ -12,11 +12,11 @@ changes:
 
 Portfolio Performance is available for macOS, Windows, and Linux. You can download the application in various ways as described below. The easiest way to get the latest version is usually via the installation files linked on the [homepage](https://www.portfolio-performance.info/). There you will also find a link to the release notes.
 
-# Version Number in File Names
+## Version Number in File Names
 
 In the file names of the installers and ZIP files, you will typically find a version number in the format `X.X.X`. The first number (`X`) represents the major version; larger changes or new core features may lead to an increase here. The second number (`XX`) denotes a minor version, which usually includes new features or improvements. The third number (`X`) indicates a patch version, which mostly contains bug fixes and minor improvements.
 
-# Windows
+## Windows
 
 There are two main ways to install Portfolio Performance on Windows: via the installer or a ZIP file.
 
@@ -36,7 +36,7 @@ There are two main ways to install Portfolio Performance on Windows: via the ins
 
 **Regarding 32-bit vs. 64-bit Windows:** The Portfolio Performance installers and ZIP files available on the homepage are generally designed to work on both 64-bit versions of Windows. **Please note that support and maintenance for 32-bit versions of Windows has been discontinued.** The application itself is based on Java, which handles the underlying system architecture. If you encounter any issues, ensure that you have a compatible Java version installed (usually the latest recommended version).
 
-# macOS
+## macOS
 
 You can install Portfolio Performance on macOS either manually via a DMG file or using package managers like Brew or MacPorts.
 
@@ -66,7 +66,7 @@ If you have a package manager like Brew or MacPorts installed on your Mac, you c
 
 These package managers handle the download and installation of Portfolio Performance, as well as any necessary dependencies.
 
-# Linux
+## Linux
 
 The recommended method for installing Portfolio Performance on Linux is via Flatpak from [Flathub](https://flathub.org/apps/info.portfolio_performance.PortfolioPerformance).
 
@@ -116,13 +116,13 @@ Extracting the archive does not add Portfolio Performance to the application men
 !!! note "Icon in the taskbar"
     The line `StartupWMClass=Portfolio Performance` tells the desktop which window belongs to the desktop entry. Without it, some desktops such as Cinnamon (Linux Mint) show no or a generic icon in the taskbar.
 
-# GitHub
+## GitHub
 
 The installation files for Portfolio Performance are also available in the author's [GitHub repository](https://github.com/portfolio-performance/portfolio/releases). This can be useful if you need to download a specific older version of the application. Simply click on the desired version number on the left side to access the download links.
 
 If you are interested in contributing to the development of Portfolio Performance, you can find instructions on how to edit and compile the source code in the [Contributing rules](https://github.com/portfolio-performance/portfolio/blob/master/CONTRIBUTING.md#project-setup).
 
-# Workspace Directory
+## Workspace Directory
 
 The *Workspace* directory stores temporary information such as the current window size, the last opened files and directories, and other runtime information.
 

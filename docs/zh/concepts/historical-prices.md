@@ -33,4 +33,4 @@ title: 历史价格
 在两种情况下，Portfolio Performance 都需要把其内部字段（如报价的日期与数值）与响应中的数据做映射。若映射成功，Portfolio Performance 便可在绩效计算中使用这些字段。
 
 !!! note
-    理论上，也可以抓取那些含有历史价格表格的网页（例如见图 2）。Portfolio Performance 支持这种方式，见[导入 HTML 表格](../reference/view/securities/all-securities.md#import-html-table)。但实际上，如今大多数服务提供方都使用 JavaScript 或其他妨碍此类抓取的技术。
+    理论上，也可以抓取那些含有历史价格表格的网页（例如见图 2）。Portfolio Performance 支持这种方式，见[导入 HTML 表格](../reference/view/securities/context-menu.md)。但实际上，如今大多数服务提供方都使用 JavaScript 或其他妨碍此类抓取的技术。

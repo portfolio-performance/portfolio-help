@@ -1,11 +1,6 @@
 ---
 title: System overview
-description: Overview of the Portfolio Performance system components, detailing how transactions, performance calculations, and other factors influence the portfolio’s overall performance.
-changes:
-    - date: 2025-05-03
-      author: Nirus2000
-      description:
-        - Adding YAML Source
+
 ---
 
 The name PortfolioPerformance (PP) captures its purpose very well: managing an investment portfolio from a performance perspective. This focus contrasts with many proprietary broker apps, which primarily facilitate the technical execution of orders. The following text outlines the principal components (see figure 1). Follow the links to obtain more information about each component. An [example](system-overview-example.md) with a simple portfolio can be found in a separate text.
@@ -54,7 +49,7 @@ Suppose that you transfer 100 EUR at the very beginning of the reporting period 
 
 A [*buy* transaction](../../reference/transaction/buy-sell.md) closely mirrors a delivery inbound, except that the cash flow originates from inside the portfolio rather than from outside. From the perspective of the cash account, this resembles a cash outflow. The security and security account receive a cash inflow. For a discussion about fees and taxes, please refer to the earlier text.
 
-A *sell* transaction will result in a cash inflow into a deposit account (47 USD) because the 50 USD capital sell is reduced by taxes and fees.
+A [*sell*](../../reference/transaction/buy-sell.md) transaction will result in a cash inflow into a deposit account (47 USD) because the 50 USD capital sell is reduced by taxes and fees.
 
 !!! Note
     In terms of performance, a Buy/Sell versus Delivery Inbound/Outbound transaction can produce significantly different results. Only when a buy transaction is accompanied by a deposit transaction on the same day and for the same amount, there is no difference in performance between buy versus delivery. However, when a buy transaction is not accompanied by a corresponding deposit transaction, the cash balance in the relevant account will be reduced (and potentially become negative), which can have a negative impact on the market value at the end (MVE) of the account. 

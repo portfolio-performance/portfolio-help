@@ -121,6 +121,208 @@ Figure: JSON Quote Feed provider parameters. {class=pp-figure}
 
 For most services, one needs to register and obtain an API key, which is a unique identifier that authenticates the user and grants access to the service. While numerous financial services provide seemingly free API keys, their terms of use and long-term commitment often prove inadequate. Portfolio Performance has, for compatibility reasons, maintained several of these services in its list of Quote Feed providers; e.g. Alpha Vantage, eodhd, .... Although once considered excellent solutions, they have changed their offerings and are no longer as useful as free services. In practical terms, only Portfolio Report and Yahoo Finance can be recommended for a typical portfolio.
 
+## Onvista API Example (as of: 03.08.2024)
+Onvista (https://www.onvista.de/) offers a wide range of assets with very long historical data available.
+If you need historical data going back 10 years or more (e.g. for tracking pension plans etc.),
+you have a good chance of finding it here.
+
+On an asset's page, you can currently view one month of historical data directly under `Alle Kurse` (All Prices) at the very bottom under `Historische Kurse zu XYZ` (Historical Prices for XYZ).
+Longer time periods must be downloaded as a CSV file.
+
+Figure: Show all prices on Onvista {class="pp-figure"}
+
+![](images/screenshot_onvista_json_alle_kurse.png)
+
+Figure: Historical price data Onvista {class="pp-figure"}
+
+![](images/screenshot_onvista_json_historische_Daten.png)
+
+In the filter selection above the table, it is possible to select the respective exchange,
+set the start date, and define the time period to be viewed. Once more than one month is selected,
+a download button appears instead of the price list and you must download a CSV.
+An automated CSV import from a URL is currently not possible via Portfolio Performance.
+However, since the download mechanism calls the Onvista API (HTTP) in the background,
+which returns a JSON object, the call URL and the returned JSON can be used for an automated import.
+
+Example URL:
+[https://api.onvista.de/api/v1/instruments/FUND/6278016/eod_history?idNotation=35420185&range=M1&startDate=2024-07-03&withEarnings=true](https://api.onvista.de/api/v1/instruments/FUND/6278016/eod_history?idNotation=35420185&range=M1&startDate=2024-07-03&withEarnings=true)).
+
+### URL Structure
+The URL differs depending on what was selected in the filter above the table.
+
+The important parts are:
+
+- The value after `/FUND/` (here: `6278016`) in the URI represents the asset to be exported.
+- The `idNotation` parameter (here: `35420185`) determines the exchange.
+- The `range` parameter (here: `M1`) specifies the time period (duration).
+- The `startDate` parameter (here: `2024-07-03`) specifies the start date of the quotes.
+
+The remaining parameters are irrelevant for the import.
+
+### Determining the URL
+To obtain the largest possible historical period, set `Dauer` (Duration) to `max.`.
+The start date then automatically jumps to the beginning of the Unix epoch `01.01.1970`.
+Then select the desired exchange or try a few exchanges and choose the one with the
+longest history or the best data quality. To do this, download the files as examples first and open
+them in Excel or similar.
+
+To get the URL of the call, you can use the developer tools of your browser. In Chrome, the
+Developer Toolbar can be opened via the `F12` key or the `Ctrl+Shift+I` key combination (alternatively via the
+browser menu under `More Tools -> Developer Tools`).
+
+In the developer tools, select the `Network` tab and set the filter to `Fetch/XHR`. Also set the
+text filter to `eod_history?`. It is also best to clear all existing calls first using the
+`Clear Network Logs` button.
+This way, when you run the download, you will only see the calls related to the CSV download.
+After running the download again, you can then see the download call in the log list.
+
+Figure: Onvista API Call Developer Tools {class="pp-figure"}
+
+![](images/screenshot_onvista_json_developer_tools.png)
+
+By clicking on the call, you can examine it in more detail and copy the URL from the call details.
+The part `&withEarnings=true` can be omitted.
+
+Figure: Obtaining the Onvista JSON URL via Developer Tools {class="pp-figure"}
+
+![](images/screenshot_onvista_json_developer_tools_details.png)
+
+This URL can now be entered in Portfolio Performance as the feed URL.
+
+Figure: Onvista JSON in Call Details {class="pp-figure"}
+
+![](images/screenshot_onvista_json_settings_pp.png)
+
+### Viewing the JSON Response
+To determine the JSON paths described above, you can simply enter the URL in the browser address bar and
+you will see the JSON directly in the browser. Alternatively, it can also be found in the `Response` tab in the call details.
+
+Figure: Onvista JSON in Call Details {class="pp-figure"}
+
+![](images/screenshot_onvista_json_developer_tools_details_json.png)
+
+### JSON Example
+Here is a shortened example of the Onvista API JSON:
+
+```json
+{
+  "expires": 1722542222119,
+  "entityType": "FUND",
+  "entityValue": "11680838",
+  "market": {
+	"name": "Frankfurt",
+	"codeMarket": "_FRA",
+	"nameExchange": "Frankfurt",
+	"codeExchange": "FRA",
+	"idNotation": 15911132,
+	"isoCountry": "DE"
+  },
+  "idInstrument": 11680838,
+  "idNotation": 15911132,
+  "isoCurrency": "EUR",
+  "unitType": "STK",
+  "datetimeStartAvailableHistory": "2006-10-20T00:00:00.000+00:00",
+  "datetimeEndAvailableHistory": "2024-07-31T23:59:59.000+00:00",
+  "idTradingSchedule": 66,
+  "datetimeLast": [
+	1719835200,
+	1719921600,
+	1720008000,
+	1720094400,
+	1720180800,
+	1720440000,
+	1720526400,
+	1720612800,
+	1720699200
+  ],
+  "first": [
+	2107.229,
+	2106.275,
+	2119.345,
+	2126.186,
+	2114.754,
+	2116.483,
+	2125.949,
+	2133.487,
+	2152.971
+  ],
+  "last": [
+	2109.383,
+	2114.109,
+	2123.822,
+	2115.041,
+	2119.793,
+	2131.636,
+	2133.645,
+	2143.027,
+	2132.029
+  ],
+  "high": [
+	2109.777,
+	2114.109,
+	2123.822,
+	2126.186,
+	2119.793,
+	2134.405,
+	2138.599,
+	2143.078,
+	2154.079
+  ],
+  "low": [
+	2102.052,
+	2098.794,
+	2110.312,
+	2114.702,
+	2112.632,
+	2116.483,
+	2125.949,
+	2133.487,
+	2132.029
+  ],
+  "volume": [
+	0.0,
+	0.0,
+	0.0,
+	0.0,
+	0.0,
+	0.0,
+	0.0,
+	0.0,
+	40.0
+  ],
+  "numberPrices": [
+	23,
+	27,
+	23,
+	18,
+	22,
+	23,
+	20,
+	28,
+	1
+  ],
+  "displayUnit": "EUR"
+}
+```
+From the structure, the following entries in Portfolio Performance result:
+
+| Portfolio Performance Field | JSON Path           |
+|----------------------------|---------------------|
+| Path to Date             | `$.datetimeLast[*]` |
+| Path to Close            | `$.last.*`          |
+| Path to Day's Low        | `$.low.*`           |
+| Path to Day's High       | `$.high.*`          |
+| Path to Volume           | `$.volume.*`        |
+
+
+#### Input in Portfolio Performance
+Once you have provided the URL, the date path, and the close path, Portfolio Performance should already load price data and
+display it in the dialog window at the bottom. The other fields are not strictly necessary.
+
+Figure: Final Settings Portfolio Performance Onvista JSON {class="pp-figure"}
+
+![](images/screenshot_onvista_json_settings_pp_final.png)
+
 ### Further Fields
 
 #### Date Format

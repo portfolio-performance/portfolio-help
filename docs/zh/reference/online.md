@@ -6,7 +6,7 @@ title: 菜单 在线
 
 图： 菜单 在线。{class=pp-figure}
 
-![](./mnu-online.png)
+![](images/mnu-online.png)
 
 
 ## 更新报价 {#update-quotes}

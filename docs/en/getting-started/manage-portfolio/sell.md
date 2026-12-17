@@ -5,7 +5,7 @@ lastUpdate: 2023-09-28
 
 The selling transaction is very similar to the buying transaction. Here as well, you can record the transaction's outcomes in an account with the same currency or a different currency. In the latter scenario (see Figure 1), upon selecting the foreign account (e.g. USD), three new fields become available: exchange rate (XR), USD fees, and USD taxes.
 
-# Selling a single buy security
+## Selling a single buy security
 
 In the demo portfolio, we've purchased the Adobe stock only once (10 shares). All those shares have of course the same price, so it doesn't matter which specific ones are sold in the case of a partial sale.
 
@@ -21,7 +21,7 @@ You have the flexibility to input fees and taxes in both currencies. The foreign
 
 The calculation flow remains consistent with [Figure 3](buy.md) in the buying page. For instance, modifying the Credit Note will subsequently adjust the Gross Value in EUR, which, in turn, impacts the Gross Value in USD (XR remains unchanged), and finally, the Quote price.
 
-# Selling a multiple buy security
+## Selling a multiple buy security
 
 In your portfolio, some effects may have been purchased multiple times at different prices (see Figure 2 for an example). What happens when you partially sell that share?
 

@@ -1,3 +1,0 @@
----
-title: Auswerten deines Portfolios
----

@@ -73,6 +73,9 @@ extra:
     - icon: material/bug
       link: https://github.com/portfolio-performance/portfolio/issues
 
+hooks:
+  - ../fix_captions.py
+
 plugins:
   - search:
       lang: en

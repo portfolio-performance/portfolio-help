@@ -1,19 +1,19 @@
 
-# Project information
-site_name: 'Portfolio Performance Handbuch'
+# Project information 
+site_name: Portfolio Performance Handbuch 
 
-docs_dir: '../../docs/de'
-site_dir: '../../site/de'
+docs_dir: ../../docs/de
+site_dir: ../../site/de
 
-site_description: 'Handbuch für Portfolio Performance Software'
-site_author: 'Andreas Buchen, et. al.'
-site_url: 'https://help.portfolio-performance.info/de/'
+site_description: Handbuch von Portfolio Performance
+site_author: Andreas Buchen, et. al.
+site_url: https://help.portfolio-performance.info/de/
 
-repo_name: 'portfolio-performance/portfolio-help'
-repo_url: 'https://github.com/portfolio-performance/portfolio-help'
-edit_uri: 'tree/master/docs/de'
+repo_name: portfolio-performance/portfolio-help
+repo_url: https://github.com/portfolio-performance/portfolio-help
+edit_uri: tree/master/docs/de/
 
-copyright: 'Dieses Werk ist lizenziert unter <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.'
+copyright: 'This work is licensed under <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.'
 
 theme:
   name: material
@@ -73,6 +73,9 @@ extra:
     - icon: material/bug
       link: https://github.com/portfolio-performance/portfolio/issues
 
+hooks:
+  - ../fix_captions.py
+
 plugins:
   - search:
       lang: de
@@ -85,7 +88,7 @@ plugins:
         position: top
   - git-revision-date-localized:
       type: date
-      custom_format: "%d. %B %Y"
+      custom_format: "%B %d, %Y"
       timezone: Europe/Berlin
       locale: de
 
@@ -95,124 +98,144 @@ markdown_extensions:
       anchor_linenums: true
   - pymdownx.inlinehilite
   - pymdownx.snippets
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      options:
+        custom_icons:
+          - overrides/icons      
   - attr_list
   - md_in_html
   - tables
 
 nav:
-  - Einleitung:
-      - Einleitung: index.md
+  - Einleitung: index.md
   - Erste Schritte:
-      - Erste Schritte: erste-schritte/index.md
-      - Installation: erste-schritte/installation.md
-      - Portfoliodatei anlegen: erste-schritte/intro-neue-portfoliodatei-anlegen.md
-      - Wertpapiere anlegen: erste-schritte/intro-wertpapiere-anlegen.md
-      - Bestände aufbauen: erste-schritte/intro-bestaende-erstmalig-aufbauen.md
-      - Verwalten deines Portfolios:
-        - Verwalten deines Portfolios: erste-schritte/manage-portfolio/index.md
-        - Einzahlungen: erste-schritte/manage-portfolio/einzahlung.md
-        - Auszahlungen: erste-schritte/manage-portfolio/auszahlung.md
-        - Wertpapier Kauf: erste-schritte/manage-portfolio/kauf.md
-        - Wertpapier Verkauf: erste-schritte/manage-portfolio/verkauf.md
-        - Einlieferung: erste-schritte/manage-portfolio/einlieferung.md
-        - Auslieferung: erste-schritte/manage-portfolio/auslieferung.md
-        - Dividenden: erste-schritte/manage-portfolio/dividende.md
-        - Anleihen: erste-schritte/manage-portfolio/anleihen.md
-      - Auswerten deines Portfolios: erste-schritte/performance-messen.md
-  - Grundlagen:
-      - Grundlagen: grundlagen/index.md
-      - Portfolio Performance Terminologie: grundlagen/portfolio-performance-terminologie.md
-      - Finanz Terminologie: grundlagen/finanz-terminologie.md
-      - Systemübersicht:
-        - Systemübersicht: grundlagen/system-uebersicht/index.md
-        - Beispiel: grundlagen/system-uebersicht/system-uebersicht-beispiel.md
-      - Berichtszeitraum: grundlagen/berichtszeitraum.md
-      - Einstandspreis: grundlagen/einstandspreis.md
-      - Performance:
-        - Performance: grundlagen/performance/index.md
-        - Geldgewichtete Rendite: grundlagen/performance/geld-gewichtet.md
-        - Zeitgewichtete Rendite: grundlagen/performance/zeit-gewichtet.md
-      - Historische Kurse: grundlagen/historische-kurse.md
+    - Erste Schritte: getting-started/index.md
+    - Installation: getting-started/installation.md
+    - Neue Portfolio Datei anlegen: getting-started/create-portfolio.md
+    - Bestände aufbauen: getting-started/adding-securities.md
+    - Verwaltung Deines Portfolios:
+      - Verwaltung Deines Portfolios: getting-started/manage-portfolio/index.md
+      - Einzahlung: getting-started/manage-portfolio/deposit.md
+      - Wertpapierkauf: getting-started/manage-portfolio/buy.md
+      - Wertpapierverkauf: getting-started/manage-portfolio/sell.md
+      - Einlieferung: getting-started/manage-portfolio/delivery.md
+      - Dividenden: getting-started/manage-portfolio/dividend.md
+      - Anleihen: getting-started/manage-portfolio/bonds.md
+    - Performance Dashboard: getting-started/measure-performance.md
+    - Klassifizierung: getting-started/classify-assets.md
+    - Portfolio Strategie und Rabalancing: getting-started/rebalancing.md
+    - Portfolio aktualisieren: getting-started/updating-portfolio.md
+  - Grundkonzept:
+    - Grundkonzept: concepts/index.md
+    - Portfolio Performance Begriffsübersicht: concepts/portfolio-performance-terminology.md
+    - Finanzterminologie: concepts/financial-terminology.md
+    - Systemübersicht:
+      - Systemübersicht: concepts/system-overview/index.md
+      - Systemübersicht Beispiel: concepts/system-overview/system-overview-example.md
+    - Berichtszeitraum: concepts/reporting-period.md
+    - Verkaufserlös: concepts/purchase-value.md
+    - Wertentwicklung:
+      - Wertentwicklung: concepts/performance/index.md
+      - Geld gewichtete Rendite: concepts/performance/money-weighted.md
+      - Zeit gewichtete Rendite: concepts/performance/time-weighted.md
+    - Historische Kurse: concepts/historical-prices.md
+    - Kostenberechnung: concepts/cost-methodology.md
   - Referenzhandbuch:
-      - Referenzhandbuch: referenzhandbuch/index.md
-      - Übersicht: referenzhandbuch/menue.md
-      - Datei:
-        - Neu: referenzhandbuch/datei/neu.md
-        - Speichern: referenzhandbuch/datei/speichern.md
-        - Importieren: referenzhandbuch/datei/import.md
-        - Exportieren: referenzhandbuch/datei/export.md
-        - Währung: referenzhandbuch/datei/waehrungen.md
-      - Ansicht:
-          - Optionen: referenzhandbuch/ansichten/optionen.md
-          - Wertpapiere:
-            - Alle Wertpapiere: referenzhandbuch/ansichten/wertpapiere/alle-wertpapiere.md
-            - Kontextmenü: referenzhandbuch/ansichten/wertpapiere/kontext-menue.md
-          - Stammdaten:
-            - Stammdaten: referenzhandbuch/ansichten/stammdaten/index.md
-            - Konten: referenzhandbuch/ansichten/stammdaten/konten.md
-            - Depots: referenzhandbuch/ansichten/stammdaten/depots.md
-            - Sparpläne: referenzhandbuch/ansichten/stammdaten/sparplaene.md
-            - Alle Transaktionen: referenzhandbuch/ansichten/stammdaten/alle-transaktionen.md
-          - Berichte:
-            - Vermögensaufstellung:
-              - Vermögensaufstellung: referenzhandbuch/ansichten/berichte/vermoegensaufstellung/index.md
-              - Vermögensaufstellung Diagramm: referenzhandbuch/ansichten/berichte/vermoegensaufstellung/vermoegensaufstellung-diagramm.md
-              - Bestand: referenzhandbuch/ansichten/berichte/vermoegensaufstellung/bestand.md
-            - Performance:
-              - Performance: referenzhandbuch/ansichten/berichte/performance/index.md
-              - Berechnung: referenzhandbuch/ansichten/berichte/performance/berechnung.md
-              - Diagramm: referenzhandbuch/ansichten/berichte/performance/performance-diagramm.md
-              - Wertpapiere: referenzhandbuch/ansichten/berichte/performance/wertpapiere.md
-              - Zahlungen: referenzhandbuch/ansichten/berichte/performance/zahlungen.md
-              - Trades: referenzhandbuch/ansichten/berichte/performance/trades.md
-          - Allgemeine Daten:
-            - Einstellungen: referenzhandbuch/allgemeine-daten/einstellungen.md
-            - Währungen: referenzhandbuch/allgemeine-daten/waehrungen.md
-      - Transaktionsmenü:
-        - Transaktionen: referenzhandbuch/transaktionen/index.md
-        - Kauf & Verkauf: referenzhandbuch/transaktionen/kauf-verkauf.md
-        - Ein- & Auslieferung: referenzhandbuch/transaktionen/ein-auslieferung.md
-        - Umbuchung: referenzhandbuch/transaktionen/wertpapier-umbuchen.md
-        - Dividende: referenzhandbuch/transaktionen/dividende.md
-        - Einlage & Entnahme: referenzhandbuch/transaktionen/einlage-entnahme.md
-        - Zinsen & Zinsbelastung: referenzhandbuch/transaktionen/zinsen-zinsbelastung.md
-        - Steuer & Gebühren: referenzhandbuch/transaktionen/steuern-gebuehren.md
-      - Online: referenzhandbuch/online.md
-      - Hilfe:
-        - Nach Aktualisierungen suchen: referenzhandbuch/hilfe/nach-aktualisierung-suchen.md
-        - Über Portfolio Performance: referenzhandbuch/hilfe/ueber.md
-        - Fehlerprotokoll: referenzhandbuch/hilfe/fehlerprotokoll.md
-  - How to:
-      - How-to: how-to/index.md
-      - Benutzeroberfläche: how-to/benutzeroberflaeche.md
-      - Quellen für historische Kurse:
-          - Historische Kurse: how-to/historische-aktienkurse/index.md
-          - Alpha Vantage: how-to/historische-aktienkurse/alpha-vantage.md
-          - EODHistorical Data: how-to/historische-aktienkurse/eodhd.md
-          - Yahoo Finance: how-to/historische-aktienkurse/yahoo-finance.md
-          - CSV File: how-to/historische-aktienkurse/csv-file.md
-          - JSON: how-to/historische-aktienkurse/json.md
-          - Tabelle auf einer Webseite: how-to/historische-aktienkurse/table-website.md
-      - Handhabung Wahldividende: how-to/wahldividenden.md
-      - Handhabung Spin-Off: how-to/spin-off.md
-      - Währungen: how-to/waehrungen.md
-      - Konten anlegen: how-to/konten_anlegen.md
-      - Aktien Splitt: how-to/aktien-splitt.md
-      - Kursdaten laden: how-to/kursdaten_laden.md
-      - Buchungen erfassen: how-to/buchungen_erfassen.md
-      - Portfolio Auswerten: how-to/bewertung.md
-      - Gold Preise: how-to/gold-preise.md
-      - GBX Daten importieren: how-to/import-gbx.md
-      - Insolvenz: how-to/insolvenzen.md
-      - Morningstar: how-to/morningstar.md
-      - Beispiel Portfolio: how-to/reconstruct-sample-portfolio.md
-      - Wertpapiere kopieren: how-to/wertpapiere-kopieren.md
-      - xml bearbeiten: how-to/xml bearbeiten.md
-      - Zusammenschluss zweier Firmen: how-to/zusammenschluss-zweier-firmen.md
-  - Über Portfolio Performance: ueber.md
+    - Referenzhandbuch: reference/index.md
+    - Datei Menü:
+      - Neu: reference/file/new.md
+      - Speichern - Speichern unter - Alle speichern: reference/file/save.md
+      - Import:
+        - Import: reference/file/import/index.md
+        - CSV Importieren: reference/file/import/csv-import.md
+        - PDF Import: reference/file/import/pdf-import.md
+        - Flexqery Import: reference/file/import/ibflex-import.md
+      - Exportieren: reference/file/export.md
+      - Wechselkurse: reference/file/currency.md
+    - Ansicht Menü:
+      - Optionen: reference/view/options.md
+      - Securities:
+        - Alle Wertpapiere: reference/view/securities/all-securities.md
+        - Wertpapier Kontextmenü: reference/view/securities/context-menu.md
+      - Übersicht der Stammdaten:
+        - Übersicht der Stammdaten: reference/view/accounts/index.md
+        - Konten: reference/view/accounts/deposit-account.md
+        - Depots: reference/view/accounts/security-account.md
+        - Grupierte Konten: reference/view/accounts/grouped-accounts.md
+        - Sparpläne: reference/view/accounts/investment-plans.md
+        - Alle Transaktionen: reference/view/accounts/all-transactions.md
+      - Reports:
+        - Vermögensübersicht:
+          - Vermögensübersicht: reference/view/reports/statement/index.md
+          - Vermögensaufstellung Diagramm: reference/view/reports/statement/statement-chart.md
+          - Bestand: reference/view/reports/statement/holdings.md
+        - Performance:
+          - Performance: reference/view/reports/performance/index.md
+          - Dashboard: reference/view/reports/performance/dashboard.md
+          - Berechnungen: reference/view/reports/performance/calculation.md
+          - Performance - Chart: reference/view/reports/performance/performance-chart.md
+          - Wertpapiere: reference/view/reports/performance/securities.md
+          - Zahlungen: reference/view/reports/performance/payments.md
+          - Trades: reference/view/reports/performance/trades.md
+      - Klassifizierung:
+        - Klassifizierung: reference/view/taxonomies/index.md
+        - Klassifizierung bearbeiten: reference/view/taxonomies/managing-taxonomies.md
+        - Klassifizierung benutzen: reference/view/taxonomies/using-taxonomies.md
+      - Stammdaten:
+        - Einstellungen: reference/view/general-data/settings.md
+        - Währungen: reference/view/general-data/currencies.md
+        - Letzte Kurse: reference/view/general-data/price-update-status.md
+    - Transaktionen:
+      - Transaktionen: reference/transaction/index.md
+      - Kauf und Verkauf: reference/transaction/buy-sell.md
+      - Einlieferung und Auslieferung: reference/transaction/delivery.md
+      - Wertpapier umbuchen: reference/transaction/transfer.md
+      - Dividende: reference/transaction/dividend.md
+      - Einlage und Entnahme: reference/transaction/deposit-withdrawal.md
+      - Zinsen und Zinsbelastung: reference/transaction/interest.md
+      - Steuern und Gebühren: reference/transaction/fees-taxes.md
+    - Menü Online: reference/online.md
+    - Hilfe Menü:
+      - Hilfe Menü: reference/help/index.md
+      - Wilkommen: reference/help/welcome.md
+      - Über Portfolio Performance: reference/help/about.md
+      - Einstellungen: reference/help/preferences.md
+      - Nach Update suchen ...: reference/help/check-updates.md
+      - Übersetzungsteam: reference/help/join-translation-teams.md
+      - Fehlerprotokoll: reference/help/trouble-shooting.md
+  - How-to:
+    - How-to: how-to/index.md
+    - Auswerten deines Portfolios: how-to/benchmarking.md
+    - Wertpapiere von einer Portfolio Datei in eine weitere Portfolio Datei kopieren: how-to/copy-securities.md
+    - Download von historischen Aktienkursen:
+      - Download von historischen Aktienkursen: how-to/downloading-historical-prices/index.md
+      - Built-In: how-to/downloading-historical-prices/portfolioperformance.md
+      - Alpha Vantage: how-to/downloading-historical-prices/alpha-vantage.md
+      - EODHD: how-to/downloading-historical-prices/eodhd.md
+      - Yahoo Finance: how-to/downloading-historical-prices/yahoo-finance.md
+      - Download einer CSV-Datei: how-to/downloading-historical-prices/csv-file.md
+      - JSON als Kurs Provider: how-to/downloading-historical-prices/json.md
+      - Tabelle auf einer Website: how-to/downloading-historical-prices/table-website.md
+      - Datenimport von Morningstar: how-to/downloading-historical-prices/morningstar.md
+      - "Indien ETF's": how-to/downloading-historical-prices/indian.md
+    - Wahldividende: how-to/handling-choice-dividend.md
+    - Wie man den csv import für gbx Kurse nutzen kann: how-to/import-gbx.md
+    - xml händisch bearbeiten: how-to/inspect-source-code.md
+    - Spin Off: how-to/recording-spin-off.md
+    - Aktiensplitt buchen: how-to/recording-stock-split.md
+    - Zusammenschluss (Fusion)zweier Firmen: how-to/recording-merger.md
+    - Insolvenz: how-to/insolvency.md
+    - Neue PDF Importer: how-to/requesting-new-importer.md
+    - Gold und Edelmetal Preise: how-to/gold-prices.md
+    - Benutzeroberfläche: how-to/user-interface.md
+    - Verwaltungsgebühren: how-to/fees-on-shares.md
+  - Über Portfolio Performance: about.md

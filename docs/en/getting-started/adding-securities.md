@@ -7,6 +7,11 @@ Right after completing the *Create Portfolio* step, your portfolio will still be
 
     A security is a financial instrument that holds value and can be traded between parties. Securities can be broadly categorized into: debt securities (e.g., banknotes, bonds, and debentures), equity securities (e.g., common stocks), derivatives (e.g., forwards, futures, options, and swaps) [\[Source Wikipedia\]](<https://en.wikipedia.org/wiki/Security_ (finance)>).
 
+Figure: Create new security.{class=pp-figure}
+
+![](images/wertpapier-anlegen.gif)
+
+
 Figure: Main screen after creating a new portfolio.{class=pp-figure}
 
 ![](images/adding-securties-starting-screen.svg)
