@@ -320,6 +320,55 @@ def build_content_summary(pages: list[dict], languages: list[str]) -> dict:
             result[lang][status] += 1
     return result
 
+IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".bmp", ".ico"}
+
+
+def find_unused_images_by_lang(repo_root: Path, docs_root: Path, languages: list[str]) -> dict[str, list[dict]]:
+    """Finds image files inside docs/<lang>/**/images/ that are not referenced anywhere."""
+    referenced: set[Path] = set()
+    scan_dirs = [repo_root / "docs", repo_root / "config", repo_root / "overrides"]
+
+    for base_dir in scan_dirs:
+        if not base_dir.exists():
+            continue
+        for src_file in base_dir.rglob("*"):
+            if not src_file.is_file() or src_file.suffix.lower() not in {".md", ".yml", ".yaml", ".html"}:
+                continue
+            try:
+                content = src_file.read_text(encoding="utf-8")
+            except Exception:
+                continue
+
+            for m in re.finditer(r"!\[[^\]]*\]\(([^)\s]+)", content):
+                ref = m.group(1).split("#")[0].split("?")[0]
+                if not ref.startswith(("http://", "https://", "data:")):
+                    referenced.add((src_file.parent / ref).resolve())
+
+            for m in re.finditer(r'(?:src|href)=["\']([^"\']+)["\']', content):
+                ref = m.group(1).split("#")[0].split("?")[0]
+                if not ref.startswith(("http://", "https://", "data:", "mailto:", "#")):
+                    referenced.add((src_file.parent / ref).resolve())
+                    referenced.add((docs_root / ref.lstrip("/")).resolve())
+
+    unused_by_lang: dict[str, list[dict]] = {}
+    for lang in languages:
+        lang_dir = docs_root / lang
+        orphans = []
+        for f in sorted(lang_dir.rglob("*")):
+            if not f.is_file() or f.suffix.lower() not in IMAGE_EXTENSIONS:
+                continue
+            if "images" not in f.parts:
+                continue
+            if f.resolve() not in referenced:
+                siblings = [s.name for s in f.parent.iterdir() if s.is_file() and s.resolve() in referenced]
+                orphans.append({
+                    "path": f.relative_to(repo_root).as_posix(),
+                    "folder": f.parent.relative_to(repo_root).as_posix(),
+                    "file": f.name,
+                    "activeInFolder": len(siblings) > 0,
+                })
+        unused_by_lang[lang] = orphans
+    return unused_by_lang
 
 def build_audit(unified_folders: bool = False) -> dict:
     repo_root = Path(__file__).resolve().parent.parent
@@ -446,6 +495,7 @@ def build_audit(unified_folders: bool = False) -> dict:
         f"{lang}Exclusive": lang_stats[lang]["exclusive"]
         for lang in languages
     }
+    unused_images = find_unused_images_by_lang(repo_root, docs_root, languages)
 
     return {
         "languages": languages,
@@ -462,6 +512,7 @@ def build_audit(unified_folders: bool = False) -> dict:
         "sectionCoverage": build_section_coverage(pages, languages),
         "contentSummary": build_content_summary(pages, languages),
         "translationDebt": translation_debt,
+        "unusedImages": unused_images,
         "tree": build_tree(pages),
         "pages": pages,
     }
