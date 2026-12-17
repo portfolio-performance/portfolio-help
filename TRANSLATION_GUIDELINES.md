@@ -1,123 +1,73 @@
-# Übersetzungsanweisungen für das Portfolio-Help Manual
+# Richtlinien für das deutsche Handbuch
 
-## Allgemeine Informationen
+Diese Richtlinien gelten für alle Seiten unter `docs/de/`, egal ob du eine englische Seite übersetzt oder eine deutsche Seite überarbeitest. Ablauf, Bilder, Front-Matter und die automatischen Prüfungen beschreibt [CONTRIBUTING.md](CONTRIBUTING.md); hier steht nur, was für das Deutsche zusätzlich gilt.
 
-Dieses Dokument enthält Richtlinien für die Übersetzung des Portfolio-Help Manuals von Englisch ins Deutsche.
+## 1. Anrede
 
-## Zielgruppe
+Das Handbuch spricht die Leserinnen und Leser mit **du** an.
 
-- Entwickler
-- Technische Dokumentationen
-- Benutzer von Portfolio-Help
+- „du“, „dein“, „dich“ und „dir“ schreibst du klein.
+- Anleitungen stehen im Imperativ: „Öffne `Datei > Neu`.“ statt „Öffnen Sie `Datei > Neu`.“
+- Überarbeitest du eine Seite, die noch siezt, stelle die ganze Seite auf du um, nicht nur den geänderten Abschnitt.
 
-## Übersetzungsrichtlinien
+## 2. Stil
 
-### 1. Sprachliche Konventionen
+- Übersetze den Inhalt, nicht Wort für Wort: Verstehe zuerst, was die englische Seite erklärt, und schreibe es dann so, wie man es auf Deutsch sagen würde.
+- Schreibe kurze, aktive Sätze.
+- Englische und deutsche Seite bleiben inhaltlich gleich: gleiche Abschnitte, gleiche Reihenfolge, gleiche Beispiele.
 
-#### Fachbegriffe
-- Behalte technische Begriffe in englischer Form bei, wenn keine etablierte deutsche Übersetzung existiert
-- Erstelle eine Glossar-Datei für häufig verwendete Begriffe
-- Beispiele: "repository", "branch", "commit", "deployment"
-- **Portfolio Performance** → *Portfolio Performance* (beibehalten)
-- **IRR** → *Irr* (Internal Rate of Return) oder auch Interner Zinsfuß (IZF)
-- **TTWROR** → *TTWROR* (Time-Weighted Rate of Return)
-- **MVB** → *MVB* (Market Value Beginning) bedeuted auf Deutsch Marktwert zu Periodenbeginn
-- **MVE** → *MVE* (Market Value End) bedeutet auf Deutsch Marktwert zum Periodenende
-- **Cash flow** → *Cashflow*
-- **Transaction** → *Transaktion*
-- **Security** → *Wertpapier* oder *Aktie* muss im Kontext entschieden werden.
+## 3. Beschriftungen aus Portfolio Performance
 
-- **Security Account** → *Depot*
+Menüs, Schaltflächen, Felder, Dialoge und Spalten zitierst du so, wie die **deutsche Oberfläche** sie zeigt, und setzt sie in Backticks: `Ansicht > Berichte > Performance`, `Datei > Neu > Wertpapier`, Spalte `Marktwert`. Übersetze eine englische Beschriftung nicht selbst, sondern sieh im Programm nach.
 
-- **Cash Account** → Konto oder Verrechnungskonto muss im Kontext entschieden werden.
+Beschreibst du dasselbe als Begriff im Fließtext, steht es ohne Backticks: „Wähle einen Berichtszeitraum, um die Performance zu sehen.“
 
-#### Grammatik und Stil
-- Verwende aktive Sprache aber halte dich im Grundsatz an den Stiel aus dem Englischen Text
-- Halte Sätze kurz und prägnant
-- Verwende passende Formulierungen für technische Dokumentation
+## 4. Glossar
 
-### 2. Formatierung
+| Englisch | Deutsch | Hinweis |
+|---|---|---|
+| Portfolio Performance | Portfolio Performance | Produktname, wird nie übersetzt |
+| security | Wertpapier | |
+| securities account | Depot | |
+| account, deposit account | Konto | |
+| reference account | Referenzkonto | das Konto, das einem Depot zugeordnet ist |
+| transaction | Buchung / Transaktion | Beschriftungen wie in der Oberfläche (`Buchung`, `Neue Buchung`). Im Fließtext sind beide Begriffe verbreitet: Behalte bei Änderungen den Begriff bei, den die Seite verwendet. |
+| reporting period | Berichtszeitraum | |
+| market value | Marktwert | |
+| MVB / MVE | Anfangswert / Endwert | So heißen die Spalten im Programm. Als Begriff im Text: Marktwert zu Beginn bzw. am Ende des Berichtszeitraums. |
+| cash flow | Cashflow | |
+| IRR | IZF | interner Zinsfuß |
+| TTWROR | TTWROR | True Time-Weighted Rate of Return, wird nicht übersetzt |
+| repository, branch, commit, fork, pull request | bleiben englisch | |
 
-#### Markdown-Elemente
-- Behalte alle Markdown-Formatierungen bei
-- Übersetze nur den Textinhalt, nicht die Formatierung
-- Beachte die korrekte Verwendung von Headings (#, ##, ###)
-- Achte auf korrekte Listen und Aufzählungen
-- Links zu Bilder aus dem Englsichen Original bleiebn voerst auch auf Englisch. Diese zu verlinken ist fürs erste OK.
+Fehlt ein Begriff, nimm das Wort der deutschen Oberfläche. Gibt es dort keines, behalte den englischen Fachbegriff, wenn keine etablierte deutsche Übersetzung existiert.
 
-#### Code-Blöcke
-- Übersetze keine Code-Blöcke
-- Kommentare in Code-Blöcken können übersetzt werden, wenn sinnvoll
-- Variablen- und Funktionsnamen bleiben unverändert
+## 5. Formatierung
 
-### 3. Stilistische Richtlinien
+- Übernimm die Markdown-Struktur der englischen Seite: gleiche Überschriftenebenen, Listen, Tabellen und Hinweisboxen.
+- Aufzählungen beginnen mit `-`, nummerierte Listen mit `1.`.
+- Titel von Hinweisboxen übersetzt du: `!!! note "Hinweis"`.
+- Bildunterschriften beginnen mit `Abbildung:` statt `Figure:`, zum Beispiel `Abbildung: Neues Wertpapier anlegen. {class="pp-figure"}`.
+- Codeblöcke übersetzt du nicht. Kommentare darin darfst du übersetzen, wenn es beim Verständnis hilft.
+- Datei- und Ordnernamen sind in allen Sprachen gleich (`getting-started/installation.md`). Interne Links zeigen deshalb mit demselben relativen Pfad auf die deutsche Seite.
+- Links auf externe Seiten bleiben unverändert.
 
-#### Klarheit
-- Verwende klare und prägnante Sprache
-- Vermeide unnötige Wiederholungen
-- Halte die Lesbarkeit hoch
+## 6. Bilder
 
-#### Konsistenz
-- Verwende konsistente Terminologie
-- Erstelle eine Glossar-Datei für wichtige Begriffe
-- Beachte die Namensgebung (z.B. "Portfolio-Help", "Dokumentation")
+- Zeigt ein Screenshot die Programmoberfläche, verwende nach Möglichkeit einen Screenshot der deutschen Oberfläche und lege ihn in den `images`-Ordner neben der deutschen Seite.
+- Gibt es noch keinen deutschen Screenshot, darfst du vorerst auf das Bild der englischen Seite verlinken.
+- Bildunterschriften und Alternativtexte übersetzt du.
 
-### 4. Spezielle Anweisungen
+## 7. Front-Matter
 
-#### Bilder und Dateinamen
-- Bilder werden nicht übersetzt
-- Dateinamen und Pfade bleiben unverändert
-- Links zu externen Ressourcen werden nicht übersetzt
+`title` und `description` stehen auf Deutsch. Einträge unter `changes:` beschreibst du ebenfalls auf Deutsch.
 
-#### Beispiele
-- Beispiele sollten übersetzt werden, wenn sie verständlich sind
-- Bei technischen Beispielen: Verwende den gleichen Code-Formatierungsstil
+## 8. Vor dem Pull Request
 
-### 5. Qualitätssicherung
+- Lies die gerenderte Seite durch (`./serve.sh de`, siehe [README.md](README.md#build-locally)).
+- Prüfe Anrede, Begriffe und Beschriftungen anhand dieser Richtlinien.
+- Führe die Prüfungen aus [CONTRIBUTING.md](CONTRIBUTING.md#before-you-open-a-pull-request) aus.
 
-#### Prüfungen vor der Übersetzung
-- Überprüfe die englische Version auf Vollständigkeit
-- Stelle sicher, dass alle Links funktionieren
-- Prüfe die Formatierung
+## Fragen
 
-#### Nach der Übersetzung
-- Überprüfe die Übersetzung auf Konsistenz
-- Prüfe, ob alle Markdown-Formatierungen erhalten geblieben sind
-- Teste die Lesbarkeit in der Zielsprache
-
-### 6. Glossar
-
-| Englisch | Deutsch |
-|----------|---------|
-| Repository | Repository |
-| Branch | Zweig |
-| Commit | Commit |
-| Deployment | Bereitstellung |
-| Documentation | Dokumentation |
-| Configuration | Konfiguration |
-
-### 7. Wichtige Hinweise
-
-1. **Konsistenz ist wichtig**: Verwende dieselben Begriffe in der gesamten Dokumentation
-2. **Technische Genauigkeit**: Achte auf technische Korrektheit
-3. **Lesbarkeit**: Die Übersetzung sollte flüssig und verständlich sein
-4. **Formatierung**: Behalte die ursprüngliche Formatierung bei
-
-## Kontakt für Fragen
-
-Für Fragen zur Übersetzung wende dich an:
-- [Sn1kk3r5]
-- [https://forum.portfolio-performance.info/]
-
-## Versionshistorie
-
-- Version 1.0 (2024): Erste Version
-```
-
-### 4. Datei speichern und commiten
-
-```bash
-# Speichere die Datei
-git add TRANSLATION_GUIDELINES.md
-git commit -m "Add translation guidelines for documentation"
-git push origin main
+Ansprechpartner für die deutsche Übersetzung ist [Sn1kk3r5](https://github.com/Sn1kk3r5). Fragen kannst du auch im [Forum](https://forum.portfolio-performance.info/) oder in einem Issue in diesem Repository stellen.
