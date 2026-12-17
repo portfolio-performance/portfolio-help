@@ -17,7 +17,7 @@ Portfolio Performance wird derzeit in mehrere Sprachen übersetzt. Um seine Zug�
 
 ## Warum am Übersetzungsprojekt teilnehmen?
 
-Genauige und natürliche Übersetzungen machen Portfolio Performance für Sprecher vieler Sprachen weltweit einfacher und angenehmer zu nutzen. deine Hilfe stellt sicher, dass die App nativ und poliert wirkt.
+Genaue und natürliche Übersetzungen machen Portfolio Performance für Sprecher vieler Sprachen weltweit einfacher und angenehmer zu nutzen. Deine Hilfe stellt sicher, dass die App native wirkt.
 
 ---
 
