@@ -2,18 +2,20 @@
 
 ## Contents
 
-
 - [Setup](#setup)
     - [Source files of the Portfolio Performance Manual](#source-files-of-the-portfolio-performance-manual)
     - [MkDocs & Material for MkDocs](#mkdocs--material-for-mkdocs)
-    - [Plugin](#plugins)
+    - [Plugins](#plugins)
     - [Version control](#version-control)
-    - [Contributing rules](#contributing-rules)
+    - [Your first pull request, step by step](#your-first-pull-request-step-by-step)
+    - [Before you open a pull request](#before-you-open-a-pull-request)
 - [Style guide](#style-guide)
     - [Navigation](#navigation)
-    - [Images and videos](images-and-videos)
+    - [Spelling and Grammar](#spelling-and-grammar)
+    - [Images and videos](#images-and-videos)
     - [Figure captions](#figure-captions)
     - [Formulas or mathematical symbols](#formulas-or-mathematical-symbols)
+- [Translations](#translations)
 
 ## Setup
 
@@ -28,7 +30,9 @@ The Markdown source files of the manual can be retrieved from [https://github.co
 ├─ config/
 │    ├─ en/
 │    │  └─ mkdocs.yml
-│    └─ de/
+│    ├─ de/
+│    │  └─ mkdocs.yml
+│    └─ zh/
 │        └─ mkdocs.yml
 │
 ├─ docs/
@@ -44,7 +48,9 @@ The Markdown source files of the manual can be retrieved from [https://github.co
 │    │   │    ├─ xxx.md
 │    │   ├─ getting-started
 │    │   ├─ ...     
-│    └─ de/
+│    ├─ de/
+│    │   └─ index.md
+│    └─ zh/
 │        └─ index.md
 │
 └─ overrides/
@@ -61,23 +67,23 @@ The Markdown source files of the manual can be retrieved from [https://github.co
 
 ```
 
-At present, the manual is available in three languages: English (en), German (de) and Chinese (zh). All documentation pages should be stored within these directories; including images and assets (e.g. demo-portfolio.xml). Each language is a separate version and contributors translate the content manually.
+At present, the manual is available in three languages: English (en), German (de) and Chinese (zh). All documentation pages should be stored within these directories; including images and assets (e.g. demo-portfolio.xml). Each language is a separate version and contributors translate the content manually. The folder and file names are the same in all languages (for example `getting-started/installation.md`); see [Translations](#translations).
 
-Use your favourite (Markdown) text editor to make corrections to the (local) source files. Upon finishing, create a Pull Request to the maintainer of the Portfolio Performance manual. If accepted, your changes will be visible within minutes. 
+Use your favorite (Markdown) text editor to make corrections to the (local) source files. Upon finishing, create a Pull Request to the maintainer of the Portfolio Performance manual. If accepted, your changes will be visible within minutes. 
 
 ### MkDocs & Material for MkDocs
-Only if you need to view your changes locally and within the integrated Materials framework, you need to install both Python modules: [MkDocs installation](https://www.mkdocs.org/user-guide/installation/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/getting-started/).
+Only if you need to view your changes locally and within the integrated Materials framework, you need to install the Python modules from `requirements.txt` (see [MkDocs installation](https://www.mkdocs.org/user-guide/installation/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/getting-started/)). The commands to build the site and to preview a single language with `serve.sh` are in the [README](README.md#build-locally).
 
 Minor changes can be easily previewed within your Markdown editor.
 
 ### Plugins
 
-Four plugins/extensions are specified in the requirements.txt
+The plugins and extensions, and their exact versions, are specified in `requirements.txt`:
 
-- mkdocs-caption == 0.0.9
-- mkdocs-git-revision-date-localized-plugin == 1.2.1
-- mkdocs-material == 9.6.12
-- pymdown-extensions == 10.16.1
+- mkdocs-caption
+- mkdocs-git-revision-date-localized-plugin
+- mkdocs-material
+- pymdown-extensions
 
 
 The `mkdocs-caption` is needed to insert numbered figure captions on pages. The second plugin `revision-date` will add 'Last update: month, day, year' at the bottom of each page. `material` is being used for navigation, search, and table of contents. `pymdown-extensions` is used for headlines, codeblocks, links, and pictures.
@@ -93,16 +99,103 @@ The Portfolio Performance manual uses many screenshots to clarify concepts. Soon
 
 If you later need this file to recreate the screenshots, you can easily retrieve them with `git checkout` from the respective commit.
 
+### Your first pull request, step by step
+
+Contributing to a GitHub project such as the Portfolio Performance manual may seem intimidating at first due to the number of steps involved. However, once you've completed the process, you'll find it to be straightforward and simple thereafter.
+
+We'll start by providing a broad overview. The following 5 steps are needed.
+
+1. **Forking**: Forking creates a personal (independent) copy of someone else's project. This allows you to freely experiment with changes without affecting the original project.
+
+2. **Cloning**: Cloning is the process of downloading a copy of the repository from GitHub to your local machine. This allows you to work on the project locally, using your preferred tools and editors.
+
+3. **Committing**: Committing is the process of saving your changes locally. In Git, every time after you made changes, you need to commit those changes, which saves a snapshot of your work at that point in time.
+
+4. **Pushing**: Pushing is the process of uploading your local repository, including all of your commits, to your GitHub account. This updates your forked repository on GitHub with your latest changes.
+
+5. **Creating a Pull Request**: Once you've pushed your changes to GitHub, the next step is to notify the original repository maintainers of your changes. This is done by creating a pull request. In the pull request, you propose your changes and request that the original repository maintainers pull your changes into their repository.
+
+
+The following step-by-step guide assumes that you are a novice and do not have a GitHub account.
+
+1. **Create a GitHub Account (if you don't already have one)**
+    - Go to [GitHub](https://github.com/) and click on `Sign up`.
+    - Fill in your details and follow the instructions to create your account.
+
+2. **Fork the Portfolio Help Repository**
+    - Go to the [portfolio-help repository](https://github.com/portfolio-performance/portfolio-help).
+    - Click on the `Fork` button at the top right corner. This creates a copy of the repository in your account.
+
+3. **Install Git Locally**
+    - Download and install Git from the [official website](https://git-scm.com/downloads).
+    - Open your terminal (Command Prompt on Windows, Terminal app on macOS) and verify the installation by typing `git --version`. You should see a version number which means Git is installed correctly.
+
+4. **Clone the Portfolio Help Repository Locally**
+    - On your GitHub page, go to your forked repository.
+    - Click on the `Code` button and copy the URL.
+    - Open your terminal, navigate to the directory where you want to clone the repository using `cd <directory>`.
+    - Clone the repository by typing `git clone <URL>`.
+
+5. **Make Changes**
+    - The following instructions assume that you are working with a simple editor e.g. Notepad. If you are using a tool such as Visual Studio Code, things are a lot easier. 
+    - Navigate into the cloned repository directory (`cd portfolio-help`).
+    - Create a new branch for your changes (`git checkout -b <branch-name>`).
+    - Make your changes in the repository files.
+
+6. **Commit and Push Your Changes**
+    - Stage the page you changed, e.g. `git add docs/en/getting-started/installation.md`. Commit one page at a time (see [Version control](#version-control)).
+    - Commit with a message that names the page, e.g. `git commit -m "Updating installation.md: add Linux desktop entry"`.
+    - Push your changes to your GitHub (`git push origin <branch-name>`).
+
+7. **Create a Pull Request**
+    - Go to your GitHub page and navigate to your forked repository.
+    - Click on `Pull request` and then `New pull request`.
+    - Select your branch from the drop-down menu and click `Create pull request`.
+    - Fill in the details of your changes and then click `Create pull request`.
+
+8. **Check the Result and Wait for Review**
+    - GitHub runs the checks described in [Before you open a pull request](#before-you-open-a-pull-request). If one fails, open its details, fix the problem, and push again.
+    - Once you've submitted your pull request, wait for the repository maintainers to review your changes. They may ask for some modifications or improvements before merging your changes.
+
+There are lots of tutorials on YouTube: search for github + one of the previous keywords "fork", "clone", "commit", ...
+
+### Before you open a pull request
+
+Every pull request is checked automatically. You can run the same checks locally (after `pip install -r requirements.txt`) to avoid surprises:
+
+| Check | Command | Result |
+|---|---|---|
+| Image links | `python .github/scripts/validate_images.py` | fails if a page links to an image that does not exist |
+| Unused images | `python .github/scripts/find_unused_images.py` | lists images in `images` folders that no page uses (warning only, please remove them) |
+| Page metadata | `python .github/scripts/validate_markdown_metadata.py` | lists pages without front matter or without `title` (warning only, please fix them) |
+| Build | `mkdocs build -f config/<language>/mkdocs.yml` | fails if MkDocs cannot build a language |
+| Links | `linkchecker site/` (after the build, see the [README](README.md#build-locally)) | fails if a link in the built site is broken |
+
+Each page starts with a front matter block. `title` is required, `description` is recommended. If you change the content of a page, add an entry under `changes:`:
+
+```yaml
+---
+title: Installation
+description: Guide to installing Portfolio Performance on Windows, macOS, and Linux.
+changes:
+  - date: 2026-12-03
+    author: your-github-name
+    description: Added a desktop entry for the manual installation on Linux
+---
+```
+
+For a broader overview across all languages (missing pages, broken anchors, inconsistent formatting), use the tools in the [audit](audit/README.md) folder. The dashboard of the current master is published at [help.portfolio-performance.info/audit](https://help.portfolio-performance.info/audit/dashboard.html).
+
 ## Style guide
 
-A documentation style guide is a set of standards for document writing, ensuring consistency in style and formatting. Numerous comprehensive style guides are available. Below, we describe only a few style rules that are specific to the Portfolio Performance manual. For all other situations, we recommend consulting the [Microsoft Writing Style Guide]((https://learn.microsoft.com/en-us/style-guide/welcome/)), which covers topics such as the capitalization of words, numbers, and the choice between active and passive voice.
+A documentation style guide is a set of standards for document writing, ensuring consistency in style and formatting. Numerous comprehensive style guides are available. Below, we describe only a few style rules that are specific to the Portfolio Performance manual. For all other situations, we recommend consulting the [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/), which covers topics such as the capitalization of words, numbers, and the choice between active and passive voice.
 
 ### Navigation
 The manual is organized into three levels of navigation: the top menu, left sidebar, and right sidebar.
 
 - The top menu displays the primary sections of the manual, such as `About`, `Getting Started`, and `Basic Concepts` 
 
-   Figure: Top-level menu. {pp-figure}
+   Figure: Top-level menu. {class="pp-figure"}
 
    ![](overrides/assets/images/top-level-menu.png)
 
@@ -156,7 +249,7 @@ Figure: Example of Deposit Accounts. {class="pp-figure"}
 
 ![](../images/mnu-transaction-buy.png)
 ```
-The figure caption is written after `Figure:`. You can add a class to the figure with {myclass}. The reference to the figure is plain Markdown syntax.
+The figure caption is written after `Figure:`. You can add a class to the figure with `{class="myclass"}`. The keyword depends on the language: `Figure:` in English, `Abbildung:` in German, and `图：` in Chinese. The reference to the figure is plain Markdown syntax.
 
 
 ### Formulas or mathematical symbols
@@ -178,3 +271,12 @@ Inline
 
 The Simple Return formula looks like $r = \frac{(V_E - V_S)}{V_S}$
 
+## Translations
+
+The manual is available in English (en), German (de), and Chinese (zh). English is the reference version.
+
+- Keep the languages in sync: the same sections and the same examples. Screenshots may show the application in the language of the page. If you change a page in one language and cannot update the others, say so in the pull request.
+- Folder and file names are the same in all languages. Only the content, the `title`, and the `description` are translated; the navigation titles are set in `config/<language>/mkdocs.yml`.
+- Quote application labels as the application shows them in that language, e.g. `Ansicht > Berichte > Performance` in German.
+- German: follow [TRANSLATION_GUIDELINES.md](TRANSLATION_GUIDELINES.md).
+- Chinese: follow [translation/GUIDE.zh.md](translation/GUIDE.zh.md) and [translation/TERMINOLOGY.zh.md](translation/TERMINOLOGY.zh.md).
