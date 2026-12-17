@@ -4857,12 +4857,32 @@
 </code></pre></div>
     For other distributions, use the appropriate package manager (e.g., <code>yum</code> for Fedora/CentOS, <code>pacman</code> for Arch Linux).</li>
 <li>Go to the <a href="https://www.portfolio-performance.info">Portfolio Performance Download page</a> and download the GZIP archive for your system architecture (either <code>x86_64</code> for 64-bit or <code>aarch64</code> for ARM64).</li>
-<li>Extract the downloaded GZIP archive to a suitable location, e.g., <code>/opt/portfolio-performance</code>. You can do this via the terminal:
+<li>Extract the downloaded GZIP archive to a suitable location, e.g., <code>/opt</code>. The archive contains the folder <code>portfolio</code>, so Portfolio Performance ends up in <code>/opt/portfolio</code>. You can do this via the terminal:
     <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sudo<span class="w"> </span>tar<span class="w"> </span>-xzf<span class="w"> </span>PortfolioPerformance-*.tar.gz<span class="w"> </span>-C<span class="w"> </span>/opt/
 </code></pre></div>
     (Replace <code>PortfolioPerformance-*.tar.gz</code> with the actual file name).</li>
-<li>To run Portfolio Performance, navigate to the extracted directory in the terminal and execute the main application file (usually a shell script named <code>PortfolioPerformance</code> or similar). You might want to create a desktop shortcut for easier access.</li>
+<li>To run Portfolio Performance, navigate to the extracted directory in the terminal and execute the main application file (usually a shell script named <code>PortfolioPerformance</code> or similar). To start Portfolio Performance from the application menu, create a desktop entry as described below.</li>
 </ol>
+<p><strong>Create a Desktop Entry (Manual Installation):</strong></p>
+<p>Extracting the archive does not add Portfolio Performance to the application menu of your desktop. To do so, create a desktop entry:</p>
+<ol>
+<li>Create the file <code>~/.local/share/applications/info.portfolio_performance.PortfolioPerformance.desktop</code> with the following content. If you extracted the archive to a different location, adjust the paths in <code>Exec</code> and <code>Icon</code>.
+    <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="k">[Desktop Entry]</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="na">Type</span><span class="o">=</span><span class="s">Application</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="na">Name</span><span class="o">=</span><span class="s">Portfolio Performance</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="na">Comment</span><span class="o">=</span><span class="s">Calculate the overall performance of an investment portfolio</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="na">Exec</span><span class="o">=</span><span class="s">/opt/portfolio/PortfolioPerformance %f</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="na">Icon</span><span class="o">=</span><span class="s">/opt/portfolio/icon.xpm</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="na">Terminal</span><span class="o">=</span><span class="s">false</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="na">Categories</span><span class="o">=</span><span class="s">Office</span><span class="c1">;Finance;</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="na">StartupWMClass</span><span class="o">=</span><span class="s">Portfolio Performance</span>
+</code></pre></div></li>
+<li>Log out and log in again. Portfolio Performance now appears in the application menu.</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Icon in the taskbar</p>
+<p>The line <code>StartupWMClass=Portfolio Performance</code> tells the desktop which window belongs to the desktop entry. Without it, some desktops such as Cinnamon (Linux Mint) show no or a generic icon in the taskbar.</p>
+</div>
 <h2 id="github">GitHub</h2>
 <p>The installation files for Portfolio Performance are also available in the author's <a href="https://github.com/portfolio-performance/portfolio/releases">GitHub repository</a>. This can be useful if you need to download a specific older version of the application. Simply click on the desired version number on the left side to access the download links.</p>
 <p>If you are interested in contributing to the development of Portfolio Performance, you can find instructions on how to edit and compile the source code in the <a href="https://github.com/portfolio-performance/portfolio/blob/master/CONTRIBUTING.md#project-setup">Contributing rules</a>.</p>
