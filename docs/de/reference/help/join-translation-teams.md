@@ -8,10 +8,10 @@ changes:
       - Erstellt initialen Leitfaden für das Beitreten von Übersetzungsteams
       - Anweisungen für Übersetzer und Mitwirkende hinzugefügt
 ---
-
+grep -nE "\b(Sie|Ihnen|Ihr|Ihre|Ihrem|Ihren|Ihrer)\b" docs/de/getting-started/installation.md
 # Übersetzungsteams beitreten
 
-Portfolio Performance wird derzeit in mehrere Sprachen übersetzt. Um seine Zugänglichkeit zu erweitern und die Qualität der Übersetzungen zu verbessern, laden wir Mitwirkende herzlich ein, unseren Übersetzungsteams beizutreten.
+Portfolio Performance wird derzeit in mehrere Sprachen übersetzt. Um die Zugänglichkeit zu erweitern und die Qualität der Übersetzungen zu verbessern, laden wir Mitwirkende herzlich ein, unseren Übersetzungsteams beizutreten.
 
 ---
 

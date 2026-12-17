@@ -23,8 +23,8 @@ Es gibt zwei Hauptwege, Portfolio Performance unter Windows zu installieren: üb
 **ZIP-Datei:**
 
 1.  Lade die komprimierte ZIP-Datei von der [Homepage](https://www.portfolio-performance.info/) herunter.
-2.  Wählen Sie ein Verzeichnis auf Ihrem Computer oder sogar einen tragbaren USB-Stick (mit mindestens 250 MB freiem Speicherplatz), um den Inhalt der ZIP-Datei zu entpacken.
-3.  Nach dem Entpacken kannst du Portfolio Performance ausführen, indem Sie auf die ausführbare Datei im entpackten Ordner doppelklicken. Diese Methode ermöglicht es dir, Portfolio Performance ohne herkömmliche Installation auszuführen und macht es portabel.
+2.  Wähle ein Verzeichnis auf deinem Computer oder sogar einen tragbaren USB-Stick (mit mindestens 250 MB freiem Speicherplatz), um den Inhalt der ZIP-Datei zu entpacken.
+3.  Nach dem Entpacken kannst du Portfolio Performance ausführen, indem du auf die ausführbare Datei im entpackten Ordner doppelklicken. Diese Methode ermöglicht es dir, Portfolio Performance ohne herkömmliche Installation auszuführen und macht es portabel.
 
 **Bezüglich 32-Bit vs. 64-Bit Windows:** Die auf der Homepage verfügbaren Portfolio Performance Installer und ZIP-Dateien sind in der Regel so konzipiert, dass sie sowohl auf 64-Bit-Versionen von Windows funktionieren. **Bitte beachte, dass die Unterstützung und Pflege für 32-Bit-Versionen von Windows eingestellt wurde.** Die Anwendung selbst basiert auf Java, das die zugrunde liegende Systemarchitektur handhabt. Solltest du Probleme haben, stelle sicher, dass du eine kompatible Java-Version installiert hast (normalerweise die neueste empfohlene Version).
 
@@ -34,7 +34,7 @@ Du können Portfolio Performance unter macOS entweder manuell über eine DMG-Dat
 
 **Manuelle Installation (DMG-Datei):**
 
-1.  Besuche die [Homepage](https://www.portfolio-performance.info/) und lade das passende macOS-Paket für Ihren Mac herunter:
+1.  Besuche die [Homepage](https://www.portfolio-performance.info/) und lade das passende macOS-Paket für deinen Mac herunter:
     * **macOS - Intel:** Für Macs mit Intel-Prozessoren.
     * **macOS - Silicon (aarch64):** Für Macs mit Apple Silicon Prozessoren (M1, M2 usw.).
 2.  Die heruntergeladene Datei ist eine DMG-Datei (Disk Image), typischerweise benannt wie `PortfolioPerformance-0.XX.X-aarch64.dmg` (für Apple Silicon) oder `PortfolioPerformance-0.XX.X-x86_64.dmg` (für Intel). Eine DMG-Datei ist ein Standard-macOS-Format zur Verteilung von Software.
@@ -54,7 +54,7 @@ Wenn du einen Paketmanager wie Brew oder MacPorts auf deinem Mac installiert has
     ```bash
     sudo port install portfolio-performance
     ```
-    Möglicherweise wirst du nach Ihrem Administratorpasswort gefragt.
+    Möglicherweise wirst du nach deinem Administratorpasswort gefragt.
 
 Diese Paketmanager übernehmen den Download und die Installation von Portfolio Performance sowie aller notwendigen Abhängigkeiten.
 
