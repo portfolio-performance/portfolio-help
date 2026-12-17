@@ -4857,12 +4857,32 @@
 </code></pre></div>
     对于其他发行版，请使用相应的包管理器（例如 Fedora/CentOS 用 <code>yum</code>，Arch Linux 用 <code>pacman</code>）。</li>
 <li>前往 <a href="https://www.portfolio-performance.info">Portfolio Performance 下载页面</a>，下载适合你系统架构的 GZIP 压缩包（64 位用 <code>x86_64</code>，ARM64 用 <code>aarch64</code>）。</li>
-<li>把下载的 GZIP 压缩包解压到合适的位置，例如 <code>/opt/portfolio-performance</code>。你可以在终端中完成：
+<li>把下载的 GZIP 压缩包解压到合适的位置，例如 <code>/opt</code>。压缩包内包含 <code>portfolio</code> 文件夹，因此解压后 Portfolio Performance 位于 <code>/opt/portfolio</code>。你可以在终端中完成：
     <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sudo<span class="w"> </span>tar<span class="w"> </span>-xzf<span class="w"> </span>PortfolioPerformance-*.tar.gz<span class="w"> </span>-C<span class="w"> </span>/opt/
 </code></pre></div>
     （将 <code>PortfolioPerformance-*.tar.gz</code> 替换为实际文件名。）</li>
-<li>要运行 Portfolio Performance，请在终端中进入解压后的目录，执行主应用程序文件（通常是一个名为 <code>PortfolioPerformance</code> 或类似名称的 shell 脚本）。你可能想创建一个桌面快捷方式以便访问。</li>
+<li>要运行 Portfolio Performance，请在终端中进入解压后的目录，执行主应用程序文件（通常是一个名为 <code>PortfolioPerformance</code> 或类似名称的 shell 脚本）。如需从应用程序菜单启动 Portfolio Performance，请按下方说明创建一个桌面入口（Desktop Entry）。</li>
 </ol>
+<p><strong>创建桌面入口（手动安装）：</strong></p>
+<p>仅解压压缩包不会让 Portfolio Performance 出现在桌面环境的应用程序菜单中。为此，需要创建一个桌面入口文件：</p>
+<ol>
+<li>创建文件 <code>~/.local/share/applications/info.portfolio_performance.PortfolioPerformance.desktop</code>，并填入以下内容。如果你将压缩包解压到了其他位置，请相应调整 <code>Exec</code> 和 <code>Icon</code> 的路径。
+    <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="k">[Desktop Entry]</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="na">Type</span><span class="o">=</span><span class="s">Application</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="na">Name</span><span class="o">=</span><span class="s">Portfolio Performance</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="na">Comment</span><span class="o">=</span><span class="s">Calculate the overall performance of an investment portfolio</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="na">Exec</span><span class="o">=</span><span class="s">/opt/portfolio/PortfolioPerformance %f</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="na">Icon</span><span class="o">=</span><span class="s">/opt/portfolio/icon.xpm</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="na">Terminal</span><span class="o">=</span><span class="s">false</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="na">Categories</span><span class="o">=</span><span class="s">Office</span><span class="c1">;Finance;</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="na">StartupWMClass</span><span class="o">=</span><span class="s">Portfolio Performance</span>
+</code></pre></div></li>
+<li>注销并重新登录。此后，Portfolio Performance 便会出现在应用程序菜单中。</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">任务栏图标</p>
+<p><code>StartupWMClass=Portfolio Performance</code> 这一行用于告知桌面环境哪个窗口对应此桌面入口。如果没有这一行，某些桌面环境（例如 Linux Mint 的 Cinnamon）在任务栏中可能不显示图标，或仅显示默认通用图标。</p>
+</div>
 <h2 id="github">GitHub</h2>
 <p>Portfolio Performance 的安装文件在作者的 <a href="https://github.com/portfolio-performance/portfolio/releases">GitHub 仓库</a>中也提供。如果你需要下载应用程序的某个较早版本，这会很有用。只需点击左侧的所需版本号即可访问下载链接。</p>
 <p>如果你有意参与 Portfolio Performance 的开发，可在<a href="https://github.com/portfolio-performance/portfolio/blob/master/CONTRIBUTING.md#project-setup">贡献规则</a>中找到如何编辑与编译源代码的说明。</p>
@@ -4902,7 +4922,7 @@
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月16日 13:04:17 CET">2026年12月16日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月17日 13:58:31 CET">2026年12月17日</span>
   </span>
 
     
