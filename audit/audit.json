@@ -148,6 +148,728 @@
     "en": 0,
     "zh": 0
   },
+  "unusedImages": {
+    "de": [
+      {
+        "path": "docs/de/concepts/performance/images/info-irr-example-transactions.png",
+        "folder": "docs/de/concepts/performance/images",
+        "file": "info-irr-example-transactions.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/de/how-to/images/account_list.png",
+        "folder": "docs/de/how-to/images",
+        "file": "account_list.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/de/how-to/images/account_list_context_menu.png",
+        "folder": "docs/de/how-to/images",
+        "file": "account_list_context_menu.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/de/how-to/images/manage_attributes.png",
+        "folder": "docs/de/how-to/images",
+        "file": "manage_attributes.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/de/reference/file/import/images/mnu-file-import-reload-quotes.png",
+        "folder": "docs/de/reference/file/import/images",
+        "file": "mnu-file-import-reload-quotes.png",
+        "activeInFolder": true
+      }
+    ],
+    "en": [
+      {
+        "path": "docs/en/concepts/images/historical-quotes-json.png",
+        "folder": "docs/en/concepts/images",
+        "file": "historical-quotes-json.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/images/purchase-value-all-transaction-buy-sell.png",
+        "folder": "docs/en/concepts/images",
+        "file": "purchase-value-all-transaction-buy-sell.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/images/purchase-value-all-transactions-buy-only.png",
+        "folder": "docs/en/concepts/images",
+        "file": "purchase-value-all-transactions-buy-only.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/images/reporting-period-list.png",
+        "folder": "docs/en/concepts/images",
+        "file": "reporting-period-list.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/TTWROR-example-simplifying.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "TTWROR-example-simplifying.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/TTWROR-manual-calculation-demo-3.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "TTWROR-manual-calculation-demo-3.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/TTWROR-manual-calculation.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "TTWROR-manual-calculation.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/TTWROR-manual-calculation.svg",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "TTWROR-manual-calculation.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-irr-calculations.svg",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-irr-calculations.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-irr-caluclation-trades.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-irr-caluclation-trades.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-irr-example-demo-portfolio.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-irr-example-demo-portfolio.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-irr-example-share-1.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-irr-example-share-1.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-irr-example-share-2.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-irr-example-share-2.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-irr-example-transactions.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-irr-example-transactions.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-irr-future-present-value.svg",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-irr-future-present-value.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-ttwor-securities-account.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-ttwor-securities-account.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-ttwror-example-visualisation.svg",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-ttwror-example-visualisation.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-ttwror-export-data-from-pp.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-ttwror-export-data-from-pp.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-ttwror-manual-calculation.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-ttwror-manual-calculation.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/concepts/performance/images/info-ttwror-securities-calculation-share-1-3yrs.png",
+        "folder": "docs/en/concepts/performance/images",
+        "file": "info-ttwror-securities-calculation-share-1-3yrs.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/getting-started/images/adding-securities-additional-attributes.png",
+        "folder": "docs/en/getting-started/images",
+        "file": "adding-securities-additional-attributes.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/getting-started/images/adding-securities-calendar-preferences.png",
+        "folder": "docs/en/getting-started/images",
+        "file": "adding-securities-calendar-preferences.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/getting-started/images/adding-securities-historical-quotes.png",
+        "folder": "docs/en/getting-started/images",
+        "file": "adding-securities-historical-quotes.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/getting-started/images/adding-securities-latest-quote.png",
+        "folder": "docs/en/getting-started/images",
+        "file": "adding-securities-latest-quote.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/getting-started/images/adding-securities-taxonomies.png",
+        "folder": "docs/en/getting-started/images",
+        "file": "adding-securities-taxonomies.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/getting-started/images/create-portfolio-currencies.png",
+        "folder": "docs/en/getting-started/images",
+        "file": "create-portfolio-currencies.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/getting-started/images/manage-portfolio-buy-note-pdf.png",
+        "folder": "docs/en/getting-started/images",
+        "file": "manage-portfolio-buy-note-pdf.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/built-in-login-needed.png",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "built-in-login-needed.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/built-in-response-after-registration.png",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "built-in-response-after-registration.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/portfolio-report-created-security.svg",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "portfolio-report-created-security.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/portfolio-report-drag-drop.png",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "portfolio-report-drag-drop.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/portfolio-report-drag-drop.svg",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "portfolio-report-drag-drop.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/portfolio-report-search-result.png",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "portfolio-report-search-result.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/portfolio-report-website.png",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "portfolio-report-website.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/yahoo-finance-webpage-DTE.png",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "yahoo-finance-webpage-DTE.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/downloading-historical-prices/images/yahoo-finance-webpage.png",
+        "folder": "docs/en/how-to/downloading-historical-prices/images",
+        "file": "yahoo-finance-webpage.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/import-CSV-dialog.png",
+        "folder": "docs/en/how-to/images",
+        "file": "import-CSV-dialog.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/import-buy-transaction-simplified.png",
+        "folder": "docs/en/how-to/images",
+        "file": "import-buy-transaction-simplified.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/import-buy-transaction.png",
+        "folder": "docs/en/how-to/images",
+        "file": "import-buy-transaction.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/import-dividend-csv-table.png",
+        "folder": "docs/en/how-to/images",
+        "file": "import-dividend-csv-table.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/import-dividend-transaction.png",
+        "folder": "docs/en/how-to/images",
+        "file": "import-dividend-transaction.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/import-required-optional-fields.png",
+        "folder": "docs/en/how-to/images",
+        "file": "import-required-optional-fields.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/import-types.png",
+        "folder": "docs/en/how-to/images",
+        "file": "import-types.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/quote-feed.png",
+        "folder": "docs/en/how-to/images",
+        "file": "quote-feed.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/split-stock-amazon-adjusted-PP.png",
+        "folder": "docs/en/how-to/images",
+        "file": "split-stock-amazon-adjusted-PP.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/split-stock-amazon-adjusted-XETRA.png",
+        "folder": "docs/en/how-to/images",
+        "file": "split-stock-amazon-adjusted-XETRA.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/split-stock-amazon-unadjusted-PP.png",
+        "folder": "docs/en/how-to/images",
+        "file": "split-stock-amazon-unadjusted-PP.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/split-stock-event-details.png",
+        "folder": "docs/en/how-to/images",
+        "file": "split-stock-event-details.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/split-stock-prosus-unadjusted.png",
+        "folder": "docs/en/how-to/images",
+        "file": "split-stock-prosus-unadjusted.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/split-stock-prosus-wizard-step-1.png",
+        "folder": "docs/en/how-to/images",
+        "file": "split-stock-prosus-wizard-step-1.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/split-stock-prosus-wizard-step-2.png",
+        "folder": "docs/en/how-to/images",
+        "file": "split-stock-prosus-wizard-step-2.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/how-to/images/split-stock-prosus-wizard-step-3.png",
+        "folder": "docs/en/how-to/images",
+        "file": "split-stock-prosus-wizard-step-3.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/dashboard-mobile-app.png",
+        "folder": "docs/en/images",
+        "file": "dashboard-mobile-app.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/dashboard-yearly-overview.png",
+        "folder": "docs/en/images",
+        "file": "dashboard-yearly-overview.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/dashboard-yearly-overview.svg",
+        "folder": "docs/en/images",
+        "file": "dashboard-yearly-overview.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/hero-landing-page.svg",
+        "folder": "docs/en/images",
+        "file": "hero-landing-page.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/info-irr-calculations.svg",
+        "folder": "docs/en/images",
+        "file": "info-irr-calculations.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/info-irr-example-excel.png",
+        "folder": "docs/en/images",
+        "file": "info-irr-example-excel.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/info-irr-example-performance-reporting-period.png",
+        "folder": "docs/en/images",
+        "file": "info-irr-example-performance-reporting-period.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/info-irr-example-security.png",
+        "folder": "docs/en/images",
+        "file": "info-irr-example-security.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/info-irr-example-share-1.png",
+        "folder": "docs/en/images",
+        "file": "info-irr-example-share-1.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/info-irr-example-share-2.png",
+        "folder": "docs/en/images",
+        "file": "info-irr-example-share-2.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/info-irr-example-transactions.png",
+        "folder": "docs/en/images",
+        "file": "info-irr-example-transactions.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/landing-page.svg",
+        "folder": "docs/en/images",
+        "file": "landing-page.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/landing-page2.svg",
+        "folder": "docs/en/images",
+        "file": "landing-page2.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/mnu-transaction-buy-share-adobe.png",
+        "folder": "docs/en/images",
+        "file": "mnu-transaction-buy-share-adobe.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/mnu-transaction-buy.svg",
+        "folder": "docs/en/images",
+        "file": "mnu-transaction-buy.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/mnu-view-reports-performance-irr-example-period-1y.png",
+        "folder": "docs/en/images",
+        "file": "mnu-view-reports-performance-irr-example-period-1y.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/mnu-view-reports-performance-irr-example-period-2y.png",
+        "folder": "docs/en/images",
+        "file": "mnu-view-reports-performance-irr-example-period-2y.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/mnu-view-reports-performance-irr-example-period-3y.png",
+        "folder": "docs/en/images",
+        "file": "mnu-view-reports-performance-irr-example-period-3y.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/mnu-view-reports-securities-irr-example-period-1y.png",
+        "folder": "docs/en/images",
+        "file": "mnu-view-reports-securities-irr-example-period-1y.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/mnu-view-reports-securities-irr-example-period-2y.png",
+        "folder": "docs/en/images",
+        "file": "mnu-view-reports-securities-irr-example-period-2y.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/mnu-view-reports-securities-irr-example-period-3y.png",
+        "folder": "docs/en/images",
+        "file": "mnu-view-reports-securities-irr-example-period-3y.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/sb-accounts-securities-accounts-bottom-transactions.png",
+        "folder": "docs/en/images",
+        "file": "sb-accounts-securities-accounts-bottom-transactions.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/sb-all-transactions.png",
+        "folder": "docs/en/images",
+        "file": "sb-all-transactions.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/images/system-overview.svg",
+        "folder": "docs/en/images",
+        "file": "system-overview.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/images/currency-different-base-currencies.svg",
+        "folder": "docs/en/reference/file/images",
+        "file": "currency-different-base-currencies.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/images/currency-picker.png",
+        "folder": "docs/en/reference/file/images",
+        "file": "currency-picker.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/import-types.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "import-types.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-account-transactions-content-csv-file.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-account-transactions-content-csv-file.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-account-transactions-step-3.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-account-transactions-step-3.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-pdf-debug-extract.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-pdf-debug-extract.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-pdf-error.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-pdf-error.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-portfolio-account-transactions-dividend-step-1.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-portfolio-account-transactions-dividend-step-1.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-portfolio-account-transactions-result.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-portfolio-account-transactions-result.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-reload-quotes.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-reload-quotes.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-securities-step-2 copy.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-securities-step-2 copy.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/file/import/images/mnu-file-import-step-2-template.png",
+        "folder": "docs/en/reference/file/import/images",
+        "file": "mnu-file-import-step-2-template.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/help/images/error-opening-file.png",
+        "folder": "docs/en/reference/help/images",
+        "file": "error-opening-file.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/transaction/images/security-transfer-performance.png",
+        "folder": "docs/en/reference/transaction/images",
+        "file": "security-transfer-performance.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/accounts/images/sb-accounts-securities-accounts-transactions-table.png",
+        "folder": "docs/en/reference/view/accounts/images",
+        "file": "sb-accounts-securities-accounts-transactions-table.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/benchmark.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "benchmark.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/export-csv.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "export-csv.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/payments-dividend-quarter.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "payments-dividend-quarter.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/performance-MDD.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "performance-MDD.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/performance-chart-quarter-2-detail.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "performance-chart-quarter-2-detail.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/performance-chart-quarterly.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "performance-chart-quarterly.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/performance-dashboard-new-widget.svg",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "performance-dashboard-new-widget.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/simplified-example-1.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "simplified-example-1.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/simplified-example-2.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "simplified-example-2.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/performance/images/trades-overview.png",
+        "folder": "docs/en/reference/view/reports/performance/images",
+        "file": "trades-overview.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/statement/images/sb-reports-chart.png",
+        "folder": "docs/en/reference/view/reports/statement/images",
+        "file": "sb-reports-chart.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/statement/images/sb-reports-holdings.png",
+        "folder": "docs/en/reference/view/reports/statement/images",
+        "file": "sb-reports-holdings.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/statement/images/sb-reports-performance.png",
+        "folder": "docs/en/reference/view/reports/statement/images",
+        "file": "sb-reports-performance.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/reports/statement/images/sb-reports-statement.png",
+        "folder": "docs/en/reference/view/reports/statement/images",
+        "file": "sb-reports-statement.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/securities/images/mnu-all-securities.png",
+        "folder": "docs/en/reference/view/securities/images",
+        "file": "mnu-all-securities.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/securities/images/split-stock-prosus-unadjusted-PP.png",
+        "folder": "docs/en/reference/view/securities/images",
+        "file": "split-stock-prosus-unadjusted-PP.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/taxonomies/images/taxonomies-new-step-2.png",
+        "folder": "docs/en/reference/view/taxonomies/images",
+        "file": "taxonomies-new-step-2.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/taxonomies/images/taxonomies-new.png",
+        "folder": "docs/en/reference/view/taxonomies/images",
+        "file": "taxonomies-new.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/en/reference/view/taxonomies/images/taxonomies-rename.png",
+        "folder": "docs/en/reference/view/taxonomies/images",
+        "file": "taxonomies-rename.png",
+        "activeInFolder": true
+      }
+    ],
+    "zh": [
+      {
+        "path": "docs/zh/concepts/performance/images/info-irr-example-transactions.png",
+        "folder": "docs/zh/concepts/performance/images",
+        "file": "info-irr-example-transactions.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/zh/reference/file/images/currency-different-base-currencies.svg",
+        "folder": "docs/zh/reference/file/images",
+        "file": "currency-different-base-currencies.svg",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/zh/reference/file/images/currency-picker.png",
+        "folder": "docs/zh/reference/file/images",
+        "file": "currency-picker.png",
+        "activeInFolder": true
+      },
+      {
+        "path": "docs/zh/reference/file/import/images/mnu-file-import-reload-quotes.png",
+        "folder": "docs/zh/reference/file/import/images",
+        "file": "mnu-file-import-reload-quotes.png",
+        "activeInFolder": true
+      }
+    ]
+  },
   "tree": {
     "about": {
       "id": "about",
