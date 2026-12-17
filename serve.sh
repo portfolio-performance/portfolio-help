@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# serve.sh [en|de|de-v2]   -- Standard: en
+# serve.sh [en|de|zh]   -- Standard: en
 VARIANT="${1:-en}"
 
 # Activate venv if it exists
