@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Documentation Migration Dashboard</title>
+  <title>Portfolio Performance Manual Dashboard</title>
   <style>
     :root {
       --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #64748b;
@@ -65,11 +65,7 @@
         <select id="refLangSelect" style="border-color: var(--primary); font-weight: 600;">
           <option value="all">Reference: All Languages (Union)</option>
         </select>
-        <label class="file-btn" id="filePickerLabel" style="display:none;">
-          Load audit.json
-          <input type="file" id="fileInput" accept=".json" style="display:none;" />
-        </label>
-      </div>
+        </div>
 
     </header>
 
@@ -385,7 +381,7 @@
         refSelect.appendChild(opt);
       });
 
-            const qTarget = document.getElementById("qualityTargetSelect");
+      const qTarget = document.getElementById("qualityTargetSelect");
       const tFilter = document.getElementById("targetLangFilter");
       qTarget.innerHTML = "";
       tFilter.innerHTML = `<option value="all">Target: All Languages</option>`;
@@ -440,6 +436,7 @@
       renderTree(langs, scopedPages, refLang);
       renderExclusive(langs, allPages);
       setupPagesTable(langs, allPages, refLang);
+      renderUnusedImagesSection(data);
     }
 
     function renderOverview(langs, scopedPages, allPages, refLang) {
@@ -492,24 +489,57 @@
       { key: "link_count", label: "Internal Link Parity", tip: "Compares internal link count and shows missing target links in diff." },
       { key: "code_tables", label: "Code & Tables", tip: "Checks whether code blocks (```) and tables exist in equal counts." },
       { key: "admonitions", label: "Admonitions", tip: "Checks count and 4-space indentation of admonition boxes (!!!)." },
-      { key: "text_length", label: "Text Length & TODOs", tip: "Warns on significantly different sentence counts or unfinished TODO/WIP markers." }
+      { key: "text_length", label: "Text Length & TODOs", tip: "Warns on significantly different sentence counts or unfinished TODO/WIP markers." },
+      { key: "unused_images", label: "Unused Images", tip: "Lists image files inside docs/<lang>/**/images/ that are not referenced anywhere." },
     ];
 
     function renderQualityOverview(scopedPages, refLang) {
       const grid = document.getElementById("qualityOverviewGrid");
       const targetLang = document.getElementById("qualityTargetSelect").value;
       grid.innerHTML = "";
-      grid.style.gridTemplateColumns = "repeat(5, minmax(180px, 1fr))";
+      grid.style.gridTemplateColumns = "repeat(auto-fit, minmax(195px, 1fr))";
+
+      const langs = currentAuditData?.languages || [];
+      const unusedMap = currentAuditData?.unusedImages || {};
+      const totalUnused = langs.reduce((sum, l) => sum + (unusedMap[l]?.length || 0), 0);
+      const breakdown = langs.map(l => `${l.toUpperCase()}: ${unusedMap[l]?.length || 0}`).join(" · ");
+
+      const uCard = document.createElement("div");
+      uCard.className = "card";
+      uCard.style.cursor = "pointer";
+      uCard.title = "Cross-language check: images inside docs/<lang>/**/images/ not referenced anywhere.\n\n(Click to filter the table below by Unused Images)";
+      uCard.innerHTML = `<div class="label" style="display:flex;justify-content:space-between;align-items:center;">
+          <span>Unused Images</span>
+          <span style="font-size:0.9rem;color:var(--primary);">ⓘ</span>
+        </div>
+        <div class="value" style="color:${totalUnused === 0 ? "var(--green)" : "var(--amber)"}">${totalUnused}</div>
+        <div class="sub">${breakdown || "No unused images"}</div>`;
+      uCard.onclick = () => {
+        document.getElementById("targetLangFilter").value = "all";
+        document.getElementById("statusFilter").value = "all";
+        document.getElementById("contentFilter").value = "quality_warnings";
+        document.querySelectorAll(".cat-checkbox").forEach(cb => {
+          cb.checked = (cb.value === "unused_images");
+        });
+        document.getElementById("categoryCheckboxBar").dispatchEvent(new Event("change"));
+        document.getElementById("pagesTableContainer").scrollIntoView({ behavior: "smooth" });
+      };
 
       if (!targetLang || targetLang === refLang) {
-        grid.innerHTML = `<div class="card" style="grid-column: 1 / -1;"><div class="sub">Please select a target language that differs from the reference language.</div></div>`;
+        const msg = document.createElement("div");
+        msg.className = "card";
+        msg.style.gridColumn = "1 / -2";
+        msg.innerHTML = `<div class="sub">Please select a target language that differs from the reference language.</div>`;
+        grid.appendChild(msg);
+        grid.appendChild(uCard);
         return;
       }
 
-      const comparable = scopedPages.filter(p => p.contentStatus?.[targetLang] === "CONTENT");
-      const total = comparable.length;
+        const comparable = scopedPages.filter(p => p.contentStatus?.[targetLang] === "CONTENT");
+        const total = comparable.length;
 
-      QUALITY_CHECKS.forEach(cat => {
+        QUALITY_CHECKS.forEach(cat => {
+          if (cat.key === "unused_images") return;
         const failed = comparable.filter(p =>
           getQualityIssues(p, targetLang, refLang).some(i => i.cat === cat.key)
         ).length;
@@ -539,9 +569,9 @@
           document.getElementById("categoryCheckboxBar").dispatchEvent(new Event("change"));
           document.getElementById("pagesTableContainer").scrollIntoView({ behavior: "smooth" });
         };
-
         grid.appendChild(c);
       });
+      grid.appendChild(uCard);
     }
 
     function renderSectionCoverage(langs, scopedPages, refLang) {
@@ -693,6 +723,7 @@
       const cbBar = document.getElementById("categoryCheckboxBar");
       const cbList = document.getElementById("categoryCheckboxesList");
       let lastFilteredPages = [];
+      let lastFilteredUnused = [];
 
       if (!cbList.children.length) {
         QUALITY_CHECKS.forEach(c => {
@@ -812,6 +843,26 @@
 
           return [titleBox, folderBox, langCol];
         });
+          const unusedMap = currentAuditData?.unusedImages || {};
+          const showUnused = selectedCats.has("unused_images") && f === "all" && (cf === "all" || cf === "quality_warnings");
+          const filteredUnused = [];
+          if (showUnused) {
+            activeLangs.forEach(l => {
+              (unusedMap[l] || []).forEach(item => {
+                if (q && !item.file.toLowerCase().includes(q) && !item.path.toLowerCase().includes(q) && !"unused image".includes(q)) return;
+                filteredUnused.push({ lang: l, ...item });
+                const titleBox = document.createElement("div");
+                titleBox.innerHTML = `<strong>${item.file}</strong><br><span style="color:var(--muted);font-size:0.8rem;">Unused Image</span>`;
+                const folderBox = document.createElement("code");
+                folderBox.style.fontSize = "0.82rem";
+                folderBox.textContent = item.folder;
+                const langCol = document.createElement("div");
+                langCol.appendChild(makeBadge(`${l.toUpperCase()}: Unused Image ⚠`, "badge-title"));
+                langCol.appendChild(makeBadge(item.activeInFolder ? "Active images in folder" : "Entire folder unused", item.activeInFolder ? "badge-all" : "badge-exclusive"));
+                rows.push([titleBox, folderBox, langCol]);
+              });
+            });
+          }
 
         container.appendChild(buildDomTable(["Page ID", "Folder Path", "Languages & Quality"], rows));
         lastFilteredPages = filtered;
@@ -827,6 +878,14 @@
           ...exportLangs.map(l => `${l.toUpperCase()} Path`)
         ];
         const escapeCsv = (val) => `"${String(val ?? "").replace(/"/g, '""')}"`;
+        const unusedCsvRows = lastFilteredUnused.map(item => [
+          `unused-image:${item.file}`,
+          item.file,
+          item.folder,
+          ...exportLangs.map(l => l === item.lang ? "UNUSED_IMAGE" : ""),
+          ...exportLangs.map(l => l === item.lang ? `Unused Image (${item.activeInFolder ? "Active images in folder" : "Entire folder unused"})` : ""),
+          ...exportLangs.map(l => l === item.lang ? item.path : "")
+        ].map(escapeCsv).join(";"));
         const csvLines = [
           headers.map(escapeCsv).join(";"),
           ...lastFilteredPages.map(p => {
@@ -857,18 +916,10 @@
       cbBar.onchange = render;
       render();
     }
-    async function init() {
-      const statusEl = document.getElementById("statusText");
-      const fileLabel = document.getElementById("filePickerLabel");
-      document.getElementById("fileInput").onchange = (e) => {
-        const file = e.target.files[0];
-        if (!file) return;
-        const r = new FileReader();
-        r.onload = (ev) => renderAll(JSON.parse(ev.target.result));
-        r.readAsText(file);
-      };
 
-      const loadJson = async (preserveState = false) => {
+    async function init() {
+        const statusEl = document.getElementById("statusText");
+        const loadJson = async (preserveState = false) => {
         const btn = document.getElementById("reloadJsonBtn");
         const scrollY = window.scrollY;
         const prevRef = document.getElementById("refLangSelect").value;
@@ -909,8 +960,6 @@
           }
         } catch (err) {
           if (btn) btn.textContent = "↻ Reload JSON";
-          fileLabel.style.display = "inline-block";
-          statusEl.textContent = "Click 'Load audit.json' top right or run: python3 -m http.server";
         }
       };
 
