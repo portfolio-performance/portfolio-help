@@ -15,6 +15,7 @@ In the moving average method, all shares are assigned the same average purchase 
 	**FIFO** is typically used in Germany 🇩🇪.  
 	**Moving average** is typically used in Austria 🇦🇹 ([*GLD-Preis: gleitender Durchschnittspreis*](https://de.wikipedia.org/wiki/Gleitender_Durchschnittspreis)), Canada 🇨🇦 ([*ACB: Adjusted Cost Base*](https://www.adjustedcostbase.ca/blog/how-to-calculate-adjusted-cost-base-acb-and-capital-gains/)), France 🇫🇷 ([*CUMP: Coût Unitaire Moyen Pondéré*](https://bofip.impots.gouv.fr/bofip/3619-PGP.html/identifiant%3DBOI-RPPM-PVBMI-20-10-20-40-20191220)).
 
+For Canadian tax reporting, calculate a single adjusted cost base (ACB) for identical properties held by the same taxpayer across non-registered accounts. For example, suppose the taxpayer buys 100 units of an ETF at CAD 10 per unit through one brokerage and 100 units of the same ETF at CAD 14 per unit through another, with no fees. The pooled ACB is CAD 12 per unit. A sale of 50 units through either brokerage uses CAD 600 of ACB. The remaining 150 units still have an ACB of CAD 12 per unit, for a total of CAD 1,800. See the [CRA guidance on identical properties](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/special-rules-other-transactions.html).
 
 ### Example 1:
 
