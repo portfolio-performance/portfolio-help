@@ -1,123 +1,55 @@
-# Übersetzungsanweisungen für das Portfolio-Help Manual
+# Deutsche Texte im Handbuch
 
-## Allgemeine Informationen
+Schön, dass du am deutschen Handbuch mitschreibst! Hier steht, worauf wir uns geeinigt haben, damit sich die Seiten wie aus einem Guss lesen. Das gilt für alle Seiten unter `docs/de/`.
 
-Dieses Dokument enthält Richtlinien für die Übersetzung des Portfolio-Help Manuals von Englisch ins Deutsche.
+## Ansprache und Stil
 
-## Zielgruppe
+Wir duzen unsere Leser, und „du“ und „dein“ schreiben wir klein. Manche älteren Seiten siezen noch. Wenn du so eine Seite ohnehin bearbeitest, stell sie am besten gleich ganz um, sonst wechselt die Anrede mitten im Text.
 
-- Entwickler
-- Technische Dokumentationen
-- Benutzer von Portfolio-Help
+Du musst nicht Wort für Wort übersetzen. Wichtig ist, dass der Inhalt stimmt und sich gut liest. Abschnitte und Beispiele sollten aber zur englischen Seite passen, damit wir beide Sprachen gemeinsam pflegen können.
 
-## Übersetzungsrichtlinien
+## Begriffe
 
-### 1. Sprachliche Konventionen
+Wenn du ein Menü, einen Button oder eine Spalte erwähnst, nimm die Beschriftung aus der deutschen Oberfläche und setze sie in Backticks (das Zeichen `` ` ``), zum Beispiel `Ansicht > Berichte > Performance`. So finden die Leser im Programm wieder, was sie gerade gelesen haben.
 
-#### Fachbegriffe
-- Behalte technische Begriffe in englischer Form bei, wenn keine etablierte deutsche Übersetzung existiert
-- Erstelle eine Glossar-Datei für häufig verwendete Begriffe
-- Beispiele: "repository", "branch", "commit", "deployment"
-- **Portfolio Performance** → *Portfolio Performance* (beibehalten)
-- **IRR** → *Irr* (Internal Rate of Return) oder auch Interner Zinsfuß (IZF)
-- **TTWROR** → *TTWROR* (Time-Weighted Rate of Return)
-- **MVB** → *MVB* (Market Value Beginning) bedeuted auf Deutsch Marktwert zu Periodenbeginn
-- **MVE** → *MVE* (Market Value End) bedeutet auf Deutsch Marktwert zum Periodenende
-- **Cash flow** → *Cashflow*
-- **Transaction** → *Transaktion*
-- **Security** → *Wertpapier* oder *Aktie* muss im Kontext entschieden werden.
-
-- **Security Account** → *Depot*
-
-- **Cash Account** → Konto oder Verrechnungskonto muss im Kontext entschieden werden.
-
-#### Grammatik und Stil
-- Verwende aktive Sprache aber halte dich im Grundsatz an den Stiel aus dem Englischen Text
-- Halte Sätze kurz und prägnant
-- Verwende passende Formulierungen für technische Dokumentation
-
-### 2. Formatierung
-
-#### Markdown-Elemente
-- Behalte alle Markdown-Formatierungen bei
-- Übersetze nur den Textinhalt, nicht die Formatierung
-- Beachte die korrekte Verwendung von Headings (#, ##, ###)
-- Achte auf korrekte Listen und Aufzählungen
-- Links zu Bilder aus dem Englsichen Original bleiebn voerst auch auf Englisch. Diese zu verlinken ist fürs erste OK.
-
-#### Code-Blöcke
-- Übersetze keine Code-Blöcke
-- Kommentare in Code-Blöcken können übersetzt werden, wenn sinnvoll
-- Variablen- und Funktionsnamen bleiben unverändert
-
-### 3. Stilistische Richtlinien
-
-#### Klarheit
-- Verwende klare und prägnante Sprache
-- Vermeide unnötige Wiederholungen
-- Halte die Lesbarkeit hoch
-
-#### Konsistenz
-- Verwende konsistente Terminologie
-- Erstelle eine Glossar-Datei für wichtige Begriffe
-- Beachte die Namensgebung (z.B. "Portfolio-Help", "Dokumentation")
-
-### 4. Spezielle Anweisungen
-
-#### Bilder und Dateinamen
-- Bilder werden nicht übersetzt
-- Dateinamen und Pfade bleiben unverändert
-- Links zu externen Ressourcen werden nicht übersetzt
-
-#### Beispiele
-- Beispiele sollten übersetzt werden, wenn sie verständlich sind
-- Bei technischen Beispielen: Verwende den gleichen Code-Formatierungsstil
-
-### 5. Qualitätssicherung
-
-#### Prüfungen vor der Übersetzung
-- Überprüfe die englische Version auf Vollständigkeit
-- Stelle sicher, dass alle Links funktionieren
-- Prüfe die Formatierung
-
-#### Nach der Übersetzung
-- Überprüfe die Übersetzung auf Konsistenz
-- Prüfe, ob alle Markdown-Formatierungen erhalten geblieben sind
-- Teste die Lesbarkeit in der Zielsprache
-
-### 6. Glossar
+Diese Begriffe kommen oft vor:
 
 | Englisch | Deutsch |
-|----------|---------|
-| Repository | Repository |
-| Branch | Zweig |
-| Commit | Commit |
-| Deployment | Bereitstellung |
-| Documentation | Dokumentation |
-| Configuration | Konfiguration |
+|---|---|
+| Security | Wertpapier oder Aktie, je nach Zusammenhang |
+| Securities Account | Depot |
+| Cash Account | Konto oder Verrechnungskonto, je nach Zusammenhang |
+| Reference Account | Referenzkonto |
+| Transaction | Buchung oder Transaktion |
+| Reporting Period | Berichtszeitraum |
+| Market Value | Marktwert |
+| Cash flow | Cashflow |
 
-### 7. Wichtige Hinweise
+„Transaction“ ist ein Sonderfall: Das Programm sagt „Buchung“, im Handbuch steht meistens „Transaktion“. Bleib einfach bei dem Wort, das auf der Seite schon verwendet wird.
 
-1. **Konsistenz ist wichtig**: Verwende dieselben Begriffe in der gesamten Dokumentation
-2. **Technische Genauigkeit**: Achte auf technische Korrektheit
-3. **Lesbarkeit**: Die Übersetzung sollte flüssig und verständlich sein
-4. **Formatierung**: Behalte die ursprüngliche Formatierung bei
+Bei „Security“ passt meistens „Wertpapier“. Geht es wirklich um eine Aktie, schreib „Aktie“.
 
-## Kontakt für Fragen
+Die Abkürzungen aus den Formeln lassen wir stehen, weil sie im ganzen Handbuch so vorkommen:
 
-Für Fragen zur Übersetzung wende dich an:
-- [Sn1kk3r5]
-- [https://forum.portfolio-performance.info/]
+| Abkürzung | Bedeutung |
+|---|---|
+| MVB | Market Value Beginning, der Marktwert zu Beginn des Berichtszeitraums. Im Programm steht `Anfangswert`. |
+| MVE | Market Value End, der Marktwert am Ende des Berichtszeitraums. Im Programm steht `Endwert`. |
+| IRR | Internal Rate of Return, der interne Zinsfuß. Im Programm steht `IZF`. |
+| TTWROR | True Time-Weighted Rate of Return, die zeitgewichtete Rendite. |
 
-## Versionshistorie
+Der Name Portfolio Performance wird nicht übersetzt. Auch Fachbegriffe ohne gängige deutsche Übersetzung lassen wir auf Englisch, zum Beispiel Repository, Branch oder Commit.
 
-- Version 1.0 (2024): Erste Version
-```
+## Aufbau, Bilder und Links
 
-### 4. Datei speichern und commiten
+Überschriften, Listen und Tabellen sind am besten so aufgebaut wie auf der englischen Seite. Codeblöcke bleiben, wie sie sind. Nur Kommentare darin kannst du übersetzen, wenn es beim Verstehen hilft.
 
-```bash
-# Speichere die Datei
-git add TRANSLATION_GUIDELINES.md
-git commit -m "Add translation guidelines for documentation"
-git push origin main
+Ein Screenshot der deutschen Oberfläche ist am schönsten. Hast du gerade keinen, kannst du erst einmal das englische Bild verlinken. Die Bildunterschrift beginnt auf deutschen Seiten mit `Abbildung:` statt mit `Figure:`, sonst wird sie nicht als Bildunterschrift erkannt.
+
+Datei- und Ordnernamen sind in allen Sprachen gleich und werden nicht übersetzt. Links innerhalb des Handbuchs führen auf die deutsche Seite, Links nach außen bleiben unverändert.
+
+Lies die fertige Seite zum Schluss noch einmal in Ruhe durch. Dabei fallen holprige Sätze und kaputte Formatierungen am ehesten auf.
+
+## Fragen?
+
+Melde dich bei [Sn1kk3r5](https://github.com/Sn1kk3r5) oder im [Forum](https://forum.portfolio-performance.info/).
