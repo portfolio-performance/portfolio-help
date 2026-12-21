@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# serve.sh [en|de|de-v2]   -- Standard: en
+# serve.sh [en|de|zh]   -- Standard: en
 VARIANT="${1:-en}"
 
 # Activate venv if it exists
@@ -22,7 +22,7 @@ fi
 # Check if mkdocs is installed
 if ! command -v mkdocs >/dev/null 2>&1; then
     echo "mkdocs not found in the virtual environment."
-    echo "Install it with: pip install mkdocs mkdocs-material"
+    echo "Install it with: pip install -r requirements.txt"
     exit 1
 fi
 
