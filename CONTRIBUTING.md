@@ -6,14 +6,15 @@
 - [Setup](#setup)
     - [Source files of the Portfolio Performance Manual](#source-files-of-the-portfolio-performance-manual)
     - [MkDocs & Material for MkDocs](#mkdocs--material-for-mkdocs)
-    - [Plugin](#plugins)
+    - [Plugins](#plugins)
     - [Version control](#version-control)
-    - [Contributing rules](#contributing-rules)
 - [Style guide](#style-guide)
     - [Navigation](#navigation)
-    - [Images and videos](images-and-videos)
+    - [Spelling and Grammar](#spelling-and-grammar)
+    - [Images and videos](#images-and-videos)
     - [Figure captions](#figure-captions)
     - [Formulas or mathematical symbols](#formulas-or-mathematical-symbols)
+- [Translations](#translations)
 
 ## Setup
 
@@ -63,21 +64,21 @@ The Markdown source files of the manual can be retrieved from [https://github.co
 
 At present, the manual is available in three languages: English (en), German (de) and Chinese (zh). All documentation pages should be stored within these directories; including images and assets (e.g. demo-portfolio.xml). Each language is a separate version and contributors translate the content manually.
 
-Use your favourite (Markdown) text editor to make corrections to the (local) source files. Upon finishing, create a Pull Request to the maintainer of the Portfolio Performance manual. If accepted, your changes will be visible within minutes. 
+Use your favorite (Markdown) text editor to make corrections to the (local) source files. Upon finishing, create a Pull Request to the maintainer of the Portfolio Performance manual. If accepted, your changes will be visible within minutes. 
 
 ### MkDocs & Material for MkDocs
-Only if you need to view your changes locally and within the integrated Materials framework, you need to install both Python modules: [MkDocs installation](https://www.mkdocs.org/user-guide/installation/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/getting-started/).
+Only if you need to view your changes locally and within the integrated Materials framework, you need to install [MkDocs](https://www.mkdocs.org/user-guide/installation/), [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/getting-started/), and the plugins below. The easiest way is `pip install -r requirements.txt`.
 
 Minor changes can be easily previewed within your Markdown editor.
 
 ### Plugins
 
-Four plugins/extensions are specified in the requirements.txt
+Four plugins/extensions are used; their versions are specified in `requirements.txt`.
 
-- mkdocs-caption == 0.0.9
-- mkdocs-git-revision-date-localized-plugin == 1.2.1
-- mkdocs-material == 9.6.12
-- pymdown-extensions == 10.16.1
+- mkdocs-caption
+- mkdocs-git-revision-date-localized-plugin
+- mkdocs-material
+- pymdown-extensions
 
 
 The `mkdocs-caption` is needed to insert numbered figure captions on pages. The second plugin `revision-date` will add 'Last update: month, day, year' at the bottom of each page. `material` is being used for navigation, search, and table of contents. `pymdown-extensions` is used for headlines, codeblocks, links, and pictures.
@@ -95,14 +96,14 @@ If you later need this file to recreate the screenshots, you can easily retrieve
 
 ## Style guide
 
-A documentation style guide is a set of standards for document writing, ensuring consistency in style and formatting. Numerous comprehensive style guides are available. Below, we describe only a few style rules that are specific to the Portfolio Performance manual. For all other situations, we recommend consulting the [Microsoft Writing Style Guide]((https://learn.microsoft.com/en-us/style-guide/welcome/)), which covers topics such as the capitalization of words, numbers, and the choice between active and passive voice.
+A documentation style guide is a set of standards for document writing, ensuring consistency in style and formatting. Numerous comprehensive style guides are available. Below, we describe only a few style rules that are specific to the Portfolio Performance manual. For all other situations, we recommend consulting the [Microsoft Writing Style Guide](https://learn.microsoft.com/en-us/style-guide/welcome/), which covers topics such as the capitalization of words, numbers, and the choice between active and passive voice.
 
 ### Navigation
 The manual is organized into three levels of navigation: the top menu, left sidebar, and right sidebar.
 
 - The top menu displays the primary sections of the manual, such as `About`, `Getting Started`, and `Basic Concepts` 
 
-   Figure: Top-level menu. {pp-figure}
+   Figure: Top-level menu. {class="pp-figure"}
 
    ![](overrides/assets/images/top-level-menu.png)
 
@@ -156,7 +157,7 @@ Figure: Example of Deposit Accounts. {class="pp-figure"}
 
 ![](../images/mnu-transaction-buy.png)
 ```
-The figure caption is written after `Figure:`. You can add a class to the figure with {myclass}. The reference to the figure is plain Markdown syntax.
+The figure caption is written after `Figure:`. You can add a class to the figure with `{class="myclass"}`. The reference to the figure is plain Markdown syntax.
 
 
 ### Formulas or mathematical symbols
@@ -178,3 +179,6 @@ Inline
 
 The Simple Return formula looks like $r = \frac{(V_E - V_S)}{V_S}$
 
+## Translations
+
+If you work on the German pages, have a look at the [German guidelines](TRANSLATION_GUIDELINES.md). For Chinese, there is a [guide](translation/GUIDE.zh.md) and a [terminology list](translation/TERMINOLOGY.zh.md).
