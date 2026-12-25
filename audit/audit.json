@@ -851,6 +851,12 @@
         "activeInFolder": true
       },
       {
+        "path": "docs/zh/how-to/images/gold-retrive-json-London-Bullion.png",
+        "folder": "docs/zh/how-to/images",
+        "file": "gold-retrive-json-London-Bullion.png",
+        "activeInFolder": true
+      },
+      {
         "path": "docs/zh/reference/file/images/currency-different-base-currencies.svg",
         "folder": "docs/zh/reference/file/images",
         "file": "currency-different-base-currencies.svg",
@@ -10887,10 +10893,9 @@
       },
       "metrics": {
         "de": {
-          "headings": 7,
+          "headings": 6,
           "headingList": [
             "## Website Ariva.de",
-            "## London Bullion Market Association (LBMA)",
             "## Website EdelKurs",
             "## Website Gold.de",
             "## Website Gold.org",
@@ -10919,8 +10924,8 @@
           "tables": 0,
           "admonitions": 3,
           "formatWarnings": [],
-          "sentences": 117,
-          "words": 1993,
+          "sentences": 111,
+          "words": 1891,
           "internalLinks": 8,
           "internalLinkList": [
             "[Kursfeed auf eine Webseite](./downloading-historical-prices/table-website.md)",
@@ -10932,15 +10937,16 @@
             "[LBMA-Abschnitt](#london-bullion-market-association-lbma)",
             "[importiere sie](../reference/file/import/csv-import.md#importieren-einer-csv-datei)"
           ],
-          "brokenLinks": [],
+          "brokenLinks": [
+            "#london-bullion-market-association-lbma (Anchor missing on this page)"
+          ],
           "wrongLangLinks": [],
           "markers": 0
         },
         "en": {
-          "headings": 7,
+          "headings": 6,
           "headingList": [
             "## Website Ariva.de",
-            "## London Bullion Market Association (LBMA)",
             "## Website EdelKurs",
             "## Website Gold.de",
             "## Website Gold.org",
@@ -10969,8 +10975,8 @@
           "tables": 0,
           "admonitions": 3,
           "formatWarnings": [],
-          "sentences": 110,
-          "words": 2166,
+          "sentences": 104,
+          "words": 2057,
           "internalLinks": 8,
           "internalLinkList": [
             "[Quote Feed to a webpage](./downloading-historical-prices/table-website.md)",
@@ -10982,44 +10988,42 @@
             "[LBMA section](#london-bullion-market-association-lbma)",
             "[import it](../reference/file/import/csv-import.md#importing-a-csv-file)"
           ],
-          "brokenLinks": [],
+          "brokenLinks": [
+            "#london-bullion-market-association-lbma (Anchor missing on this page)"
+          ],
           "wrongLangLinks": [],
           "markers": 0
         },
         "zh": {
-          "headings": 3,
+          "headings": 2,
           "headingList": [
             "## 网站 Ariva.de {#website-arivade}",
-            "## 伦敦金银市场协会 (LBMA) {#london-bullion-market-association-lbma}",
             "## 网站 Gold.org {#website-goldorg}"
           ],
-          "images": 4,
+          "images": 3,
           "imageFiles": [
             "gold-ariva.de-website.png",
-            "gold-retrive-json-London-Bullion.png",
             "gold-developer-tools.png",
             "gold-PP-JSON-path.png"
           ],
           "brokenImages": [],
-          "captions": 4,
+          "captions": 3,
           "untranslatedCaptions": 0,
           "uncaptionedImages": [
             "gold-ariva.de-website.png (Alt: '')",
-            "gold-retrive-json-London-Bullion.png (Alt: '')",
             "gold-developer-tools.png (Alt: '')",
             "gold-PP-JSON-path.png (Alt: '')"
           ],
-          "codeBlocks": 2,
+          "codeBlocks": 1,
           "tables": 0,
           "admonitions": 0,
           "formatWarnings": [],
-          "sentences": 26,
-          "words": 272,
-          "internalLinks": 3,
+          "sentences": 20,
+          "words": 203,
+          "internalLinks": 2,
           "internalLinkList": [
             "[报价馈送设为网页](./downloading-historical-prices/table-website.md)",
-            "[导入](../reference/file/import/csv-import.md#importing-a-csv-file)",
-            "[操作指南 > 下载历史价格](./downloading-historical-prices/json.md)"
+            "[导入](../reference/file/import/csv-import.md#importing-a-csv-file)"
           ],
           "brokenLinks": [],
           "wrongLangLinks": [],
