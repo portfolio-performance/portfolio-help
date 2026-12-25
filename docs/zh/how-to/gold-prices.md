@@ -23,41 +23,7 @@ Portfolio Performance 论坛上有一个帖子 [Wo kann ich aktuelle und histori
 获取黄金历史价格的另一个选择是注册一个免费账户。这样你就可以把历史价格下载为 CSV 文件，再[导入](../reference/file/import/csv-import.md#importing-a-csv-file)到 Portfolio Performance (PP) 中。
 
 
-## 伦敦金银市场协会 (LBMA) {#london-bullion-market-association-lbma}
 
-[伦敦金银市场](https://www.lbma.org.uk/prices-and-data/precious-metal-prices#/table)是全球最大、最重要的黄金与白银交易市场。你可以获取黄金、白银、铂金和钯金按年计的价格，数据可回溯至 1968 年，以 USD、GBP 和 EUR 计价。每天有两次拍卖（上午场和下午场）。数据可以按年显示为图表或表格。
-
-遗憾的是，Portfolio Performance 无法解析该表格（因为其中不含 `Close` 这样的必需表头）。不过，正如用户 [ristretto](https://forum.portfolio-performance.info/t/wo-kann-ich-aktuelle-und-historische-gold-und-silberkurse-laden/14/49)所指出的，你可以通过 JSON `报价馈送`获取价格（见[操作指南 > 下载历史价格](./downloading-historical-prices/json.md)）。下午场拍卖的 `馈送 URL`为 `https://prices.lbma.org.uk/json/gold_pm.json`。"v"（value）键下的三个价格分别代表 USD、GBP 和 EUR。请注意，1968 年没有可用的 EUR 价格。
-
-```
-[
-    {
-        "is_cms_locked": 0,
-        "d": "1968-04-01",
-        "v": [
-            37.7,
-            15.68,
-            0
-        ]
-    },
-    {
-        "is_cms_locked": 0,
-        "d": "1968-04-02",
-        "v": [
-            37.3,
-            37.3,
-            0
-        ]
-    },
-    ...
-]
-```
-
-要发现这个 JSON 端点 URL，可以在浏览器中打开开发者工具面板，切换到网络标签页，然后刷新图表。`日期路径`为 `$.*.d`，`日期格式`为 `yyyy-MM-dd`。以 USD 计价的 `收盘价路径`为 `$.*.v[0]`。
-
-图： 通过伦敦金银市场的 JSON 报价馈送获取的黄金价格。{class=pp-figure}
-
-![](images/gold-retrive-json-London-Bullion.png)
 
 ## 网站 Gold.org {#website-goldorg}
 
