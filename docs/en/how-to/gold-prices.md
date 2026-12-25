@@ -22,11 +22,7 @@ But, perhaps the better method is to use a dynamic data URL. Replace the `month=
 
 Another option to obtain historical gold prices is to register for a free account. Then you can download the historical prices as a CSV file, which can be [imported](../reference/file/import/csv-import.md#importing-a-csv-file) into Portfolio Performance (PP).
 
-## London Bullion Market Association (LBMA)
 
-The [London Bullion Market Association](https://www.lbma.org.uk/prices-and-data/precious-metal-prices#/table) is the trade association of the London bullion market — the world's largest and most significant market for trading gold and silver. You can retrieve the prices for gold, silver, platinum, and palladium per year, going back to 1968, in USD, GBP, and EUR. There are two auctions per day (AM and PM). The data can be displayed as a graph or table per year.
-
-Unfortunately, these tables can no longer be accessed without a license key. The graphs (3m, 6m, YTD, All) are just pre-made images (png), and cannot be used inside of the Portfolio Performance app.
 
 ## Website EdelKurs
 
