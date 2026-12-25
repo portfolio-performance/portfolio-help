@@ -59,7 +59,7 @@
 | return / rate of return | 收益率 | 官方 `收益率` |
 | total return | 总收益率 | 手册中 Absolute Performance 的同义词 |
 | absolute performance | 总收益 | 官方 `总收益`（绝对值，非百分比） |
-| absolute performance % | 总收益率 % | 官方 `总收益率 %` |
+| absolute performance % | 总收益率 % | 官方 `总收益 %`。行文可用「总收益率 %」 |
 | money-weighted rate of return | 资金加权收益率 | 亦称 IRR。**不是**"金额加权" |
 | internal rate of return (IRR) | 内部收益率 (IRR) | 官方 `内部收益率 (IRR)` |
 | time-weighted rate of return | 时间加权收益率 | |
