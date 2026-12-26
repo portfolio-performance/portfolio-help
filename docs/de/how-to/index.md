@@ -26,6 +26,8 @@ Nachfolgend findest du eine kurze Zusammenfassung jedes Themas, alphabetisch sor
 
 - [Choice-Dividenden verarbeiten](handling-choice-dividend.md) behandelt Dividenden mit Wahlrecht, bei denen Aktionäre zwischen einer Bar- oder einer Aktienzahlung wählen können. Der Abschnitt zeigt praktische Wege, solche Buchungen in Portfolio Performance zu erfassen.
 
+- [Gratisaktien und Mitarbeiteraktien buchen](recording-free-shares.md) zeigt, wie du Aktien buchst, die du kostenlos oder mit Rabatt erhältst, zum Beispiel von deinem Broker oder Arbeitgeber, und warum du sie nicht mit dem Wert 0 buchen darfst.
+
 - [Wertpapiere in GBX importieren](import-gbx.md) ist eine kurze Anleitung für den Import von Buchungen und Wertpapieren, die in GBX (Pennys) notiert sind. Dabei geht es vor allem darum, Wertpapiere in der richtigen Währung anzulegen und die Buchungsdaten für den Import als CSV-Datei aufzubereiten.
 
 - [Quellcode untersuchen](inspect-source-code.md) zeigt, wie du den Quellcode von Portfolio Performance auf GitHub ansehen kannst, um Berechnungsmethoden zu verstehen, beispielsweise den Volatilitäts-Indikator.
