@@ -36,6 +36,8 @@ Nachfolgend findest du eine kurze Zusammenfassung jedes Themas, alphabetisch sor
 
 - [Kurse für Gold und andere Edelmetalle abrufen](./gold-prices.md): Diese Seite behandelt verschiedene Möglichkeiten, in Gold zu investieren, darunter physisches Gold, ETFs und Aktien von Goldbergbaufirmen. Sie erklärt, wie du historische Goldkurse von Websites wie Ariva.de, LBMA und Gold.org herunterladen kannst.
 
+- [Vorabpauschale buchen](recording-vorabpauschale.md) zeigt, wie du die jährliche Steuer auf Fonds buchst, auch wenn deine Bank dafür Fondsanteile verkauft.
+
 - [Überblick über die Benutzeroberfläche](user-interface.md)
 Beschreibt die Elemente der Benutzeroberfläche von Portfolio Performance, etwa die Menüleiste, die Seitenleiste, Doppelbereich-Ansichten, Tabellen im Hauptbereich und Tastaturkürzel für wichtige Funktionen.
 - [Verwaltungsgebühren buchen](./fees-on-shares.md): Manche Broker erheben Verwaltungsgebühren, meist als jährlichen Prozentsatz des Portfolio-Werts, die sie einbehalten, indem sie einen kleinen Teil deiner Aktien verkaufen. Diese Seite zeigt, wie solche Gebühren mit einer einzigen Auslieferungs-Transaktion gebucht werden, sodass der Gesamtbetrag der Auslieferung null ist.
