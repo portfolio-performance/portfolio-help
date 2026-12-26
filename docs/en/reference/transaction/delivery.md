@@ -1,5 +1,9 @@
 ---
 title: Delivery (Inbound - Outbound)
+changes:
+  - date: 2026-12-26
+    author: stoeggich
+    description: Explain fees and taxes of a delivery; correct their currency
 ---
 A delivery involves the addition or removal of securities from a securities account, without requiring a deposit transaction. Drawing a comparison between Inbound and Outbound deliveries and Deposit and Withdrawal transactions can provide clarity.
 
@@ -26,6 +30,28 @@ Each security account is paired with a corresponding cash account, which is auto
 
 When the chosen currency for the transaction matches the currency of the security (share-1), no conversion is necessary. All other fields, such as date, shares, quote, etc., remain identical to those in the [buy-sell transaction](buy-sell.md).
 
+## Fees and taxes
+
+A delivery never changes a cash account, and neither do its `Fees` and `Taxes`. They are part of the value of the delivery:
+
+- `Delivery (Inbound)`: 10 shares at 100 EUR with a fee of 10 EUR have a value of 1,010 EUR.
+- `Delivery (Outbound)`: 10 shares at 100 EUR with a fee of 10 EUR have a value of 990 EUR.
+
+The fee still counts as a cost: it reduces the performance and is included in the fees of the reports. Do not hide it in the quote, because it would then no longer be visible as a fee, and the gross purchase price would be wrong.
+
+Where to record a fee depends on how you paid it:
+
+| Situation | How to record it |
+|---|---|
+| The fee is part of the value of the delivery, and you do not track the money in a cash account | `Fees` field of the delivery |
+| The fee is debited from a cash account in your portfolio, e.g., for a [merger](../../how-to/recording-merger.md) | Separate [`Fees` transaction](fees-taxes.md) for the security; leave the `Fees` field of the delivery empty |
+| The broker sells some of your shares to cover the fee | `Delivery (Outbound)` with a total of 0, see [Booking management fees](../../how-to/fees-on-shares.md) |
+
+!!! warning "Record each fee only once"
+    If you enter the same fee in the delivery and as a separate `Fees` transaction, it is counted twice.
+
+The same recording rules apply to taxes.
+
 ## Two currencies
 
 The transaction currency can be changed by choosing another security or security account. However, it's also possible to change the transaction currency directly with a given security and/or security account. To change the currency of the transaction, you can either:
@@ -34,7 +60,7 @@ The transaction currency can be changed by choosing another security or security
 - Select the available currency (e.g. EUR) and type over it with the new currency (e.g. ZAR).
 - Click the box and select the available currency (e.g. EUR). Then type the first letter of the desired currency (e.g. Z for ZAR). This action will reveal a list of all available currencies beginning with the letter Z to choose from.
 
-An exchange rate from the ECB will be suggested. However, it's worth noting that fees and taxes are only applicable in the currency of the security, which is different from the setup in the buy-sell transaction.
+An exchange rate from the ECB will be suggested. As in the [buy-sell transaction](buy-sell.md), fees and taxes can be entered in the currency of the security, in the currency of the transaction, or in both.
 
 !!! Important
 
@@ -43,10 +69,3 @@ An exchange rate from the ECB will be suggested. However, it's worth noting that
 Figure: Delivery (Inbound) and Delivery (Outbound) transaction - two currencies.{pp-figure}
 
 ![](images/delivery-different-currency.svg)
-
-
-
-
-
-
-

@@ -1,5 +1,9 @@
 ---
 title: How to record a merger or acquisition?
+changes:
+  - date: 2026-12-26
+    author: stoeggich
+    description: Explain how to record fees for a merger
 ---
 
 A merger occurs when two separate companies join forces to form a new organisation, whereas an acquisition involves one company taking over another. As explained by [Investopedia](https://www.investopedia.com/ask/answers/021815/what-difference-between-merger-and-acquisition.asp), the distinction between these two terms has become increasingly blurred.
@@ -21,3 +25,10 @@ Recording this merger in Portfolio Performance is straightforward, as it involve
 
 1. Sell the FCA and PSA shares at their respective prices.
 2. Buy the Stellantis (STLA) shares. The number of Stellantis shares purchased is calculated as 1.742 × FCA shares + PSA shares. Since fractional shares cannot be traded, your broker will likely round down the number of Stellantis shares, leaving a small cash surplus in your deposit account.
+
+## Fees for the merger
+
+If your broker charges a fee for the merger, record it only once:
+
+- If the fee is included in the amount of the purchase, enter it in the `Fees` field of the `Buy` transaction.
+- If the fee is debited separately from your deposit account, record a [`Fees` transaction](../reference/transaction/fees-taxes.md) for the new security. This also applies if you record the merger with deliveries instead of a sale and a purchase, because [fees of a delivery](../reference/transaction/delivery.md#fees-and-taxes) do not change a deposit account.
