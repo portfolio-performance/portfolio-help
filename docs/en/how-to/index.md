@@ -23,6 +23,8 @@ Check the sidebar (or click the <span style="color:red">:material-menu:</span> m
 
 - Recording a [Merger](recording-merger.md), [Spin-Off](recording-spin-off.md), or [Stock Split](recording-stock-split.md) is quite common in portfolio management. These pages discuss various methods, applied to some real examples such as the Amazon stock split, the Daimler Truck Holding AG spin-off, and the Unipol Gruppo's merger. The section about [Insolvency](insolvency.md) explains how to handle securities of insolvent companies, including disabling automatic quote updates, deleting historical prices, and manually adjusting security values.
 
+- [Recording staking rewards](recording-staking-rewards.md) explains how to record rewards for staked cryptocurrencies as a dividend followed by a purchase, and why an inbound delivery does not count as income.
+
 - Importing PDF-bank notes can be a significant time-saver. [Requesting a New PDF Importer](requesting-new-importer.md) provides guidance for specific bank or broker transactions, including how to extract and anonymize PDF text, submit requests on the Portfolio Performance forum, and wait for developer integration.
 
 - [Retrieving gold and other precious metals prices](./gold-prices.md): This page discusses various methods to invest in gold, including physical gold, ETFs, and shares of gold mining companies. It explains how to download historical gold prices from websites like Ariva.de, LBMA, and Gold.org.
