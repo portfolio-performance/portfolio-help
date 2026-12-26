@@ -1,5 +1,9 @@
 ---
 title: Zusammenschluss (Fusion) zweier Firmen
+changes:
+  - date: 2026-12-26
+    author: stoeggich
+    description: Erfassung von Gebühren bei einer Fusion erklärt
 ---
 
 Eine Fusion (Zusammenschluss) tritt ein, wenn sich zwei separate Unternehmen zusammenschließen, um eine neue Organisation zu bilden, während eine Übernahme bedeutet, dass ein Unternehmen ein anderes übernimmt. Wie [Investopedia](https://www.investopedia.com/ask/answers/021815/what-difference-between-merger-and-acquisition.asp) erklärt, ist die Unterscheidung zwischen diesen beiden Begriffen zunehmend verschwommen.
@@ -21,3 +25,10 @@ Die Erfassung dieser Fusion in Portfolio Performance ist unkompliziert, da es si
 
 1. Verkaufe die FCA- und PSA-Aktien zu ihren jeweiligen Preisen.
 2. Kaufe die Stellantis-Aktien (STLA). Die Anzahl der gekauften Stellantis-Aktien wird berechnet als 1,742 × FCA-Aktien + PSA-Aktien. Da keine Teilaktien gehandelt werden können, wird dein Broker die Anzahl der Stellantis-Aktien wahrscheinlich abrunden, was einen kleinen Cash-Überschuss in deinem Einlagekonto hinterlässt.
+
+## Gebühren für die Fusion
+
+Wenn dein Broker für die Fusion eine Gebühr verlangt, erfasse sie nur einmal:
+
+- Ist die Gebühr im Kaufbetrag enthalten, trage sie im Feld `Gebühren` der Transaktion `Kauf` ein.
+- Wird die Gebühr getrennt von deinem Einlagekonto abgebucht, erfasse eine Transaktion [`Gebühren`](../reference/transaction/fees-taxes.md) zum neuen Wertpapier. Das gilt auch, wenn du die Fusion mit Aus- und Einlieferung statt mit Verkauf und Kauf erfasst, denn [Gebühren einer Lieferung](../reference/transaction/delivery.md#gebuhren-und-steuern) verändern kein Einlagekonto.
