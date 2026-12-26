@@ -113,6 +113,8 @@ In PP werden Kryptowährungen wie jedes andere Wertpapier behandelt, etwa Aktien
 
 Die beliebte [CoinGecko-Webseite](https://www.coingecko.com/) ist die Quelle der Kryptowährungen. Über das Suchfeld kannst du eine bestimmte Kryptowährung in dieser sehr langen Liste finden. Wenn die gesuchte Kryptowährung nicht gelistet ist, solltest du ein neues [leeres Wertpapier](#wertpapier) anlegen; in PP sind Kryptowährungen nicht anders als Wertpapiere. Du musst allerdings eine Möglichkeit finden, historische Kursdaten für dieses neue Wertpapier zu beziehen.
 
+Wie du den Tausch einer Kryptowährung gegen eine andere buchst, steht unter [Tausch von Wertpapieren buchen](../../how-to/recording-asset-swap.md).
+
 ## Wechselkurs
 
 Abbildung: Neuen Wechselkurs anlegen.{class=align-right style="width:30%"}
