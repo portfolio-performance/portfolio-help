@@ -113,6 +113,8 @@ In PP, cryptocurrencies are treated like any other security, such as stocks. You
 
 The popular [CoinGecko website](https://www.coingecko.com/) is the source of the cryptocurrencies, listed in Figure 7. You can use the Search box to look-up a specific cryptocurrency in this very long list. If the crypto you need is not listed, you should create a new [empty security](#security); remember cryptos are no different from securities in PP. However, you will need to find a way to retrieve historical price data for this new crypto security.
 
+To record the swap of one cryptocurrency for another, see [Recording an asset swap](../../how-to/recording-asset-swap.md).
+
 ## Exchange Rate
 
 Figure: Create new exchange rate. {class=align-right style="width:30%"}
