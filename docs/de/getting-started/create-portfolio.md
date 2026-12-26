@@ -73,7 +73,7 @@ Auf den ersten Blick kann es dir überflüssig erscheinen, die Buchungen auf dem
 
 * Dividenden werden auf das Referenzkonto ausgezahlt.
 * Laufende Depotgebühren werden vom Referenzkonto abgebucht.
-* Eine möglicherweise anfallende Vorabpauschale als jährlicher Steuerabschlag wird vom Referenzkonto abgebucht.
+* Eine möglicherweise anfallende [Vorabpauschale](../how-to/recording-vorabpauschale.md) als jährlicher Steuerabschlag wird vom Referenzkonto abgebucht.
 * Zuletzt ist auch das Guthaben auf dem Referenzkonto relevant für die gesamte Wertentwicklung deines Vermögens.
 
 ### Variante B: Anlage der Bestände zu einem Stichtag, danach lückenlose Buchung

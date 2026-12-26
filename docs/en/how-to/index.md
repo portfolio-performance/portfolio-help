@@ -27,6 +27,8 @@ Check the sidebar (or click the <span style="color:red">:material-menu:</span> m
 
 - [Retrieving gold and other precious metals prices](./gold-prices.md): This page discusses various methods to invest in gold, including physical gold, ETFs, and shares of gold mining companies. It explains how to download historical gold prices from websites like Ariva.de, LBMA, and Gold.org.
 
+- [Recording the German Vorabpauschale](recording-vorabpauschale.md) explains how investors in Germany record the annual tax on funds, even if the bank sells fund units to pay it.
+
 - [User Interface Overview](user-interface.md)
 Describes the elements of the Portfolio Performance user interface, such as the menu bar, sidebar, dual-pane layouts, tables within the main pane, and keyboard shortcuts for essential functions.
 - [Booking of management fees](./fees-on-shares.md): Some brokers charge management fees, typically an annual percentage of the portfolio value, which they collect by selling a small portion of your shares. This page explains how to record such fees with a single delivery transaction so that the total delivery amount is zero.
