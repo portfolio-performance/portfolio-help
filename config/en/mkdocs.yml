@@ -150,6 +150,7 @@ nav:
           - Time-weighted return: concepts/performance/time-weighted.md
       - Historical prices: concepts/historical-prices.md
       - Acquisition cost methodology: concepts/cost-methodology.md
+      - Decimal places and rounding: concepts/rounding.md
   - Reference manual:
       - Reference manual: reference/index.md
       - File Menu:
