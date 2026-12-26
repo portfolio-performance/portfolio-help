@@ -30,6 +30,8 @@ Nachfolgend findest du eine kurze Zusammenfassung jedes Themas, alphabetisch sor
 
 - [Quellcode untersuchen](inspect-source-code.md) zeigt, wie du den Quellcode von Portfolio Performance auf GitHub ansehen kannst, um Berechnungsmethoden zu verstehen, beispielsweise den Volatilitäts-Indikator.
 
+- [Optionen buchen](recording-options.md) zeigt, wie du gekaufte und geschriebene Optionen als eigene Wertpapiere buchst, was bei Verfall und Ausübung zu tun ist und welche Kennzahlen bei geschriebenen Optionen nicht verlässlich sind.
+
 - Eine [Fusion](recording-merger.md), [Abspaltung](recording-spin-off.md) oder einen [Aktiensplit](recording-stock-split.md) zu buchen, ist im Portfolioalltag durchaus üblich. Diese Seiten diskutieren verschiedene Vorgehensweisen, angewandt auf reale Beispiele wie den Aktiensplit von Amazon, die Abspaltung der Daimler Truck Holding AG und die Fusion der Unipol Gruppo. Der Abschnitt zur [Insolvenz](insolvency.md) erklärt, wie du mit Wertpapieren insolventer Unternehmen umgehst, einschließlich der Deaktivierung automatischer Kursupdates, dem Löschen historischer Kurse und der manuellen Anpassung der Wertpapierwerte.
 
 - Das Importieren von Bankbelegen als PDF kann viel Zeit sparen. [Einen neuen PDF-Importer anfragen](requesting-new-importer.md) gibt Anleitung für bestimmte Bank- oder Broker-Buchungen, einschließlich der Extraktion und Anonymisierung des PDF-Texts, der Anfrage im Portfolio Performance Forum und der Wartezeit auf die Integration durch die Entwickler.
