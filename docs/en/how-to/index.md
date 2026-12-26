@@ -17,6 +17,8 @@ Check the sidebar (or click the <span style="color:red">:material-menu:</span> m
 
 - [Handling Choice Dividends](handling-choice-dividend.md) focuses on choice dividends where shareholders can choose between cash or stock payments. It includes practical methods for booking these transactions in Portfolio Performance.
 
+- [Recording free shares and employee shares](recording-free-shares.md) explains how to record shares that you receive for free or at a discount, for example from your broker or your employer, and why they must not be recorded with a value of 0.
+
 - [Import GBX Priced Securities](import-gbx.md) is a short guide for importing transactions and securities priced in GBX (pence). It emphasizes creating securities with the correct currency and preparing transaction data for import as CSV files.
 
 - [Inspecting Source Code](inspect-source-code.md) provides instructions on examining the Portfolio Performance source code on GitHub to understand calculation methods, such as the volatility indicator.
