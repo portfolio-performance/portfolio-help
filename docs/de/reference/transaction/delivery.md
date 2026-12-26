@@ -1,5 +1,9 @@
 ---
 title: Einlieferung und Auslieferung
+changes:
+  - date: 2026-12-26
+    author: stoeggich
+    description: Gebühren und Steuern einer Lieferung erklärt; Angabe zur Währung korrigiert
 ---
 
 Eine Einlieferung bezeichnet das Hinzufügen oder Entfernen von Wertpapieren auf ein Wertpapierkonto, ohne dass eine Einlage-Transaktion erforderlich ist. Ein Vergleich zwischen Einlieferung (Inbound) und Auslieferung (Outbound) sowie Einlage- und Entnahme-Transaktionen kann Klarheit schaffen.
@@ -27,6 +31,28 @@ Jedes Wertpapierkonto ist mit einem entsprechenden Einlagekonto gekoppelt, das a
 
 Wenn die gewählte Transaktionswährung mit der Währung des Wertpapiers (share-1) übereinstimmt, ist keine Umrechnung notwendig. Alle anderen Felder wie Datum, Anteile, Kurs usw. bleiben identisch zu denen in der [Kauf/Verkauf-Transaktion](buy-sell.md).
 
+## Gebühren und Steuern
+
+Eine Ein- oder Auslieferung verändert nie das Einlagekonto. Das gilt auch für `Gebühren` und `Steuern`. Sie ändern nur den Betrag der Transaktion, nicht den Wert der Aktien. Ein Beispiel mit 10 Aktien zu 100 EUR und 10 EUR Gebühr:
+
+- `Einlieferung`: Die Aktien sind 1.000 EUR wert, der Betrag der Transaktion ist 1.010 EUR.
+- `Auslieferung`: Die Aktien sind 1.000 EUR wert, der Betrag der Transaktion ist 990 EUR.
+
+Die Gebühr verringert die Performance und erscheint in den Berichten bei den Gebühren. Trage sie deshalb im Feld `Gebühren` ein und rechne sie nicht in den Kurs ein, sonst fehlt sie dort.
+
+Wo du eine Gebühr erfasst, hängt davon ab, wie du sie bezahlt hast:
+
+| Situation | So erfasst du sie |
+|---|---|
+| Die Gebühr wird nicht vom Einlagekonto abgebucht | Feld `Gebühren` der Ein- oder Auslieferung |
+| Die Gebühr wird vom Einlagekonto abgebucht, z. B. bei einer [Fusion](../../how-to/recording-merger.md) | Eigene Transaktion [`Gebühren`](fees-taxes.md) zum Wertpapier; das Feld `Gebühren` der Lieferung bleibt leer |
+| Der Broker verkauft einige deiner Anteile, um die Gebühr zu decken | `Auslieferung` mit einem Gesamtbetrag von 0, siehe [Verwaltungsgebühren buchen](../../how-to/fees-on-shares.md) |
+
+!!! warning "Erfasse jede Gebühr nur einmal"
+    Wenn du dieselbe Gebühr in der Lieferung und zusätzlich als eigene Transaktion `Gebühren` einträgst, zählt sie doppelt.
+
+Für das Erfassen von Steuern gilt dasselbe.
+
 ## Zwei Währungen
 
 Die Transaktionswährung kann durch die Wahl eines anderen Wertpapiers oder Wertpapierkontos geändert werden. Es ist jedoch auch möglich, die Transaktionswährung direkt bei einem gegebenen Wertpapier und/oder Wertpapierkonto zu ändern. Um die Währung der Transaktion zu ändern, kannst du:
@@ -35,7 +61,7 @@ Die Transaktionswährung kann durch die Wahl eines anderen Wertpapiers oder Wert
 - Die verfügbare Währung (z.B. EUR) auswählen und mit der neuen Währung (z.B. ZAR) überschreiben.
 - Das Feld anklicken und die verfügbare Währung (z.B. EUR) auswählen. Dann den ersten Buchstaben der gewünschten Währung (z.B. Z für ZAR) eingeben. Diese Aktion zeigt eine Liste aller verfügbaren Währungen, die mit dem Buchstaben Z beginnen.
 
-Ein Wechselkurs von der ECB wird vorgeschlagen. Beachte jedoch, dass Gebühren und Steuern nur in der Währung des Wertpapiers gelten, was sich von der Konfiguration bei der Kauf/Verkauf-Transaktion unterscheidet.
+Ein Wechselkurs von der ECB wird vorgeschlagen. Unterscheiden sich die Währung der Transaktion und die des Wertpapiers, kannst du Gebühren und Steuern in beiden Währungen eingeben. Ein Einlagekonto in der Fremdwährung brauchst du dafür nicht.
 
 !!! Wichtig
 
@@ -44,4 +70,3 @@ Ein Wechselkurs von der ECB wird vorgeschlagen. Beachte jedoch, dass Gebühren u
 Abbildung: Einlieferung (Inbound) und Auslieferung (Outbound) Transaktion – zwei Währungen.{pp-figure}
 
 ![](images/delivery-different-currency.svg)
-
