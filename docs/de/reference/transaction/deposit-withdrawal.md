@@ -10,6 +10,9 @@ Abbildung: Beispiel einer Einlage (in EUR) und Entnahme in USD. {class=pp-figure
 
 Abbildung 1 zeigt eine Einlage von 15 EUR und eine Entnahme von 14 USD. Obwohl die Einlage den Kontostand *deines* Kontos erhöht (belastet), wird sie als `Gutschrift` bezeichnet, weil die Mittel von einem Dritten stammen, dessen Konto reduziert (gutgeschrieben) wird. Dies ähnelt einem Szenario wie einer Warenrücksendung, bei der du eine Gutschrift vom Unternehmen erhältst.
 
+!!! tip "Nicht jede Gutschrift ist eine Einlage"
+    Ein Bonus oder Cashback von deinem Broker ist ein Ertrag und kein neues Kapital. Siehe [Bonus, Cashback und andere Gutschriften](interest.md#bonus-cashback-und-andere-gutschriften).
+
 Die Währung der Transaktion wird durch das zugehörige Einlagekonto bestimmt. Obwohl es redundant erscheinen mag, die Währung in die Namen der Einlagekontos aufzunehmen, kann es hilfreich sein, um ein Konto schnell auszuwählen, wenn du es aus einem Dropdown-Menü auswählst. Wenn du sie `einlagekonto-1`, `einlagekonto-2` benennst, musst du dir merken, dass konto-1 für EUR und konto-2 für USD ist.
 
 Implizite Einlagen oder Entnahmen können auch durch andere Transaktionen erfolgen, wie zum Beispiel einen Aktienkauf, der automatisch eine Entnahme des entsprechenden Betrags von einem Einlagekonto auslöst.
