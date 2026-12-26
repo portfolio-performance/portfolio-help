@@ -74,7 +74,7 @@ At first glance, it might seem unnecessary to also record the entries in the ref
 
 * Dividends are paid out to the reference account.
 * Ongoing custody fees are debited from the reference account.
-* Any applicable advance lump sum tax (Vorabpauschale) as an annual tax prepayment is debited from the reference account.
+* Any applicable advance lump sum tax ([Vorabpauschale](../how-to/recording-vorabpauschale.md)) as an annual tax prepayment is debited from the reference account.
 * Finally, the cash balance in the reference account is relevant for the overall performance of your assets.
 
 ### Option B: Recording holdings as of a key date, followed by complete recording
