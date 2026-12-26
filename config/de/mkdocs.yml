@@ -149,6 +149,7 @@ nav:
       - Zeit gewichtete Rendite: concepts/performance/time-weighted.md
     - Historische Kurse: concepts/historical-prices.md
     - Kostenberechnung: concepts/cost-methodology.md
+    - Nachkommastellen und Rundung: concepts/rounding.md
   - Referenzhandbuch:
     - Referenzhandbuch: reference/index.md
     - Datei Menü:
