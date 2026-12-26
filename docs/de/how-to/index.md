@@ -32,6 +32,8 @@ Nachfolgend findest du eine kurze Zusammenfassung jedes Themas, alphabetisch sor
 
 - Eine [Fusion](recording-merger.md), [Abspaltung](recording-spin-off.md) oder einen [Aktiensplit](recording-stock-split.md) zu buchen, ist im Portfolioalltag durchaus üblich. Diese Seiten diskutieren verschiedene Vorgehensweisen, angewandt auf reale Beispiele wie den Aktiensplit von Amazon, die Abspaltung der Daimler Truck Holding AG und die Fusion der Unipol Gruppo. Der Abschnitt zur [Insolvenz](insolvency.md) erklärt, wie du mit Wertpapieren insolventer Unternehmen umgehst, einschließlich der Deaktivierung automatischer Kursupdates, dem Löschen historischer Kurse und der manuellen Anpassung der Wertpapierwerte.
 
+- [Staking-Rewards buchen](recording-staking-rewards.md) zeigt, wie du Rewards für gestakte Kryptowährungen als Dividende mit anschließendem Kauf buchst und warum eine Einlieferung nicht als Ertrag zählt.
+
 - Das Importieren von Bankbelegen als PDF kann viel Zeit sparen. [Einen neuen PDF-Importer anfragen](requesting-new-importer.md) gibt Anleitung für bestimmte Bank- oder Broker-Buchungen, einschließlich der Extraktion und Anonymisierung des PDF-Texts, der Anfrage im Portfolio Performance Forum und der Wartezeit auf die Integration durch die Entwickler.
 
 - [Kurse für Gold und andere Edelmetalle abrufen](./gold-prices.md): Diese Seite behandelt verschiedene Möglichkeiten, in Gold zu investieren, darunter physisches Gold, ETFs und Aktien von Goldbergbaufirmen. Sie erklärt, wie du historische Goldkurse von Websites wie Ariva.de, LBMA und Gold.org herunterladen kannst.
