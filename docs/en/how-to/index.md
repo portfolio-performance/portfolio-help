@@ -21,6 +21,8 @@ Check the sidebar (or click the <span style="color:red">:material-menu:</span> m
 
 - [Inspecting Source Code](inspect-source-code.md) provides instructions on examining the Portfolio Performance source code on GitHub to understand calculation methods, such as the volatility indicator.
 
+- [Recording options](recording-options.md) explains how to record bought and written options as separate securities, how to handle expiration and exercise, and which key figures are not reliable for written options.
+
 - Recording a [Merger](recording-merger.md), [Spin-Off](recording-spin-off.md), or [Stock Split](recording-stock-split.md) is quite common in portfolio management. These pages discuss various methods, applied to some real examples such as the Amazon stock split, the Daimler Truck Holding AG spin-off, and the Unipol Gruppo's merger. The section about [Insolvency](insolvency.md) explains how to handle securities of insolvent companies, including disabling automatic quote updates, deleting historical prices, and manually adjusting security values.
 
 - Importing PDF-bank notes can be a significant time-saver. [Requesting a New PDF Importer](requesting-new-importer.md) provides guidance for specific bank or broker transactions, including how to extract and anonymize PDF text, submit requests on the Portfolio Performance forum, and wait for developer integration.
