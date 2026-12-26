@@ -20,3 +20,5 @@ In diesem Kapitel findest Du eine kurze, knappe, aber klare Erklärung mehrerer 
 - [Wertentwicklung](performance/index.md): Die Auswertung der Wertentwicklung Deines Portfolios mag einfach erscheinen, umfasst jedoch eine Reihe von Prinzipien und Finanzmathematik, die einer Erklärung bedürfen.
 
 - [Historische Kurse](historical-prices.md): Zur Berechnung der Wertentwicklung benötigt Portfolio Performance zwei Arten von historischen Kursen: die historischen Kurse von Wertpapieren und im Falle von Fremdwährungsgeschäften die historischen Wechselkurse von Währungen.
+
+- [Nachkommastellen und Rundung](rounding.md): Portfolio Performance speichert Geldbeträge mit zwei Nachkommastellen. Diese Seite erklärt, warum sehr kleine Beträge null werden und wie du sie buchst.
