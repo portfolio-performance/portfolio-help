@@ -109,7 +109,7 @@ Abbildung: Neue Kryptowährung anlegen.{class=align-right style="width:30%"}
 
 Eine Kryptowährung ist ein digitales Asset, das auf einem Blockchain-System basiert. Es gibt Tausende verschiedener Kryptowährungen auf dem Markt, die bekannteste ist Bitcoin. Anders als klassische Anlagen wird eine Kryptowährung weder materiell noch immateriell besichert. Ihr Wert ergibt sich allein aus der Nachfrage und dem Preis, den Investoren bereit sind, dafür zu zahlen.
 
-In PP werden Kryptowährungen wie jedes andere Wertpapier behandelt, etwa Aktien. Du kannst Kryptowährungen kaufen und verkaufen, aber kein Einlagekonto in einer Kryptowährung führen.
+In PP werden Kryptowährungen wie jedes andere Wertpapier behandelt, etwa Aktien. Du kannst Kryptowährungen kaufen und verkaufen, aber kein Einlagekonto in einer Kryptowährung führen. Wie du Staking-Rewards buchst, steht unter [Staking-Rewards buchen](../../how-to/recording-staking-rewards.md).
 
 Die beliebte [CoinGecko-Webseite](https://www.coingecko.com/) ist die Quelle der Kryptowährungen. Über das Suchfeld kannst du eine bestimmte Kryptowährung in dieser sehr langen Liste finden. Wenn die gesuchte Kryptowährung nicht gelistet ist, solltest du ein neues [leeres Wertpapier](#wertpapier) anlegen; in PP sind Kryptowährungen nicht anders als Wertpapiere. Du musst allerdings eine Möglichkeit finden, historische Kursdaten für dieses neue Wertpapier zu beziehen.
 
