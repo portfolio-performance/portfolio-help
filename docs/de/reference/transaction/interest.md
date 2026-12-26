@@ -21,3 +21,24 @@ Es kann auch eine Auswirkung auf die Performance des Portfolios geben. Das Netto
 
 Bitte beachte, dass die 600 EUR Einlage von Portfolio Performance als (performance-neutraler) Geldeingang betrachtet wird, die Zinsen- und Zinsbelastungstransaktionen jedoch nicht. Sie beeinflussen nur den Kontostand des Einlagekontos und damit auch den MVE des Portfolios.
 
+## Bonus, Cashback und andere Gutschriften
+
+Manchmal schreibt dir dein Broker Geld gut, das du nicht selbst eingezahlt hast, zum Beispiel einen Willkommensbonus oder Cashback. Ob das eine Einlage oder Zinsen sind, hängt davon ab, woher das Geld kommt:
+
+| Woher kommt das Geld? | Buchung |
+|---|---|
+| Von dir selbst oder als Geschenk einer anderen Person | [Einlage](deposit-withdrawal.md) |
+| Erstattung einer Gebühr oder Steuer, die du vorher gezahlt hast | [Gebührenerstattung oder Steuerrückerstattung](fees-taxes.md) |
+| Bonus, Cashback, Saveback, Empfehlungsprämie oder Entschädigung vom Broker | Zinsen |
+
+Ein Bonus ist kein Zins im eigentlichen Sinn. Zinsen sind in Portfolio Performance aber zurzeit der einzige Buchungstyp, der als Ertrag zählt und kein Wertpapier braucht. Trage die ursprüngliche Bezeichnung, zum Beispiel „Willkommensbonus“, als Notiz ein. So kannst du diese Gutschriften später von echten Zinsen unterscheiden.
+
+*Beispiel:* Du zahlst 1.000 EUR ein und erhältst einen Bonus von 10 EUR.
+
+- Als Einlage gebucht ist der Bonus neues Kapital. Das Portfolio ist 1.010 EUR wert, die Performance beträgt aber 0 %.
+- Als Zinsen gebucht ist der Bonus ein Ertrag. Das Portfolio ist ebenfalls 1.010 EUR wert, und die Performance (TTWROR) beträgt 1 %.
+
+Wird vom Bonus Steuer einbehalten, kannst du sie direkt in der Zinsbuchung eintragen. Bei einer Einlage geht das nicht.
+
+!!! note "Hinweis"
+    Die Importer behandeln solche Gutschriften noch nicht einheitlich. Manche buchen sie als Einlage, andere als Zinsen. Prüfe nach einem Import den Buchungstyp.
