@@ -151,6 +151,7 @@ nav:
           - 时间加权收益率: concepts/performance/time-weighted.md
       - 历史价格: concepts/historical-prices.md
       - 成本计算方法: concepts/cost-methodology.md
+      - 小数位数与舍入: concepts/rounding.md
   - 参考手册:
       - 参考手册: reference/index.md
       - 文件菜单:
