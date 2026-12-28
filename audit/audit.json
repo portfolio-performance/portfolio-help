@@ -5,8 +5,8 @@
     "zh"
   ],
   "summary": {
-    "total": 104,
-    "targetUniverse": 104,
+    "total": 105,
+    "targetUniverse": 105,
     "languages": 3,
     "inAllLanguages": 104,
     "mappedPages": 104,
@@ -15,43 +15,43 @@
     "zhExclusive": 0,
     "byLanguage": {
       "de": {
-        "totalPresent": 104,
+        "totalPresent": 105,
         "exclusive": 0,
         "missing": 0,
-        "content": 104,
+        "content": 105,
         "titleOnly": 0,
         "coveragePct": 100.0
       },
       "en": {
-        "totalPresent": 104,
+        "totalPresent": 105,
         "exclusive": 0,
         "missing": 0,
-        "content": 104,
+        "content": 105,
         "titleOnly": 0,
         "coveragePct": 100.0
       },
       "zh": {
         "totalPresent": 104,
         "exclusive": 0,
-        "missing": 0,
+        "missing": 1,
         "content": 104,
         "titleOnly": 0,
-        "coveragePct": 100.0
+        "coveragePct": 99.0
       }
     }
   },
   "coverage": {
     "de": {
-      "pages": 104,
+      "pages": 105,
       "coverage": 100.0
     },
     "en": {
-      "pages": 104,
+      "pages": 105,
       "coverage": 100.0
     },
     "zh": {
       "pages": 104,
-      "coverage": 100.0
+      "coverage": 99.0
     }
   },
   "sectionCoverage": {
@@ -85,16 +85,16 @@
     },
     "how-to": {
       "de": {
-        "pages": 25,
+        "pages": 26,
         "coverage": 100.0
       },
       "en": {
-        "pages": 25,
+        "pages": 26,
         "coverage": 100.0
       },
       "zh": {
         "pages": 25,
-        "coverage": 100.0
+        "coverage": 96.2
       }
     },
     "other": {
@@ -128,25 +128,25 @@
   },
   "contentSummary": {
     "de": {
-      "CONTENT": 104,
+      "CONTENT": 105,
       "TITLE_ONLY": 0,
       "NOT_PRESENT": 0
     },
     "en": {
-      "CONTENT": 104,
+      "CONTENT": 105,
       "TITLE_ONLY": 0,
       "NOT_PRESENT": 0
     },
     "zh": {
       "CONTENT": 104,
       "TITLE_ONLY": 0,
-      "NOT_PRESENT": 0
+      "NOT_PRESENT": 1
     }
   },
   "translationDebt": {
     "de": 0,
     "en": 0,
-    "zh": 0
+    "zh": 1
   },
   "unusedImages": {
     "de": [
@@ -4309,6 +4309,37 @@
           "zh": [
             "how-to",
             "recording-merger"
+          ]
+        }
+      },
+      "recording-return-of-capital": {
+        "id": "recording-return-of-capital",
+        "displayName": "Recording Return Of Capital",
+        "status": "partial",
+        "languages": {
+          "de": true,
+          "en": true,
+          "zh": false
+        },
+        "presentIn": [
+          "de",
+          "en"
+        ],
+        "inAllLanguages": false,
+        "exclusiveTo": null,
+        "contentStatus": {
+          "de": "CONTENT",
+          "en": "CONTENT",
+          "zh": "NOT_PRESENT"
+        },
+        "pathSegmentsByLang": {
+          "de": [
+            "how-to",
+            "recording-return-of-capital"
+          ],
+          "en": [
+            "how-to",
+            "recording-return-of-capital"
           ]
         }
       },
@@ -11844,9 +11875,9 @@
           "tables": 0,
           "admonitions": 0,
           "formatWarnings": [],
-          "sentences": 36,
-          "words": 718,
-          "internalLinks": 28,
+          "sentences": 37,
+          "words": 738,
+          "internalLinks": 29,
           "internalLinkList": [
             "[unterschiedliche Währungen](../reference/file/currency.md)",
             "[Reinvestieren von Dividenden](handling-choice-dividend.md)",
@@ -11867,6 +11898,7 @@
             "[Choice-Dividenden verarbeiten](handling-choice-dividend.md)",
             "[Wertpapiere in GBX importieren](import-gbx.md)",
             "[Quellcode untersuchen](inspect-source-code.md)",
+            "[Kapitalrückzahlungen buchen](recording-return-of-capital.md)",
             "[Fusion](recording-merger.md)",
             "[Abspaltung](recording-spin-off.md)",
             "[Aktiensplit](recording-stock-split.md)",
@@ -11898,9 +11930,9 @@
           "tables": 0,
           "admonitions": 0,
           "formatWarnings": [],
-          "sentences": 37,
-          "words": 769,
-          "internalLinks": 28,
+          "sentences": 38,
+          "words": 793,
+          "internalLinks": 29,
           "internalLinkList": [
             "[different curriencies](../reference/file/currency.md)",
             "[reinvesting dividends](handling-choice-dividend.md)",
@@ -11921,6 +11953,7 @@
             "[Handling Choice Dividends](handling-choice-dividend.md)",
             "[Import GBX Priced Securities](import-gbx.md)",
             "[Inspecting Source Code](inspect-source-code.md)",
+            "[Recording a return of capital](recording-return-of-capital.md)",
             "[Merger](recording-merger.md)",
             "[Spin-Off](recording-spin-off.md)",
             "[Stock Split](recording-stock-split.md)",
@@ -16517,6 +16550,98 @@
           "words": 118,
           "internalLinks": 0,
           "internalLinkList": [],
+          "brokenLinks": [],
+          "wrongLangLinks": [],
+          "markers": 0
+        }
+      }
+    },
+    {
+      "id": "recording-return-of-capital",
+      "displayName": "Recording Return Of Capital",
+      "pathSegments": [
+        "how-to",
+        "recording-return-of-capital"
+      ],
+      "pathSegmentsByLang": {
+        "de": [
+          "how-to",
+          "recording-return-of-capital"
+        ],
+        "en": [
+          "how-to",
+          "recording-return-of-capital"
+        ]
+      },
+      "section": "how-to",
+      "status": "partial",
+      "languages": {
+        "de": true,
+        "en": true,
+        "zh": false
+      },
+      "presentIn": [
+        "de",
+        "en"
+      ],
+      "inAllLanguages": false,
+      "exclusiveTo": null,
+      "contentStatus": {
+        "de": "CONTENT",
+        "en": "CONTENT",
+        "zh": "NOT_PRESENT"
+      },
+      "paths": {
+        "de": "docs/de/how-to/recording-return-of-capital.md",
+        "en": "docs/en/how-to/recording-return-of-capital.md"
+      },
+      "metrics": {
+        "de": {
+          "headings": 1,
+          "headingList": [
+            "## Warum sinkt der Einstandspreis nicht?"
+          ],
+          "images": 0,
+          "imageFiles": [],
+          "brokenImages": [],
+          "captions": 0,
+          "untranslatedCaptions": 0,
+          "uncaptionedImages": [],
+          "codeBlocks": 0,
+          "tables": 0,
+          "admonitions": 1,
+          "formatWarnings": [],
+          "sentences": 21,
+          "words": 207,
+          "internalLinks": 1,
+          "internalLinkList": [
+            "[Dividende](../reference/transaction/dividend.md)"
+          ],
+          "brokenLinks": [],
+          "wrongLangLinks": [],
+          "markers": 0
+        },
+        "en": {
+          "headings": 1,
+          "headingList": [
+            "## Why does the purchase value not decrease?"
+          ],
+          "images": 0,
+          "imageFiles": [],
+          "brokenImages": [],
+          "captions": 0,
+          "untranslatedCaptions": 0,
+          "uncaptionedImages": [],
+          "codeBlocks": 0,
+          "tables": 0,
+          "admonitions": 1,
+          "formatWarnings": [],
+          "sentences": 21,
+          "words": 227,
+          "internalLinks": 1,
+          "internalLinkList": [
+            "[dividend](../reference/transaction/dividend.md)"
+          ],
           "brokenLinks": [],
           "wrongLangLinks": [],
           "markers": 0
