@@ -21,6 +21,8 @@ Check the sidebar (or click the <span style="color:red">:material-menu:</span> m
 
 - [Inspecting Source Code](inspect-source-code.md) provides instructions on examining the Portfolio Performance source code on GitHub to understand calculation methods, such as the volatility indicator.
 
+- [Recording an asset swap](recording-asset-swap.md) explains how to record the exchange of one security for another.
+
 - [Recording a return of capital](recording-return-of-capital.md) explains how to record the repayment of part of your investment, and why the purchase value stays the same.
 
 - Recording a [Merger](recording-merger.md), [Spin-Off](recording-spin-off.md), or [Stock Split](recording-stock-split.md) is quite common in portfolio management. These pages discuss various methods, applied to some real examples such as the Amazon stock split, the Daimler Truck Holding AG spin-off, and the Unipol Gruppo's merger. The section about [Insolvency](insolvency.md) explains how to handle securities of insolvent companies, including disabling automatic quote updates, deleting historical prices, and manually adjusting security values.
