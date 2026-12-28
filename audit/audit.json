@@ -8,8 +8,8 @@
     "total": 106,
     "targetUniverse": 106,
     "languages": 3,
-    "inAllLanguages": 104,
-    "mappedPages": 104,
+    "inAllLanguages": 106,
+    "mappedPages": 106,
     "deExclusive": 0,
     "enExclusive": 0,
     "zhExclusive": 0,
@@ -31,12 +31,12 @@
         "coveragePct": 100.0
       },
       "zh": {
-        "totalPresent": 104,
+        "totalPresent": 106,
         "exclusive": 0,
-        "missing": 2,
-        "content": 104,
+        "missing": 0,
+        "content": 106,
         "titleOnly": 0,
-        "coveragePct": 98.1
+        "coveragePct": 100.0
       }
     }
   },
@@ -50,8 +50,8 @@
       "coverage": 100.0
     },
     "zh": {
-      "pages": 104,
-      "coverage": 98.1
+      "pages": 106,
+      "coverage": 100.0
     }
   },
   "sectionCoverage": {
@@ -65,8 +65,8 @@
         "coverage": 100.0
       },
       "zh": {
-        "pages": 12,
-        "coverage": 92.3
+        "pages": 13,
+        "coverage": 100.0
       }
     },
     "getting-started": {
@@ -93,8 +93,8 @@
         "coverage": 100.0
       },
       "zh": {
-        "pages": 25,
-        "coverage": 96.2
+        "pages": 26,
+        "coverage": 100.0
       }
     },
     "other": {
@@ -138,15 +138,15 @@
       "NOT_PRESENT": 0
     },
     "zh": {
-      "CONTENT": 104,
+      "CONTENT": 106,
       "TITLE_ONLY": 0,
-      "NOT_PRESENT": 2
+      "NOT_PRESENT": 0
     }
   },
   "translationDebt": {
     "de": 0,
     "en": 0,
-    "zh": 2
+    "zh": 0
   },
   "unusedImages": {
     "de": [
@@ -4315,22 +4315,23 @@
       "recording-return-of-capital": {
         "id": "recording-return-of-capital",
         "displayName": "Recording Return Of Capital",
-        "status": "partial",
+        "status": "mapped",
         "languages": {
           "de": true,
           "en": true,
-          "zh": false
+          "zh": true
         },
         "presentIn": [
           "de",
-          "en"
+          "en",
+          "zh"
         ],
-        "inAllLanguages": false,
+        "inAllLanguages": true,
         "exclusiveTo": null,
         "contentStatus": {
           "de": "CONTENT",
           "en": "CONTENT",
-          "zh": "NOT_PRESENT"
+          "zh": "CONTENT"
         },
         "pathSegmentsByLang": {
           "de": [
@@ -4338,6 +4339,10 @@
             "recording-return-of-capital"
           ],
           "en": [
+            "how-to",
+            "recording-return-of-capital"
+          ],
+          "zh": [
             "how-to",
             "recording-return-of-capital"
           ]
@@ -4979,22 +4984,23 @@
       "rounding": {
         "id": "rounding",
         "displayName": "Rounding",
-        "status": "partial",
+        "status": "mapped",
         "languages": {
           "de": true,
           "en": true,
-          "zh": false
+          "zh": true
         },
         "presentIn": [
           "de",
-          "en"
+          "en",
+          "zh"
         ],
-        "inAllLanguages": false,
+        "inAllLanguages": true,
         "exclusiveTo": null,
         "contentStatus": {
           "de": "CONTENT",
           "en": "CONTENT",
-          "zh": "NOT_PRESENT"
+          "zh": "CONTENT"
         },
         "pathSegmentsByLang": {
           "de": [
@@ -5002,6 +5008,10 @@
             "rounding"
           ],
           "en": [
+            "concepts",
+            "rounding"
+          ],
+          "zh": [
             "concepts",
             "rounding"
           ]
@@ -7219,9 +7229,9 @@
           "tables": 0,
           "admonitions": 0,
           "formatWarnings": [],
-          "sentences": 9,
-          "words": 28,
-          "internalLinks": 10,
+          "sentences": 10,
+          "words": 31,
+          "internalLinks": 11,
           "internalLinkList": [
             "[金融术语](financial-terminology.md)",
             "[Portfolio Performance 术语表](portfolio-performance-terminology.md)",
@@ -7232,7 +7242,8 @@
             "[成本](purchase-value.md)",
             "[报告期](reporting-period.md)",
             "[绩效](performance/index.md)",
-            "[历史价格](historical-prices.md)"
+            "[历史价格](historical-prices.md)",
+            "[小数位数与舍入](rounding.md)"
           ],
           "brokenLinks": [],
           "wrongLangLinks": [],
@@ -12014,9 +12025,9 @@
           "tables": 0,
           "admonitions": 0,
           "formatWarnings": [],
-          "sentences": 12,
-          "words": 97,
-          "internalLinks": 21,
+          "sentences": 13,
+          "words": 98,
+          "internalLinks": 22,
           "internalLinkList": [
             "[为投资组合设定基准](./benchmarking.md)",
             "[在投资组合之间复制证券](./copy-securities.md)",
@@ -12032,6 +12043,7 @@
             "[处理选择权股息](handling-choice-dividend.md)",
             "[导入以 GBX 计价证券](import-gbx.md)",
             "[阅读源代码](inspect-source-code.md)",
+            "[记录资本返还](recording-return-of-capital.md)",
             "[合并](recording-merger.md)",
             "[分拆](recording-spin-off.md)",
             "[分股](recording-stock-split.md)",
@@ -16604,29 +16616,35 @@
         "en": [
           "how-to",
           "recording-return-of-capital"
+        ],
+        "zh": [
+          "how-to",
+          "recording-return-of-capital"
         ]
       },
       "section": "how-to",
-      "status": "partial",
+      "status": "mapped",
       "languages": {
         "de": true,
         "en": true,
-        "zh": false
+        "zh": true
       },
       "presentIn": [
         "de",
-        "en"
+        "en",
+        "zh"
       ],
-      "inAllLanguages": false,
+      "inAllLanguages": true,
       "exclusiveTo": null,
       "contentStatus": {
         "de": "CONTENT",
         "en": "CONTENT",
-        "zh": "NOT_PRESENT"
+        "zh": "CONTENT"
       },
       "paths": {
         "de": "docs/de/how-to/recording-return-of-capital.md",
-        "en": "docs/en/how-to/recording-return-of-capital.md"
+        "en": "docs/en/how-to/recording-return-of-capital.md",
+        "zh": "docs/zh/how-to/recording-return-of-capital.md"
       },
       "metrics": {
         "de": {
@@ -16674,6 +16692,31 @@
           "internalLinks": 1,
           "internalLinkList": [
             "[dividend](../reference/transaction/dividend.md)"
+          ],
+          "brokenLinks": [],
+          "wrongLangLinks": [],
+          "markers": 0
+        },
+        "zh": {
+          "headings": 1,
+          "headingList": [
+            "## 为什么成本不会降低？ {#why-does-the-purchase-value-not-decrease}"
+          ],
+          "images": 0,
+          "imageFiles": [],
+          "brokenImages": [],
+          "captions": 0,
+          "untranslatedCaptions": 0,
+          "uncaptionedImages": [],
+          "codeBlocks": 0,
+          "tables": 0,
+          "admonitions": 1,
+          "formatWarnings": [],
+          "sentences": 8,
+          "words": 52,
+          "internalLinks": 1,
+          "internalLinkList": [
+            "[股息](../reference/transaction/dividend.md)"
           ],
           "brokenLinks": [],
           "wrongLangLinks": [],
@@ -19041,29 +19084,35 @@
         "en": [
           "concepts",
           "rounding"
+        ],
+        "zh": [
+          "concepts",
+          "rounding"
         ]
       },
       "section": "concepts",
-      "status": "partial",
+      "status": "mapped",
       "languages": {
         "de": true,
         "en": true,
-        "zh": false
+        "zh": true
       },
       "presentIn": [
         "de",
-        "en"
+        "en",
+        "zh"
       ],
-      "inAllLanguages": false,
+      "inAllLanguages": true,
       "exclusiveTo": null,
       "contentStatus": {
         "de": "CONTENT",
         "en": "CONTENT",
-        "zh": "NOT_PRESENT"
+        "zh": "CONTENT"
       },
       "paths": {
         "de": "docs/de/concepts/rounding.md",
-        "en": "docs/en/concepts/rounding.md"
+        "en": "docs/en/concepts/rounding.md",
+        "zh": "docs/zh/concepts/rounding.md"
       },
       "metrics": {
         "de": {
@@ -19115,6 +19164,33 @@
           "internalLinkList": [
             "[Delivery (Outbound)](../reference/transaction/delivery.md)",
             "[deposit or withdrawal](../reference/transaction/deposit-withdrawal.md)"
+          ],
+          "brokenLinks": [],
+          "wrongLangLinks": [],
+          "markers": 0
+        },
+        "zh": {
+          "headings": 2,
+          "headingList": [
+            "## 金额何时变为零 {#when-an-amount-becomes-zero}",
+            "## 记录极小的金额 {#recording-very-small-amounts}"
+          ],
+          "images": 0,
+          "imageFiles": [],
+          "brokenImages": [],
+          "captions": 0,
+          "untranslatedCaptions": 0,
+          "uncaptionedImages": [],
+          "codeBlocks": 0,
+          "tables": 2,
+          "admonitions": 1,
+          "formatWarnings": [],
+          "sentences": 11,
+          "words": 110,
+          "internalLinks": 2,
+          "internalLinkList": [
+            "[证券转出](../reference/transaction/delivery.md)",
+            "[存款或取款](../reference/transaction/deposit-withdrawal.md)"
           ],
           "brokenLinks": [],
           "wrongLangLinks": [],
