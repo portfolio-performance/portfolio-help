@@ -15,6 +15,8 @@ title: 操作指南
 
 - [阅读源代码](inspect-source-code.md)说明如何查看 GitHub 上的 Portfolio Performance 源代码，以理解波动率指标等计算方法。
 
+- [记录期权](recording-options.md)说明如何将买入的期权记录为单独的证券。
+
 - 在投资组合管理中，记录[合并](recording-merger.md)、[分拆](recording-spin-off.md)或[分股](recording-stock-split.md)相当常见。这些页面以 Amazon 分股、Daimler Truck Holding AG 分拆、Unipol Gruppo 合并等真实案例为例，介绍各种方法。[破产](insolvency.md)一节说明如何处理已破产公司的证券，包括停用自动报价更新、删除历史价格，以及手动调整证券价值。
 
 - 导入银行 PDF 对账单能省下大量时间。[申请新的 PDF 导入器](requesting-new-importer.md)针对特定银行或券商的账目提供指导，包括如何提取并匿名化 PDF 文本、如何在 Portfolio Performance 论坛上提交请求，以及如何等待开发者完成集成。
