@@ -151,6 +151,7 @@ nav:
           - 时间加权收益率: concepts/performance/time-weighted.md
       - 历史价格: concepts/historical-prices.md
       - 成本计算方法: concepts/cost-methodology.md
+      - 小数位数与舍入: concepts/rounding.md
   - 参考手册:
       - 参考手册: reference/index.md
       - 文件菜单:
@@ -232,6 +233,7 @@ nav:
       - 处理选择权股息: how-to/handling-choice-dividend.md
       - 导入以 GBX 计价证券: how-to/import-gbx.md
       - 阅读源代码: how-to/inspect-source-code.md
+      - 记录资本返还: how-to/recording-return-of-capital.md
       - 记录分拆操作: how-to/recording-spin-off.md
       - 记录拆股操作: how-to/recording-stock-split.md
       - 记录合并: how-to/recording-merger.md

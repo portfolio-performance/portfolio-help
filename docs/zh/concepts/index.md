@@ -20,3 +20,5 @@ title: 基本概念
 - [绩效](performance/index.md)：衡量投资组合绩效看似简单，实则涉及一系列需要解释的概念与计算技术。
 
 - [历史价格](historical-prices.md)：为计算绩效，Portfolio Performance 需要两类历史价格：证券的历史报价，以及在投资境外资产时的历史汇率。
+
+- [小数位数与舍入](rounding.md)：Portfolio Performance 以两位小数存储金额。本页说明为什么极小的金额会变为零，以及如何记录这类金额。
