@@ -11,6 +11,8 @@ title: 操作指南
 
 - [处理选择权股息](handling-choice-dividend.md)讨论的是选择权股息：股东可以在现金支付与股票支付之间作选择。文中给出在 Portfolio Performance 中记录此类账目的实用方法。
 
+- [记录免费股票](recording-free-shares.md)说明如何记录你从券商或公司免费获得的股票。
+
 - [导入以 GBX 计价证券](import-gbx.md)是一份简短的指南，介绍如何导入以 GBX（便士）计价的账目与证券，重点说明如何创建货币正确的证券，以及如何为 CSV 导入准备账目数据。
 
 - [阅读源代码](inspect-source-code.md)说明如何查看 GitHub 上的 Portfolio Performance 源代码，以理解波动率指标等计算方法。

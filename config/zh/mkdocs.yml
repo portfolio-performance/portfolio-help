@@ -230,6 +230,7 @@ nav:
           - 从 Morningstar 导入基金数据: how-to/downloading-historical-prices/morningstar.md
           - 印度 ETF: how-to/downloading-historical-prices/indian.md
       - 处理选择权股息: how-to/handling-choice-dividend.md
+      - 记录免费股票: how-to/recording-free-shares.md
       - 导入以 GBX 计价证券: how-to/import-gbx.md
       - 阅读源代码: how-to/inspect-source-code.md
       - 记录分拆操作: how-to/recording-spin-off.md
