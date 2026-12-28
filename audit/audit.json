@@ -5,8 +5,8 @@
     "zh"
   ],
   "summary": {
-    "total": 105,
-    "targetUniverse": 105,
+    "total": 106,
+    "targetUniverse": 106,
     "languages": 3,
     "inAllLanguages": 104,
     "mappedPages": 104,
@@ -15,58 +15,58 @@
     "zhExclusive": 0,
     "byLanguage": {
       "de": {
-        "totalPresent": 105,
+        "totalPresent": 106,
         "exclusive": 0,
         "missing": 0,
-        "content": 105,
+        "content": 106,
         "titleOnly": 0,
         "coveragePct": 100.0
       },
       "en": {
-        "totalPresent": 105,
+        "totalPresent": 106,
         "exclusive": 0,
         "missing": 0,
-        "content": 105,
+        "content": 106,
         "titleOnly": 0,
         "coveragePct": 100.0
       },
       "zh": {
         "totalPresent": 104,
         "exclusive": 0,
-        "missing": 1,
+        "missing": 2,
         "content": 104,
         "titleOnly": 0,
-        "coveragePct": 99.0
+        "coveragePct": 98.1
       }
     }
   },
   "coverage": {
     "de": {
-      "pages": 105,
+      "pages": 106,
       "coverage": 100.0
     },
     "en": {
-      "pages": 105,
+      "pages": 106,
       "coverage": 100.0
     },
     "zh": {
       "pages": 104,
-      "coverage": 99.0
+      "coverage": 98.1
     }
   },
   "sectionCoverage": {
     "concepts": {
       "de": {
-        "pages": 12,
+        "pages": 13,
         "coverage": 100.0
       },
       "en": {
-        "pages": 12,
+        "pages": 13,
         "coverage": 100.0
       },
       "zh": {
         "pages": 12,
-        "coverage": 100.0
+        "coverage": 92.3
       }
     },
     "getting-started": {
@@ -128,25 +128,25 @@
   },
   "contentSummary": {
     "de": {
-      "CONTENT": 105,
+      "CONTENT": 106,
       "TITLE_ONLY": 0,
       "NOT_PRESENT": 0
     },
     "en": {
-      "CONTENT": 105,
+      "CONTENT": 106,
       "TITLE_ONLY": 0,
       "NOT_PRESENT": 0
     },
     "zh": {
       "CONTENT": 104,
       "TITLE_ONLY": 0,
-      "NOT_PRESENT": 1
+      "NOT_PRESENT": 2
     }
   },
   "translationDebt": {
     "de": 0,
     "en": 0,
-    "zh": 1
+    "zh": 2
   },
   "unusedImages": {
     "de": [
@@ -4975,6 +4975,37 @@
             "reporting-period"
           ]
         }
+      },
+      "rounding": {
+        "id": "rounding",
+        "displayName": "Rounding",
+        "status": "partial",
+        "languages": {
+          "de": true,
+          "en": true,
+          "zh": false
+        },
+        "presentIn": [
+          "de",
+          "en"
+        ],
+        "inAllLanguages": false,
+        "exclusiveTo": null,
+        "contentStatus": {
+          "de": "CONTENT",
+          "en": "CONTENT",
+          "zh": "NOT_PRESENT"
+        },
+        "pathSegmentsByLang": {
+          "de": [
+            "concepts",
+            "rounding"
+          ],
+          "en": [
+            "concepts",
+            "rounding"
+          ]
+        }
       }
     },
     "index": {
@@ -7118,9 +7149,9 @@
           "tables": 0,
           "admonitions": 0,
           "formatWarnings": [],
-          "sentences": 22,
-          "words": 352,
-          "internalLinks": 10,
+          "sentences": 24,
+          "words": 376,
+          "internalLinks": 11,
           "internalLinkList": [
             "[Finanzterminologie](financial-terminology.md)",
             "[Portfolio Performance Terminologie](portfolio-performance-terminology.md)",
@@ -7131,7 +7162,8 @@
             "[Einstandspreis](purchase-value.md)",
             "[Berichtszeitraums](reporting-period.md)",
             "[Wertentwicklung](performance/index.md)",
-            "[Historische Kurse](historical-prices.md)"
+            "[Historische Kurse](historical-prices.md)",
+            "[Nachkommastellen und Rundung](rounding.md)"
           ],
           "brokenLinks": [],
           "wrongLangLinks": [],
@@ -7152,9 +7184,9 @@
           "tables": 0,
           "admonitions": 0,
           "formatWarnings": [],
-          "sentences": 18,
-          "words": 331,
-          "internalLinks": 10,
+          "sentences": 20,
+          "words": 358,
+          "internalLinks": 11,
           "internalLinkList": [
             "[Financial terminology](financial-terminology.md)",
             "[Portfolio Performance terminology](portfolio-performance-terminology.md)",
@@ -7165,7 +7197,8 @@
             "[Purchase value](purchase-value.md)",
             "[reporting period](reporting-period.md)",
             "[Performance](performance/index.md)",
-            "[Historical prices](historical-prices.md)"
+            "[Historical prices](historical-prices.md)",
+            "[Decimal places and rounding](rounding.md)"
           ],
           "brokenLinks": [],
           "wrongLangLinks": [],
@@ -18986,6 +19019,102 @@
           "internalLinkList": [
             "[配套视频](#video-tutorial)",
             "[这份样例（虚构的）PDF 文档](../assets/SelfwealthBuy01.pdf)"
+          ],
+          "brokenLinks": [],
+          "wrongLangLinks": [],
+          "markers": 0
+        }
+      }
+    },
+    {
+      "id": "rounding",
+      "displayName": "Rounding",
+      "pathSegments": [
+        "concepts",
+        "rounding"
+      ],
+      "pathSegmentsByLang": {
+        "de": [
+          "concepts",
+          "rounding"
+        ],
+        "en": [
+          "concepts",
+          "rounding"
+        ]
+      },
+      "section": "concepts",
+      "status": "partial",
+      "languages": {
+        "de": true,
+        "en": true,
+        "zh": false
+      },
+      "presentIn": [
+        "de",
+        "en"
+      ],
+      "inAllLanguages": false,
+      "exclusiveTo": null,
+      "contentStatus": {
+        "de": "CONTENT",
+        "en": "CONTENT",
+        "zh": "NOT_PRESENT"
+      },
+      "paths": {
+        "de": "docs/de/concepts/rounding.md",
+        "en": "docs/en/concepts/rounding.md"
+      },
+      "metrics": {
+        "de": {
+          "headings": 2,
+          "headingList": [
+            "## Wann ein Betrag null wird",
+            "## Sehr kleine Beträge buchen"
+          ],
+          "images": 0,
+          "imageFiles": [],
+          "brokenImages": [],
+          "captions": 0,
+          "untranslatedCaptions": 0,
+          "uncaptionedImages": [],
+          "codeBlocks": 0,
+          "tables": 2,
+          "admonitions": 1,
+          "formatWarnings": [],
+          "sentences": 24,
+          "words": 401,
+          "internalLinks": 2,
+          "internalLinkList": [
+            "[Auslieferung](../reference/transaction/delivery.md)",
+            "[Einlage oder Entnahme](../reference/transaction/deposit-withdrawal.md)"
+          ],
+          "brokenLinks": [],
+          "wrongLangLinks": [],
+          "markers": 0
+        },
+        "en": {
+          "headings": 2,
+          "headingList": [
+            "## When an amount becomes zero",
+            "## Recording very small amounts"
+          ],
+          "images": 0,
+          "imageFiles": [],
+          "brokenImages": [],
+          "captions": 0,
+          "untranslatedCaptions": 0,
+          "uncaptionedImages": [],
+          "codeBlocks": 0,
+          "tables": 2,
+          "admonitions": 1,
+          "formatWarnings": [],
+          "sentences": 22,
+          "words": 439,
+          "internalLinks": 2,
+          "internalLinkList": [
+            "[Delivery (Outbound)](../reference/transaction/delivery.md)",
+            "[deposit or withdrawal](../reference/transaction/deposit-withdrawal.md)"
           ],
           "brokenLinks": [],
           "wrongLangLinks": [],
