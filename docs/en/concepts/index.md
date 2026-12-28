@@ -20,3 +20,5 @@ In this chapter, you will find a concise but clear explanation of several basic 
 - [Performance](performance/index.md): Measuring your portfolio's performance may seem straightforward, but it involves a range of concepts and calculation techniques that require explanation.
 
 - [Historical prices](historical-prices.md): To calculate performance, Portfolio Performance requires two types of historical prices: the historical quotes of securities and in case of foreign investments, the historical exchange rates for currencies.
+
+- [Decimal places and rounding](rounding.md): Portfolio Performance stores monetary amounts with two decimal places. This page explains why very small amounts become zero and how to record them.
