@@ -229,6 +229,7 @@ nav:
       - Datenimport von Morningstar: how-to/downloading-historical-prices/morningstar.md
       - "Indien ETF's": how-to/downloading-historical-prices/indian.md
     - Wahldividende: how-to/handling-choice-dividend.md
+    - Gratisaktien buchen: how-to/recording-free-shares.md
     - Wie man den csv import für gbx Kurse nutzen kann: how-to/import-gbx.md
     - xml händisch bearbeiten: how-to/inspect-source-code.md
     - Kapitalrückzahlungen buchen: how-to/recording-return-of-capital.md
