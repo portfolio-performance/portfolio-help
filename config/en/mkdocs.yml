@@ -230,6 +230,7 @@ nav:
           - Import fund data from Morningstar: how-to/downloading-historical-prices/morningstar.md
           - Indian ETF's: how-to/downloading-historical-prices/indian.md
       - Handling a choice dividend: how-to/handling-choice-dividend.md
+      - Recording free shares: how-to/recording-free-shares.md
       - Importing GBX priced securities: how-to/import-gbx.md
       - Inspecting the source code: how-to/inspect-source-code.md
       - Recording a return of capital: how-to/recording-return-of-capital.md
