@@ -233,6 +233,7 @@ nav:
       - 导入以 GBX 计价证券: how-to/import-gbx.md
       - 阅读源代码: how-to/inspect-source-code.md
       - 记录分拆操作: how-to/recording-spin-off.md
+      - 记录质押奖励: how-to/recording-staking-rewards.md
       - 记录拆股操作: how-to/recording-stock-split.md
       - 记录合并: how-to/recording-merger.md
       - 记录破产: how-to/insolvency.md

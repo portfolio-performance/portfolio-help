@@ -17,6 +17,8 @@ title: 操作指南
 
 - 在投资组合管理中，记录[合并](recording-merger.md)、[分拆](recording-spin-off.md)或[分股](recording-stock-split.md)相当常见。这些页面以 Amazon 分股、Daimler Truck Holding AG 分拆、Unipol Gruppo 合并等真实案例为例，介绍各种方法。[破产](insolvency.md)一节说明如何处理已破产公司的证券，包括停用自动报价更新、删除历史价格，以及手动调整证券价值。
 
+- [记录质押奖励](recording-staking-rewards.md)说明如何把质押加密货币所得的奖励记录为一笔股息和随后的一笔买入。
+
 - 导入银行 PDF 对账单能省下大量时间。[申请新的 PDF 导入器](requesting-new-importer.md)针对特定银行或券商的账目提供指导，包括如何提取并匿名化 PDF 文本、如何在 Portfolio Performance 论坛上提交请求，以及如何等待开发者完成集成。
 
 - [获取黄金及其他贵金属价格](./gold-prices.md)：本页讨论投资黄金的各种方式，包括实物黄金、ETF 以及黄金矿业公司的股票。文中说明如何从 Ariva.de、LBMA、Gold.org 等网站下载黄金历史价格。
