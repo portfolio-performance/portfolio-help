@@ -21,3 +21,10 @@ Es kann auch eine Auswirkung auf die Performance des Portfolios geben. Das Netto
 
 Bitte beachte, dass die 600 EUR Einlage von Portfolio Performance als (performance-neutraler) Geldeingang betrachtet wird, die Zinsen- und Zinsbelastungstransaktionen jedoch nicht. Sie beeinflussen nur den Kontostand des Einlagekontos und damit auch den MVE des Portfolios.
 
+## Bonus vom Broker
+
+Zahlt dir dein Broker einen Bonus, zum Beispiel für die Depoteröffnung, erfasse ihn als Zinsen. Zinsen zählen als Ertrag, eine [Einlage](deposit-withdrawal.md) dagegen als neues Kapital.
+
+*Beispiel:* Du zahlst 1.000 EUR ein und erhältst einen Bonus von 10 EUR. Als Zinsen erfasst beträgt die Performance (TTWROR) 1 %, als Einlage 0 %.
+
+Trage die ursprüngliche Bezeichnung als Notiz ein, zum Beispiel „Willkommensbonus“. So kannst du den Bonus später von echten Zinsen unterscheiden.
