@@ -8046,9 +8046,10 @@
           "markers": 0
         },
         "en": {
-          "headings": 3,
+          "headings": 4,
           "headingList": [
             "# Gains and Acquisition Cost principle: FIFO vs Moving Average",
+            "### Example: Canadian adjusted cost base across brokerages",
             "### Example 1:",
             "### Example 2:"
           ],
@@ -8076,8 +8077,8 @@
           "tables": 1,
           "admonitions": 1,
           "formatWarnings": [],
-          "sentences": 24,
-          "words": 993,
+          "sentences": 32,
+          "words": 1142,
           "internalLinks": 9,
           "internalLinkList": [
             "[Reports > Performance > Calculation](../reference/view/reports/performance/calculation.md)",
