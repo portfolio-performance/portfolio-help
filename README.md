@@ -46,6 +46,7 @@ The project uses a [multi-language setup](https://github.com/squidfunk/mkdocs-ma
 To run locally, adopt the following instructions to your operating system:
 
 ```
+pip install -r requirements.txt
 mkdocs build -f config/en/mkdocs.yml
 mkdocs build -f config/de/mkdocs.yml
 mkdocs build -f config/zh/mkdocs.yml
@@ -55,6 +56,8 @@ python3 -m http.server
 ```
 
 ## Contributing
+
+The style guide and further details, including the guidelines for translations, are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Contributing to a Github project such as the PortfolioPerformance Help manual may seem intimidating at first due to the number of steps involved. However, once you've completed the process, you'll find it to be straightforward and simple thereafter.
 
@@ -98,7 +101,7 @@ The following step-by-step guide assumes that you are a novice and do not have a
     - Make your changes in the repository files.
 
 6. **Commit and Push Your Changes**
-    - Stage your changes (`git add .`).
+    - Stage the page you changed and its images (`git add <files>`).
     - Commit your changes (`git commit -m "<commit-message>"`).
     - Push your changes to your GitHub (`git push origin <branch-name>`).
 
